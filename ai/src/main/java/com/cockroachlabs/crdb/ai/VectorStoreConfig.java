@@ -4,166 +4,192 @@ import java.util.List;
 import java.util.regex.Pattern;
 
 /**
- * Immutable configuration for a {@link VectorStore}: table and column names,
- * distance metric, vector dimensionality, and vector-index options for
- * CockroachDB v26.2+.
+ * Immutable configuration for a {@link VectorStore}: table and column names, distance
+ * metric, vector dimensionality, and vector-index options for CockroachDB v26.2+.
  *
- * <p>Build one with {@link #builder()}. All identifiers are validated to guard
- * against injection, since they are interpolated into DDL/DML.
+ * <p>
+ * Build one with {@link #builder()}. All identifiers are validated to guard against
+ * injection, since they are interpolated into DDL/DML.
  */
 public final class VectorStoreConfig {
 
-    private static final Pattern IDENT = Pattern.compile("^[a-zA-Z_][a-zA-Z0-9_$]*$");
+	private static final Pattern IDENT = Pattern.compile("^[a-zA-Z_][a-zA-Z0-9_$]*$");
 
-    private final String tableName;
-    private final String idColumn;
-    private final String contentColumn;
-    private final String embeddingColumn;
-    private final String metadataColumn;
-    private final DistanceMetric distanceMetric;
-    private final int dimensions;
-    private final int beamSize;
-    private final boolean createVectorIndex;
-    private final List<String> prefixColumns;
+	private final String tableName;
 
-    private VectorStoreConfig(Builder b) {
-        this.tableName = validate(b.tableName, "tableName");
-        this.idColumn = validate(b.idColumn, "idColumn");
-        this.contentColumn = validate(b.contentColumn, "contentColumn");
-        this.embeddingColumn = validate(b.embeddingColumn, "embeddingColumn");
-        this.metadataColumn = validate(b.metadataColumn, "metadataColumn");
-        this.distanceMetric = b.distanceMetric;
-        this.dimensions = b.dimensions;
-        this.beamSize = b.beamSize;
-        this.createVectorIndex = b.createVectorIndex;
-        this.prefixColumns = List.copyOf(b.prefixColumns);
-        for (String col : this.prefixColumns) {
-            validate(col, "prefixColumn");
-        }
-        if (dimensions <= 0) {
-            throw new IllegalArgumentException("dimensions must be positive");
-        }
-    }
+	private final String idColumn;
 
-    public static Builder builder() {
-        return new Builder();
-    }
+	private final String contentColumn;
 
-    public String tableName() {
-        return tableName;
-    }
+	private final String embeddingColumn;
 
-    public String idColumn() {
-        return idColumn;
-    }
+	private final String metadataColumn;
 
-    public String contentColumn() {
-        return contentColumn;
-    }
+	private final DistanceMetric distanceMetric;
 
-    public String embeddingColumn() {
-        return embeddingColumn;
-    }
+	private final int dimensions;
 
-    public String metadataColumn() {
-        return metadataColumn;
-    }
+	private final int beamSize;
 
-    public DistanceMetric distanceMetric() {
-        return distanceMetric;
-    }
+	private final boolean createVectorIndex;
 
-    public int dimensions() {
-        return dimensions;
-    }
+	private final List<String> prefixColumns;
 
-    public int beamSize() {
-        return beamSize;
-    }
+	private VectorStoreConfig(Builder b) {
+		this.tableName = validate(b.tableName, "tableName");
+		this.idColumn = validate(b.idColumn, "idColumn");
+		this.contentColumn = validate(b.contentColumn, "contentColumn");
+		this.embeddingColumn = validate(b.embeddingColumn, "embeddingColumn");
+		this.metadataColumn = validate(b.metadataColumn, "metadataColumn");
+		this.distanceMetric = b.distanceMetric;
+		this.dimensions = b.dimensions;
+		this.beamSize = b.beamSize;
+		this.createVectorIndex = b.createVectorIndex;
+		this.prefixColumns = List.copyOf(b.prefixColumns);
+		for (String col : this.prefixColumns) {
+			validate(col, "prefixColumn");
+		}
+		if (dimensions <= 0) {
+			throw new IllegalArgumentException("dimensions must be positive");
+		}
+	}
 
-    public boolean createVectorIndex() {
-        return createVectorIndex;
-    }
+	public static Builder builder() {
+		return new Builder();
+	}
 
-    public List<String> prefixColumns() {
-        return prefixColumns;
-    }
+	public String tableName() {
+		return tableName;
+	}
 
-    private static String validate(String ident, String what) {
-        if (ident == null || !IDENT.matcher(ident).matches()) {
-            throw new IllegalArgumentException("invalid " + what + " identifier: " + ident);
-        }
-        return ident;
-    }
+	public String idColumn() {
+		return idColumn;
+	}
 
-    /** Builder for {@link VectorStoreConfig}. */
-    public static final class Builder {
-        private String tableName = "vector_store";
-        private String idColumn = "id";
-        private String contentColumn = "content";
-        private String embeddingColumn = "embedding";
-        private String metadataColumn = "metadata";
-        private DistanceMetric distanceMetric = DistanceMetric.COSINE;
-        private int dimensions;
-        private int beamSize;
-        private boolean createVectorIndex;
-        private List<String> prefixColumns = List.of();
+	public String contentColumn() {
+		return contentColumn;
+	}
 
-        public Builder tableName(String tableName) {
-            this.tableName = tableName;
-            return this;
-        }
+	public String embeddingColumn() {
+		return embeddingColumn;
+	}
 
-        public Builder idColumn(String idColumn) {
-            this.idColumn = idColumn;
-            return this;
-        }
+	public String metadataColumn() {
+		return metadataColumn;
+	}
 
-        public Builder contentColumn(String contentColumn) {
-            this.contentColumn = contentColumn;
-            return this;
-        }
+	public DistanceMetric distanceMetric() {
+		return distanceMetric;
+	}
 
-        public Builder embeddingColumn(String embeddingColumn) {
-            this.embeddingColumn = embeddingColumn;
-            return this;
-        }
+	public int dimensions() {
+		return dimensions;
+	}
 
-        public Builder metadataColumn(String metadataColumn) {
-            this.metadataColumn = metadataColumn;
-            return this;
-        }
+	public int beamSize() {
+		return beamSize;
+	}
 
-        public Builder distanceMetric(DistanceMetric distanceMetric) {
-            this.distanceMetric = distanceMetric;
-            return this;
-        }
+	public boolean createVectorIndex() {
+		return createVectorIndex;
+	}
 
-        public Builder dimensions(int dimensions) {
-            this.dimensions = dimensions;
-            return this;
-        }
+	public List<String> prefixColumns() {
+		return prefixColumns;
+	}
 
-        /** C-SPANN search beam size (0 = CockroachDB default). Higher = more accurate, slower. */
-        public Builder beamSize(int beamSize) {
-            this.beamSize = beamSize;
-            return this;
-        }
+	private static String validate(String ident, String what) {
+		if (ident == null || !IDENT.matcher(ident).matches()) {
+			throw new IllegalArgumentException("invalid " + what + " identifier: " + ident);
+		}
+		return ident;
+	}
 
-        /** Create a {@code VECTOR INDEX} during schema init (CockroachDB v26.2+). */
-        public Builder createVectorIndex(boolean createVectorIndex) {
-            this.createVectorIndex = createVectorIndex;
-            return this;
-        }
+	/** Builder for {@link VectorStoreConfig}. */
+	public static final class Builder {
 
-        /** Prefix (partition) columns preceding the embedding column in the vector index. */
-        public Builder prefixColumns(String... prefixColumns) {
-            this.prefixColumns = List.of(prefixColumns);
-            return this;
-        }
+		private String tableName = "vector_store";
 
-        public VectorStoreConfig build() {
-            return new VectorStoreConfig(this);
-        }
-    }
+		private String idColumn = "id";
+
+		private String contentColumn = "content";
+
+		private String embeddingColumn = "embedding";
+
+		private String metadataColumn = "metadata";
+
+		private DistanceMetric distanceMetric = DistanceMetric.COSINE;
+
+		private int dimensions;
+
+		private int beamSize;
+
+		private boolean createVectorIndex;
+
+		private List<String> prefixColumns = List.of();
+
+		public Builder tableName(String tableName) {
+			this.tableName = tableName;
+			return this;
+		}
+
+		public Builder idColumn(String idColumn) {
+			this.idColumn = idColumn;
+			return this;
+		}
+
+		public Builder contentColumn(String contentColumn) {
+			this.contentColumn = contentColumn;
+			return this;
+		}
+
+		public Builder embeddingColumn(String embeddingColumn) {
+			this.embeddingColumn = embeddingColumn;
+			return this;
+		}
+
+		public Builder metadataColumn(String metadataColumn) {
+			this.metadataColumn = metadataColumn;
+			return this;
+		}
+
+		public Builder distanceMetric(DistanceMetric distanceMetric) {
+			this.distanceMetric = distanceMetric;
+			return this;
+		}
+
+		public Builder dimensions(int dimensions) {
+			this.dimensions = dimensions;
+			return this;
+		}
+
+		/**
+		 * C-SPANN search beam size (0 = CockroachDB default). Higher = more accurate,
+		 * slower.
+		 */
+		public Builder beamSize(int beamSize) {
+			this.beamSize = beamSize;
+			return this;
+		}
+
+		/** Create a {@code VECTOR INDEX} during schema init (CockroachDB v26.2+). */
+		public Builder createVectorIndex(boolean createVectorIndex) {
+			this.createVectorIndex = createVectorIndex;
+			return this;
+		}
+
+		/**
+		 * Prefix (partition) columns preceding the embedding column in the vector index.
+		 */
+		public Builder prefixColumns(String... prefixColumns) {
+			this.prefixColumns = List.of(prefixColumns);
+			return this;
+		}
+
+		public VectorStoreConfig build() {
+			return new VectorStoreConfig(this);
+		}
+
+	}
+
 }

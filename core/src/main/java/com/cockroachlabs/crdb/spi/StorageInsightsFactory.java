@@ -8,6 +8,7 @@ import javax.sql.DataSource;
  */
 public interface StorageInsightsFactory {
 
-    /** Create a storage-insights view over {@code dataSource}. */
-    StorageInsights create(DataSource dataSource);
+	/** Create a storage-insights view over {@code dataSource}. */
+	StorageInsights create(DataSource dataSource);
+
 }

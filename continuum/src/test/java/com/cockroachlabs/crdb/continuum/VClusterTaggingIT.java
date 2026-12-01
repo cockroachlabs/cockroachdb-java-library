@@ -17,75 +17,78 @@ import java.sql.Statement;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 /**
- * Live test that Cockroach vCluster annotations / facade tag the transaction's
- * session with application_name and the mapped QoS.
+ * Live test that Cockroach vCluster annotations / facade tag the transaction's session
+ * with application_name and the mapped QoS.
  */
 class VClusterTaggingIT {
 
-    private static DataSource ds;
-    private static boolean reachable;
+	private static DataSource ds;
 
-    @BeforeAll
-    static void connect() {
-        ds = TestSupport.dataSource();
-        reachable = TestSupport.reachable(ds);
-    }
+	private static boolean reachable;
 
-    @BeforeEach
-    void requireCluster() {
-        Assumptions.assumeTrue(reachable, "CockroachDB not reachable; skipping");
-    }
+	@BeforeAll
+	static void connect() {
+		ds = TestSupport.dataSource();
+		reachable = TestSupport.reachable(ds);
+	}
 
-    /** Reads the session tags inside the current transaction. */
-    private static String[] readTags(java.sql.Connection c) throws SQLException {
-        String qos;
-        String app;
-        try (Statement s = c.createStatement();
-             ResultSet rs = s.executeQuery("SHOW default_transaction_quality_of_service")) {
-            rs.next();
-            qos = rs.getString(1);
-        }
-        try (Statement s = c.createStatement();
-             ResultSet rs = s.executeQuery("SHOW application_name")) {
-            rs.next();
-            app = rs.getString(1);
-        }
-        return new String[]{qos, app};
-    }
+	@BeforeEach
+	void requireCluster() {
+		Assumptions.assumeTrue(reachable, "CockroachDB not reachable; skipping");
+	}
 
-    public interface Reporter {
-        String[] report();
-    }
+	/** Reads the session tags inside the current transaction. */
+	private static String[] readTags(java.sql.Connection c) throws SQLException {
+		String qos;
+		String app;
+		try (Statement s = c.createStatement();
+				ResultSet rs = s.executeQuery("SHOW default_transaction_quality_of_service")) {
+			rs.next();
+			qos = rs.getString(1);
+		}
+		try (Statement s = c.createStatement(); ResultSet rs = s.executeQuery("SHOW application_name")) {
+			rs.next();
+			app = rs.getString(1);
+		}
+		return new String[] { qos, app };
+	}
 
-    public static final class ReporterImpl implements Reporter {
-        private final DataSource ds;
+	public interface Reporter {
 
-        public ReporterImpl(DataSource ds) {
-            this.ds = ds;
-        }
+		String[] report();
 
-        @Override
-        @VirtualCluster("analytics")
-        @Workload(Priority.HIGH)
-        public String[] report() {
-            return Crdb.tx(ds, VClusterTaggingIT::readTags);
-        }
-    }
+	}
 
-    @Test
-    void annotationsTagSessionInsideTx() {
-        Reporter reporter = Crdb.enhance((Reporter) new ReporterImpl(ds));
-        String[] tags = reporter.report();
-        assertEquals("critical", tags[0], "HIGH -> critical QoS");
-        assertEquals("analytics", tags[1], "vCluster -> application_name");
-    }
+	public static final class ReporterImpl implements Reporter {
 
-    @Test
-    void facadeVclusterTagsSession() {
-        String[] tags = Crdb.vcluster("reporting")
-                .workload(Priority.LOW)
-                .tx(ds, VClusterTaggingIT::readTags);
-        assertEquals("background", tags[0], "LOW -> background QoS");
-        assertEquals("reporting", tags[1], "vCluster -> application_name");
-    }
+		private final DataSource ds;
+
+		public ReporterImpl(DataSource ds) {
+			this.ds = ds;
+		}
+
+		@Override
+		@VirtualCluster("analytics")
+		@Workload(Priority.HIGH)
+		public String[] report() {
+			return Crdb.tx(ds, VClusterTaggingIT::readTags);
+		}
+
+	}
+
+	@Test
+	void annotationsTagSessionInsideTx() {
+		Reporter reporter = Crdb.enhance((Reporter) new ReporterImpl(ds));
+		String[] tags = reporter.report();
+		assertEquals("critical", tags[0], "HIGH -> critical QoS");
+		assertEquals("analytics", tags[1], "vCluster -> application_name");
+	}
+
+	@Test
+	void facadeVclusterTagsSession() {
+		String[] tags = Crdb.vcluster("reporting").workload(Priority.LOW).tx(ds, VClusterTaggingIT::readTags);
+		assertEquals("background", tags[0], "LOW -> background QoS");
+		assertEquals("reporting", tags[1], "vCluster -> application_name");
+	}
+
 }

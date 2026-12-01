@@ -17,9 +17,10 @@ import static java.lang.annotation.RetentionPolicy.RUNTIME;
 @Target(METHOD)
 public @interface CircuitBreaker {
 
-    /** Consecutive failures that trip the breaker into the OPEN state. */
-    int failureThreshold() default 5;
+	/** Consecutive failures that trip the breaker into the OPEN state. */
+	int failureThreshold() default 5;
 
-    /** Time the breaker stays OPEN before allowing a HALF_OPEN trial, in millis. */
-    long resetTimeoutMillis() default 30000;
+	/** Time the breaker stays OPEN before allowing a HALF_OPEN trial, in millis. */
+	long resetTimeoutMillis() default 30000;
+
 }

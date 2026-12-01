@@ -7,9 +7,9 @@ import java.util.Objects;
 import org.jspecify.annotations.Nullable;
 
 /**
- * A minimal Retrieval-Augmented Generation helper: retrieve the most similar
- * documents from a {@link VectorStore}, then hand their content to a
- * {@link ChatModel} to generate a grounded answer.
+ * A minimal Retrieval-Augmented Generation helper: retrieve the most similar documents
+ * from a {@link VectorStore}, then hand their content to a {@link ChatModel} to generate
+ * a grounded answer.
  *
  * <pre>{@code
  * var rag = new RagTemplate(vectorStore, new EchoChatModel());
@@ -18,36 +18,38 @@ import org.jspecify.annotations.Nullable;
  */
 public final class RagTemplate {
 
-    private final VectorStore store;
-    private final ChatModel chatModel;
+	private final VectorStore store;
 
-    public RagTemplate(VectorStore store, ChatModel chatModel) {
-        this.store = Objects.requireNonNull(store, "store");
-        this.chatModel = Objects.requireNonNull(chatModel, "chatModel");
-    }
+	private final ChatModel chatModel;
 
-    /** Retrieve the {@code topK} most similar documents to {@code question}. */
-    public List<VectorSearchResult> retrieve(String question, int topK) {
-        return store.similaritySearch(question, topK);
-    }
+	public RagTemplate(VectorStore store, ChatModel chatModel) {
+		this.store = Objects.requireNonNull(store, "store");
+		this.chatModel = Objects.requireNonNull(chatModel, "chatModel");
+	}
 
-    /** Retrieve with an optional SQL metadata filter. */
-    public List<VectorSearchResult> retrieve(String question, int topK, @Nullable String filter) {
-        return store.similaritySearch(question, topK, filter);
-    }
+	/** Retrieve the {@code topK} most similar documents to {@code question}. */
+	public List<VectorSearchResult> retrieve(String question, int topK) {
+		return store.similaritySearch(question, topK);
+	}
 
-    /** Retrieve context and generate a grounded answer. */
-    public String answer(String question, int topK) {
-        return answer(question, topK, null);
-    }
+	/** Retrieve with an optional SQL metadata filter. */
+	public List<VectorSearchResult> retrieve(String question, int topK, @Nullable String filter) {
+		return store.similaritySearch(question, topK, filter);
+	}
 
-    /** Retrieve context (optionally filtered) and generate a grounded answer. */
-    public String answer(String question, int topK, @Nullable String filter) {
-        List<VectorSearchResult> hits = retrieve(question, topK, filter);
-        List<String> context = new ArrayList<>(hits.size());
-        for (VectorSearchResult hit : hits) {
-            context.add(hit.content());
-        }
-        return chatModel.generate(question, context);
-    }
+	/** Retrieve context and generate a grounded answer. */
+	public String answer(String question, int topK) {
+		return answer(question, topK, null);
+	}
+
+	/** Retrieve context (optionally filtered) and generate a grounded answer. */
+	public String answer(String question, int topK, @Nullable String filter) {
+		List<VectorSearchResult> hits = retrieve(question, topK, filter);
+		List<String> context = new ArrayList<>(hits.size());
+		for (VectorSearchResult hit : hits) {
+			context.add(hit.content());
+		}
+		return chatModel.generate(question, context);
+	}
+
 }

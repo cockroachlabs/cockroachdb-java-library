@@ -8,6 +8,7 @@ import java.util.List;
 @FunctionalInterface
 public interface CdcEventHandler {
 
-    /** Handle the events for one table from one delivery. */
-    void handle(List<CdcEvent> events);
+	/** Handle the events for one table from one delivery. */
+	void handle(List<CdcEvent> events);
+
 }

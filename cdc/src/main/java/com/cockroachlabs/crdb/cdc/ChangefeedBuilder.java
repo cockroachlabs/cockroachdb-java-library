@@ -11,13 +11,13 @@ import org.jspecify.annotations.Nullable;
 /**
  * Fluent builder for a CockroachDB {@code CREATE CHANGEFEED} statement.
  *
- * <p>Produces SQL of the form:
- * <pre>{@code
+ * <p>
+ * Produces SQL of the form: <pre>{@code
  * CREATE CHANGEFEED FOR TABLE <tables> INTO '<sink>' WITH <k = 'v'>, <flag>, ...
  * }</pre>
  *
- * <p>Example:
- * <pre>{@code
+ * <p>
+ * Example: <pre>{@code
  * String sql = ChangefeedBuilder.forTables("orders", "payments")
  *         .intoWebhook("https://sink.example/cdc")
  *         .format("json")
@@ -27,169 +27,193 @@ import org.jspecify.annotations.Nullable;
  *         .toSql();
  * }</pre>
  *
- * <p>Table identifiers are validated to guard against injection; option values
- * are single-quote escaped. WITH options preserve insertion order so generated
- * SQL is deterministic.
+ * <p>
+ * Table identifiers are validated to guard against injection; option values are
+ * single-quote escaped. WITH options preserve insertion order so generated SQL is
+ * deterministic.
  */
 public final class ChangefeedBuilder {
 
-    private static final Pattern IDENT_PART = Pattern.compile("^[a-zA-Z_][a-zA-Z0-9_$]*$");
+	private static final Pattern IDENT_PART = Pattern.compile("^[a-zA-Z_][a-zA-Z0-9_$]*$");
 
-    private final List<String> tables = new ArrayList<>();
-    private final Map<String, String> options = new LinkedHashMap<>();
-    private @Nullable String sink;
+	private final List<String> tables = new ArrayList<>();
 
-    private ChangefeedBuilder() {
-    }
+	private final Map<String, String> options = new LinkedHashMap<>();
 
-    /** Begin a changefeed for one or more fully- or partially-qualified tables. */
-    public static ChangefeedBuilder forTables(String... tables) {
-        ChangefeedBuilder b = new ChangefeedBuilder();
-        for (String t : tables) {
-            b.addTable(t);
-        }
-        return b;
-    }
+	private @Nullable String sink;
 
-    /** Add another table to the changefeed. */
-    public ChangefeedBuilder addTable(String table) {
-        tables.add(validateTable(table));
-        return this;
-    }
+	private ChangefeedBuilder() {
+	}
 
-    /** Set the sink URI verbatim (e.g. {@code kafka://...}, {@code webhook-https://...}, {@code external://...}). */
-    public ChangefeedBuilder into(String sinkUri) {
-        this.sink = sinkUri;
-        return this;
-    }
+	/** Begin a changefeed for one or more fully- or partially-qualified tables. */
+	public static ChangefeedBuilder forTables(String... tables) {
+		ChangefeedBuilder b = new ChangefeedBuilder();
+		for (String t : tables) {
+			b.addTable(t);
+		}
+		return b;
+	}
 
-    /** Set an HTTPS webhook sink; the required {@code webhook-} scheme prefix is added. */
-    public ChangefeedBuilder intoWebhook(String httpsUrl) {
-        this.sink = httpsUrl.startsWith("webhook-") ? httpsUrl : "webhook-" + httpsUrl;
-        return this;
-    }
+	/** Add another table to the changefeed. */
+	public ChangefeedBuilder addTable(String table) {
+		tables.add(validateTable(table));
+		return this;
+	}
 
-    /** {@code WITH format = '<fmt>'} (e.g. {@code json}, {@code avro}, {@code csv}, {@code parquet}). */
-    public ChangefeedBuilder format(String format) {
-        return option("format", format);
-    }
+	/**
+	 * Set the sink URI verbatim (e.g. {@code kafka://...}, {@code webhook-https://...},
+	 * {@code external://...}).
+	 */
+	public ChangefeedBuilder into(String sinkUri) {
+		this.sink = sinkUri;
+		return this;
+	}
 
-    /** {@code WITH envelope = '<env>'} (e.g. {@code wrapped}, {@code bare}, {@code key_only}, {@code row}). */
-    public ChangefeedBuilder envelope(String envelope) {
-        return option("envelope", envelope);
-    }
+	/**
+	 * Set an HTTPS webhook sink; the required {@code webhook-} scheme prefix is added.
+	 */
+	public ChangefeedBuilder intoWebhook(String httpsUrl) {
+		this.sink = httpsUrl.startsWith("webhook-") ? httpsUrl : "webhook-" + httpsUrl;
+		return this;
+	}
 
-    /** {@code WITH updated} — include the MVCC timestamp of each row change. */
-    public ChangefeedBuilder updated() {
-        return flag("updated");
-    }
+	/**
+	 * {@code WITH format = '<fmt>'} (e.g. {@code json}, {@code avro}, {@code csv},
+	 * {@code parquet}).
+	 */
+	public ChangefeedBuilder format(String format) {
+		return option("format", format);
+	}
 
-    /** {@code WITH diff} — include the {@code before} image of each changed row. */
-    public ChangefeedBuilder diff() {
-        return flag("diff");
-    }
+	/**
+	 * {@code WITH envelope = '<env>'} (e.g. {@code wrapped}, {@code bare},
+	 * {@code key_only}, {@code row}).
+	 */
+	public ChangefeedBuilder envelope(String envelope) {
+		return option("envelope", envelope);
+	}
 
-    /** {@code WITH resolved} — emit resolved-timestamp checkpoints at CockroachDB's default cadence. */
-    public ChangefeedBuilder resolved() {
-        return flag("resolved");
-    }
+	/** {@code WITH updated} — include the MVCC timestamp of each row change. */
+	public ChangefeedBuilder updated() {
+		return flag("updated");
+	}
 
-    /** {@code WITH resolved = '<interval>'} — emit resolved checkpoints at the given interval (e.g. {@code 10s}). */
-    public ChangefeedBuilder resolved(String interval) {
-        return option("resolved", interval);
-    }
+	/** {@code WITH diff} — include the {@code before} image of each changed row. */
+	public ChangefeedBuilder diff() {
+		return flag("diff");
+	}
 
-    /** {@code WITH cursor = '<ts>'} — start the changefeed from a specific timestamp. */
-    public ChangefeedBuilder cursor(String timestamp) {
-        return option("cursor", timestamp);
-    }
+	/**
+	 * {@code WITH resolved} — emit resolved-timestamp checkpoints at CockroachDB's
+	 * default cadence.
+	 */
+	public ChangefeedBuilder resolved() {
+		return flag("resolved");
+	}
 
-    /** {@code WITH initial_scan = '<mode>'} (e.g. {@code yes}, {@code no}, {@code only}). */
-    public ChangefeedBuilder initialScan(String mode) {
-        return option("initial_scan", mode);
-    }
+	/**
+	 * {@code WITH resolved = '<interval>'} — emit resolved checkpoints at the given
+	 * interval (e.g. {@code 10s}).
+	 */
+	public ChangefeedBuilder resolved(String interval) {
+		return option("resolved", interval);
+	}
 
-    /** {@code WITH key_in_value} — embed the primary key in the value payload. */
-    public ChangefeedBuilder keyInValue() {
-        return flag("key_in_value");
-    }
+	/** {@code WITH cursor = '<ts>'} — start the changefeed from a specific timestamp. */
+	public ChangefeedBuilder cursor(String timestamp) {
+		return option("cursor", timestamp);
+	}
 
-    /** {@code WITH mvcc_timestamp} — include the MVCC timestamp on every emitted row. */
-    public ChangefeedBuilder mvccTimestamp() {
-        return flag("mvcc_timestamp");
-    }
+	/**
+	 * {@code WITH initial_scan = '<mode>'} (e.g. {@code yes}, {@code no}, {@code only}).
+	 */
+	public ChangefeedBuilder initialScan(String mode) {
+		return option("initial_scan", mode);
+	}
 
-    /** Set an arbitrary {@code WITH key = 'value'} option (value is escaped). */
-    public ChangefeedBuilder option(String key, String value) {
-        options.put(key, value);
-        return this;
-    }
+	/** {@code WITH key_in_value} — embed the primary key in the value payload. */
+	public ChangefeedBuilder keyInValue() {
+		return flag("key_in_value");
+	}
 
-    /** Set an arbitrary boolean {@code WITH} option (no value). */
-    public ChangefeedBuilder flag(String key) {
-        options.put(key, null);
-        return this;
-    }
+	/** {@code WITH mvcc_timestamp} — include the MVCC timestamp on every emitted row. */
+	public ChangefeedBuilder mvccTimestamp() {
+		return flag("mvcc_timestamp");
+	}
 
-    /** The tables this changefeed covers. */
-    public List<String> tables() {
-        return List.copyOf(tables);
-    }
+	/** Set an arbitrary {@code WITH key = 'value'} option (value is escaped). */
+	public ChangefeedBuilder option(String key, String value) {
+		options.put(key, value);
+		return this;
+	}
 
-    /** The configured sink URI. */
-    public @Nullable String sink() {
-        return sink;
-    }
+	/** Set an arbitrary boolean {@code WITH} option (no value). */
+	public ChangefeedBuilder flag(String key) {
+		options.put(key, null);
+		return this;
+	}
 
-    /** A copy of the WITH options (null value == flag). */
-    public Map<String, String> options() {
-        return new LinkedHashMap<>(options);
-    }
+	/** The tables this changefeed covers. */
+	public List<String> tables() {
+		return List.copyOf(tables);
+	}
 
-    /** Render the {@code CREATE CHANGEFEED} statement. */
-    public String toSql() {
-        if (tables.isEmpty()) {
-            throw new IllegalStateException("changefeed requires at least one table");
-        }
-        if (sink == null || sink.isBlank()) {
-            throw new IllegalStateException("changefeed requires a sink (call into(...) or intoWebhook(...))");
-        }
-        StringBuilder sb = new StringBuilder("CREATE CHANGEFEED FOR TABLE ");
-        sb.append(String.join(", ", tables));
-        sb.append(" INTO '").append(escape(sink)).append('\'');
-        if (!options.isEmpty()) {
-            sb.append(" WITH ");
-            List<String> parts = new ArrayList<>(options.size());
-            for (Map.Entry<String, String> e : options.entrySet()) {
-                if (e.getValue() == null) {
-                    parts.add(e.getKey());
-                } else {
-                    parts.add(e.getKey() + " = '" + escape(e.getValue()) + "'");
-                }
-            }
-            sb.append(String.join(", ", parts));
-        }
-        return sb.toString();
-    }
+	/** The configured sink URI. */
+	public @Nullable String sink() {
+		return sink;
+	}
 
-    @Override
-    public String toString() {
-        return toSql();
-    }
+	/** A copy of the WITH options (null value == flag). */
+	public Map<String, String> options() {
+		return new LinkedHashMap<>(options);
+	}
 
-    private static String validateTable(String table) {
-        if (table == null || table.isBlank()) {
-            throw new IllegalArgumentException("table name must not be blank");
-        }
-        for (String part : table.split("\\.")) {
-            if (!IDENT_PART.matcher(part).matches()) {
-                throw new IllegalArgumentException("invalid table identifier: " + table);
-            }
-        }
-        return table;
-    }
+	/** Render the {@code CREATE CHANGEFEED} statement. */
+	public String toSql() {
+		if (tables.isEmpty()) {
+			throw new IllegalStateException("changefeed requires at least one table");
+		}
+		if (sink == null || sink.isBlank()) {
+			throw new IllegalStateException("changefeed requires a sink (call into(...) or intoWebhook(...))");
+		}
+		StringBuilder sb = new StringBuilder("CREATE CHANGEFEED FOR TABLE ");
+		sb.append(String.join(", ", tables));
+		sb.append(" INTO '").append(escape(sink)).append('\'');
+		if (!options.isEmpty()) {
+			sb.append(" WITH ");
+			List<String> parts = new ArrayList<>(options.size());
+			for (Map.Entry<String, String> e : options.entrySet()) {
+				if (e.getValue() == null) {
+					parts.add(e.getKey());
+				}
+				else {
+					parts.add(e.getKey() + " = '" + escape(e.getValue()) + "'");
+				}
+			}
+			sb.append(String.join(", ", parts));
+		}
+		return sb.toString();
+	}
 
-    private static String escape(String value) {
-        return value.replace("'", "''");
-    }
+	@Override
+	public String toString() {
+		return toSql();
+	}
+
+	private static String validateTable(String table) {
+		if (table == null || table.isBlank()) {
+			throw new IllegalArgumentException("table name must not be blank");
+		}
+		for (String part : table.split("\\.")) {
+			if (!IDENT_PART.matcher(part).matches()) {
+				throw new IllegalArgumentException("invalid table identifier: " + table);
+			}
+		}
+		return table;
+	}
+
+	private static String escape(String value) {
+		return value.replace("'", "''");
+	}
+
 }

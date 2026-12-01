@@ -8,9 +8,10 @@ import java.util.List;
  */
 public interface StorageInsights {
 
-    /** Storage summary for every user table in the connection's current database. */
-    List<TableStorage> summary();
+	/** Storage summary for every user table in the connection's current database. */
+	List<TableStorage> summary();
 
-    /** Storage summary for every user table in the named database. */
-    List<TableStorage> summary(String database);
+	/** Storage summary for every user table in the named database. */
+	List<TableStorage> summary(String database);
+
 }
