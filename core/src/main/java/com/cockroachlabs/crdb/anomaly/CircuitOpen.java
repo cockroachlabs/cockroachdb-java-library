@@ -10,13 +10,13 @@ import org.jspecify.annotations.Nullable;
  */
 public record CircuitOpen(int openedFailures) implements CrdbAnomaly {
 
-    @Override
-    public @Nullable String sqlState() {
-        return null;
-    }
+	@Override
+	public @Nullable String sqlState() {
+		return null;
+	}
 
-    @Override
-    public String message() {
-        return "Circuit breaker OPEN after " + openedFailures + " consecutive failure(s)";
-    }
+	@Override
+	public String message() {
+		return "Circuit breaker OPEN after " + openedFailures + " consecutive failure(s)";
+	}
 }

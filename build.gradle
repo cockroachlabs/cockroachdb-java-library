@@ -1,6 +1,7 @@
 plugins {
     id 'java-library'
     id 'net.ltgt.errorprone' version '5.2.0' apply false
+    id 'io.spring.javaformat' version '0.0.48'
 }
 
 // ---------------------------------------------------------------------------
@@ -26,6 +27,7 @@ subprojects {
     apply plugin: 'java-library'
     apply plugin: 'maven-publish'
     apply plugin: 'net.ltgt.errorprone'
+    apply plugin: 'io.spring.javaformat'
 
     java {
         toolchain {
@@ -121,4 +123,55 @@ subprojects {
             }
         }
     }
+
+    // Code formatting, the Spring way: Spring Java Format (tabs, 120 columns,
+    // deliberately not configurable), the formatter Spring Boot uses. `./gradlew format`
+    // formats every module; `check` runs `checkFormat`, which the plugin wires in and
+    // which fails on unformatted code. A local build (no CI variable) runs `format`
+    // first, so nobody has to remember to; on CI the check catches what was never built
+    // locally. The IntelliJ IDEA, Eclipse and VS Code plugins format the same way.
+    if (System.getenv('CI') == null) {
+        tasks.named('check') { dependsOn 'format' }
+        ['compileJava', 'javadoc', 'sourcesJar', 'checkFormatMain'].each { name ->
+            tasks.named(name) { dependsOn 'formatMain' }
+        }
+        ['compileTestJava', 'checkFormatTest'].each { name ->
+            tasks.named(name) { dependsOn 'formatTest' }
+        }
+    }
+}
+
+// The examples are a separate build and don't apply the plugin (readers see the
+// example's build file plugin-free), so this build formats their sources too, via a
+// file tree over them — the Spring starter does the same for its guides and examples.
+def formatConfig = io.spring.javaformat.config.JavaFormatConfig.findFrom(projectDir)
+def exampleSources = files('examples').asFileTree.matching {
+    include '**/src/**/*.java'
+    exclude '**/build/**'
+}
+
+def formatExamples = tasks.register('formatExamples', io.spring.javaformat.gradle.tasks.Format) {
+    description = 'Apply Spring Java formatting for the example apps'
+    source = exampleSources
+}
+def checkFormatExamples = tasks.register('checkFormatExamples', io.spring.javaformat.gradle.tasks.CheckFormat) {
+    description = 'Run Spring Java formatting checks for the example apps'
+    source = exampleSources
+    reportLocation = layout.buildDirectory.file('reports/format/examples/check-format.txt').get().asFile
+}
+tasks.named('format') { dependsOn formatExamples }
+tasks.named('checkFormat') { dependsOn checkFormatExamples }
+
+tasks.matching { it.name in ['format', 'checkFormat'] }.configureEach {
+    group = 'formatting'
+}
+tasks.withType(io.spring.javaformat.gradle.tasks.FormatterTask).configureEach {
+    group = 'formatting'
+    encoding = 'UTF-8'
+    indentationStyle.convention(formatConfig.indentationStyle)
+    javaBaseline.convention(formatConfig.javaBaseline)
+}
+
+if (System.getenv('CI') == null) {
+    checkFormatExamples.configure { dependsOn formatExamples }
 }

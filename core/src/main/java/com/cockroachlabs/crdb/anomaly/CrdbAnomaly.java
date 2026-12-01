@@ -7,11 +7,12 @@ import org.jspecify.annotations.Nullable;
  * exhaustive pattern-matching {@code switch} (no {@code default} needed).
  */
 public sealed interface CrdbAnomaly
-        permits SerializationConflict, ConnectionAnomaly, RetryExhausted, CircuitOpen, UnknownAnomaly {
+		permits SerializationConflict, ConnectionAnomaly, RetryExhausted, CircuitOpen, UnknownAnomaly {
 
-    /** The SQLSTATE associated with this anomaly, or {@code null} if not applicable. */
-    @Nullable String sqlState();
+	/** The SQLSTATE associated with this anomaly, or {@code null} if not applicable. */
+	@Nullable String sqlState();
 
-    /** A human-readable description of the anomaly. */
-    String message();
+	/** A human-readable description of the anomaly. */
+	String message();
+
 }
