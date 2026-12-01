@@ -89,7 +89,8 @@ loadScripts(document, 'script');</script>
 <code>CREATE / SHOW / DROP VIRTUAL CLUSTER</code> statements (these require a
 Continuum-enabled cluster). Names are validated before interpolation into DDL.
 
-<p>Works over a small <a href="VirtualClusterManager.SqlExecutor.html" title="interface in com.cockroachlabs.crdb.continuum.cloud"><code>VirtualClusterManager.SqlExecutor</code></a> so it is testable without a database;
+<p>
+Works over a small <a href="VirtualClusterManager.SqlExecutor.html" title="interface in com.cockroachlabs.crdb.continuum.cloud"><code>VirtualClusterManager.SqlExecutor</code></a> so it is testable without a database;
 <a href="#forDataSource(javax.sql.DataSource)"><code>forDataSource(DataSource)</code></a> provides a JDBC-backed executor for production.</div>
 </div>
 </section>

@@ -76,8 +76,8 @@ loadScripts(document, 'script');</script>
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/Target.html" title="class or interface in java.lang.annotation" class="external-link">@Target</a>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/ElementType.html#METHOD" title="class or interface in java.lang.annotation" class="external-link">METHOD</a>)
 </span><span class="modifiers">public @interface </span><span class="element-name type-name-label">AgentTool</span></div>
 <div class="block">Marks the annotated method as an agent-callable tool. The <code>agent</code> module's
-<code>ToolRegistry</code>/<code>CrdbAgent</code> reflect over these to expose an MCP-style
-tool surface (<code>tools/list</code> + <code>tools/call</code>).</div>
+<code>ToolRegistry</code>/<code>CrdbAgent</code> reflect over these to expose an MCP-style tool
+surface (<code>tools/list</code> + <code>tools/call</code>).</div>
 </div>
 </section>
 <section class="summary">
@@ -139,9 +139,9 @@ tool surface (<code>tools/list</code> + <code>tools/call</code>).</div>
 <h3>destructive</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="return-type">boolean</span>&nbsp;<span class="element-name">destructive</span></div>
-<div class="block">Whether this tool performs a destructive/mutating action. Destructive tools
-are hidden from listing and rejected on invocation unless the agent is
-explicitly configured to allow them.</div>
+<div class="block">Whether this tool performs a destructive/mutating action. Destructive tools are
+hidden from listing and rejected on invocation unless the agent is explicitly
+configured to allow them.</div>
 <dl class="notes">
 <dt>Default:</dt>
 <dd><code>false</code></dd>

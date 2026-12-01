@@ -86,10 +86,11 @@ loadScripts(document, 'script');</script>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
 <div class="block">Routes decoded <a href="CdcEvent.html" title="class in com.cockroachlabs.crdb.cdc"><code>CdcEvent</code></a>s to per-table <a href="CdcEventHandler.html" title="interface in com.cockroachlabs.crdb.cdc"><code>CdcEventHandler</code></a>s.
 
-<p>Register a handler per table with <a href="#register(java.lang.String,com.cockroachlabs.crdb.cdc.CdcEventHandler)"><code>register(String, CdcEventHandler)</code></a>
-and, optionally, a fallback with <a href="#registerDefault(com.cockroachlabs.crdb.cdc.CdcEventHandler)"><code>registerDefault(CdcEventHandler)</code></a> for
-tables without a specific handler. <a href="#dispatch(java.util.List)"><code>dispatch(List)</code></a> groups a mixed batch
-by table and invokes each table's handler once with that table's events.</div>
+<p>
+Register a handler per table with <a href="#register(java.lang.String,com.cockroachlabs.crdb.cdc.CdcEventHandler)"><code>register(String, CdcEventHandler)</code></a> and,
+optionally, a fallback with <a href="#registerDefault(com.cockroachlabs.crdb.cdc.CdcEventHandler)"><code>registerDefault(CdcEventHandler)</code></a> for tables
+without a specific handler. <a href="#dispatch(java.util.List)"><code>dispatch(List)</code></a> groups a mixed batch by table and
+invokes each table's handler once with that table's events.</div>
 </div>
 </section>
 <section class="summary">
@@ -121,8 +122,7 @@ by table and invokes each table's handler once with that table's events.</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>int</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#dispatch(java.util.List)" class="member-name-link">dispatch</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="CdcEvent.html" title="class in com.cockroachlabs.crdb.cdc">CdcEvent</a>&gt;&nbsp;events)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Group <code>events</code> by table and invoke the matching handler once per
-table.</div>
+<div class="block">Group <code>events</code> by table and invoke the matching handler once per table.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#hasHandlerFor(java.lang.String)" class="member-name-link">hasHandlerFor</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;table)</code></div>
@@ -220,9 +220,9 @@ table.</div>
 <h3>dispatch</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name">dispatch</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="CdcEvent.html" title="class in com.cockroachlabs.crdb.cdc">CdcEvent</a>&gt;&nbsp;events)</span></div>
-<div class="block">Group <code>events</code> by table and invoke the matching handler once per
-table. Events whose table has no specific handler go to the default
-handler if one is registered; otherwise they are silently dropped.</div>
+<div class="block">Group <code>events</code> by table and invoke the matching handler once per table.
+Events whose table has no specific handler go to the default handler if one is
+registered; otherwise they are silently dropped.</div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>the number of distinct tables dispatched to a handler</dd>

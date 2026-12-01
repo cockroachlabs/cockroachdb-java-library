@@ -101,8 +101,8 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/cdc/CdcEventDecoder.html" class="type-name-link" title="class in com.cockroachlabs.crdb.cdc">CdcEventDecoder</a> - Class in <a href="com/cockroachlabs/crdb/cdc/package-summary.html">com.cockroachlabs.crdb.cdc</a></dt>
 <dd>
-<div class="block">Parses CockroachDB changefeed webhook bodies into <a href="com/cockroachlabs/crdb/cdc/CdcEnvelope.html" title="class in com.cockroachlabs.crdb.cdc"><code>CdcEnvelope</code></a>s and
-decodes their payloads into application-facing <a href="com/cockroachlabs/crdb/cdc/CdcEvent.html" title="class in com.cockroachlabs.crdb.cdc"><code>CdcEvent</code></a>s.</div>
+<div class="block">Parses CockroachDB changefeed webhook bodies into <a href="com/cockroachlabs/crdb/cdc/CdcEnvelope.html" title="class in com.cockroachlabs.crdb.cdc"><code>CdcEnvelope</code></a>s and decodes
+their payloads into application-facing <a href="com/cockroachlabs/crdb/cdc/CdcEvent.html" title="class in com.cockroachlabs.crdb.cdc"><code>CdcEvent</code></a>s.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/cdc/CdcEventDecoder.html#%3Cinit%3E()" class="member-name-link">CdcEventDecoder()</a> - Constructor for class com.cockroachlabs.crdb.cdc.<a href="com/cockroachlabs/crdb/cdc/CdcEventDecoder.html" title="class in com.cockroachlabs.crdb.cdc">CdcEventDecoder</a></dt>
 <dd>&nbsp;</dd>
@@ -114,8 +114,8 @@ decodes their payloads into application-facing <a href="com/cockroachlabs/crdb/c
 </dd>
 <dt><a href="com/cockroachlabs/crdb/cdc/CdcPayload.html" class="type-name-link" title="class in com.cockroachlabs.crdb.cdc">CdcPayload</a> - Record Class in <a href="com/cockroachlabs/crdb/cdc/package-summary.html">com.cockroachlabs.crdb.cdc</a></dt>
 <dd>
-<div class="block">A single row change within a changefeed webhook delivery, as emitted by
-CockroachDB's <code>wrapped</code> JSON envelope.</div>
+<div class="block">A single row change within a changefeed webhook delivery, as emitted by CockroachDB's
+<code>wrapped</code> JSON envelope.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/cdc/CdcPayload.html#%3Cinit%3E(java.util.Map,java.util.Map,java.util.List,java.lang.String,java.lang.String)" class="member-name-link">CdcPayload(Map, Map, List, String, String)</a> - Constructor for record class com.cockroachlabs.crdb.cdc.<a href="com/cockroachlabs/crdb/cdc/CdcPayload.html" title="class in com.cockroachlabs.crdb.cdc">CdcPayload</a></dt>
 <dd>
@@ -147,8 +147,8 @@ CockroachDB's <code>wrapped</code> JSON envelope.</div>
 <dd>&nbsp;</dd>
 <dt><a href="com/cockroachlabs/crdb/cdc/ChangefeedWebhookHandler.html" class="type-name-link" title="class in com.cockroachlabs.crdb.cdc">ChangefeedWebhookHandler</a> - Class in <a href="com/cockroachlabs/crdb/cdc/package-summary.html">com.cockroachlabs.crdb.cdc</a></dt>
 <dd>
-<div class="block">Receives CockroachDB changefeed webhook POSTs, parses the envelope, and
-dispatches decoded events to a <a href="com/cockroachlabs/crdb/cdc/ChangefeedHandlerRegistry.html" title="class in com.cockroachlabs.crdb.cdc"><code>ChangefeedHandlerRegistry</code></a>.</div>
+<div class="block">Receives CockroachDB changefeed webhook POSTs, parses the envelope, and dispatches
+decoded events to a <a href="com/cockroachlabs/crdb/cdc/ChangefeedHandlerRegistry.html" title="class in com.cockroachlabs.crdb.cdc"><code>ChangefeedHandlerRegistry</code></a>.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/cdc/ChangefeedWebhookHandler.html#%3Cinit%3E(com.cockroachlabs.crdb.cdc.ChangefeedHandlerRegistry)" class="member-name-link">ChangefeedWebhookHandler(ChangefeedHandlerRegistry)</a> - Constructor for class com.cockroachlabs.crdb.cdc.<a href="com/cockroachlabs/crdb/cdc/ChangefeedWebhookHandler.html" title="class in com.cockroachlabs.crdb.cdc">ChangefeedWebhookHandler</a></dt>
 <dd>&nbsp;</dd>
@@ -203,8 +203,7 @@ dispatches decoded events to a <a href="com/cockroachlabs/crdb/cdc/ChangefeedHan
 </dd>
 <dt><a href="com/cockroachlabs/crdb/cdc/ChangefeedHandlerRegistry.html#dispatch(java.util.List)" class="member-name-link">dispatch(List)</a> - Method in class com.cockroachlabs.crdb.cdc.<a href="com/cockroachlabs/crdb/cdc/ChangefeedHandlerRegistry.html" title="class in com.cockroachlabs.crdb.cdc">ChangefeedHandlerRegistry</a></dt>
 <dd>
-<div class="block">Group <code>events</code> by table and invoke the matching handler once per
-table.</div>
+<div class="block">Group <code>events</code> by table and invoke the matching handler once per table.</div>
 </dd>
 </dl>
 <h2 class="title" id="I:E">E</h2>
@@ -306,8 +305,8 @@ table.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/cdc/CdcEnvelope.html#isResolved()" class="member-name-link">isResolved()</a> - Method in record class com.cockroachlabs.crdb.cdc.<a href="com/cockroachlabs/crdb/cdc/CdcEnvelope.html" title="class in com.cockroachlabs.crdb.cdc">CdcEnvelope</a></dt>
 <dd>
-<div class="block">Whether this envelope is a resolved-timestamp checkpoint (no data changes,
-just a high-watermark).</div>
+<div class="block">Whether this envelope is a resolved-timestamp checkpoint (no data changes, just a
+high-watermark).</div>
 </dd>
 </dl>
 <h2 class="title" id="I:J">J</h2>
@@ -404,11 +403,13 @@ just a high-watermark).</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/cdc/ChangefeedBuilder.html#resolved()" class="member-name-link">resolved()</a> - Method in class com.cockroachlabs.crdb.cdc.<a href="com/cockroachlabs/crdb/cdc/ChangefeedBuilder.html" title="class in com.cockroachlabs.crdb.cdc">ChangefeedBuilder</a></dt>
 <dd>
-<div class="block"><code>WITH resolved</code> — emit resolved-timestamp checkpoints at CockroachDB's default cadence.</div>
+<div class="block"><code>WITH resolved</code> — emit resolved-timestamp checkpoints at CockroachDB's
+default cadence.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/cdc/ChangefeedBuilder.html#resolved(java.lang.String)" class="member-name-link">resolved(String)</a> - Method in class com.cockroachlabs.crdb.cdc.<a href="com/cockroachlabs/crdb/cdc/ChangefeedBuilder.html" title="class in com.cockroachlabs.crdb.cdc">ChangefeedBuilder</a></dt>
 <dd>
-<div class="block"><code>WITH resolved = '&lt;interval&gt;'</code> — emit resolved checkpoints at the given interval (e.g.</div>
+<div class="block"><code>WITH resolved = '&lt;interval&gt;'</code> — emit resolved checkpoints at the given
+interval (e.g.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/cdc/ChangefeedManager.html#resume(long)" class="member-name-link">resume(long)</a> - Method in class com.cockroachlabs.crdb.cdc.<a href="com/cockroachlabs/crdb/cdc/ChangefeedManager.html" title="class in com.cockroachlabs.crdb.cdc">ChangefeedManager</a></dt>
 <dd>

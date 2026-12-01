@@ -75,12 +75,12 @@ loadScripts(document, 'script');</script>
 <hr>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="modifiers">public interface </span><span class="element-name type-name-label">EmbeddingProvider</span></div>
-<div class="block">Converts text into a vector embedding for storage in a CockroachDB
-<code>VECTOR</code> column. Implementations wrap a specific provider (OpenAI,
-Ollama, a local model, etc.).
+<div class="block">Converts text into a vector embedding for storage in a CockroachDB <code>VECTOR</code>
+column. Implementations wrap a specific provider (OpenAI, Ollama, a local model, etc.).
 
-<p><a href="#dimensions()"><code>dimensions()</code></a> must equal the <code>VECTOR(dims)</code> column width used
-by the <a href="VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorStore</code></a>/<a href="VectorSearchTemplate.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorSearchTemplate</code></a>.</div>
+<p>
+<a href="#dimensions()"><code>dimensions()</code></a> must equal the <code>VECTOR(dims)</code> column width used by the
+<a href="VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorStore</code></a>/<a href="VectorSearchTemplate.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorSearchTemplate</code></a>.</div>
 </div>
 </section>
 <section class="summary">
@@ -125,7 +125,8 @@ by the <a href="VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><co
 <h3>embed</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="return-type">float[]</span>&nbsp;<span class="element-name">embed</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;text)</span></div>
-<div class="block">Embed a single piece of text. The returned array length must equal <a href="#dimensions()"><code>dimensions()</code></a>.</div>
+<div class="block">Embed a single piece of text. The returned array length must equal
+<a href="#dimensions()"><code>dimensions()</code></a>.</div>
 </div>
 </section>
 </li>

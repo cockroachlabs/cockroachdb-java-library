@@ -65,14 +65,15 @@ loadScripts(document, 'script');</script>
 <div class="package-signature"><span class="annotations">@NullMarked
 </span>package <span class="element-name">com.cockroachlabs.crdb.spi</span></div>
 <section class="package-description" id="package-description">
-<div class="block">Service-provider interfaces and value types for the Cockroach Continuum
-surfaces exposed through <a href="../Crdb.html" title="class in com.cockroachlabs.crdb"><code>Crdb</code></a>.
+<div class="block">Service-provider interfaces and value types for the Cockroach Continuum surfaces
+exposed through <a href="../Crdb.html" title="class in com.cockroachlabs.crdb"><code>Crdb</code></a>.
 
-<p>The interfaces and records live in <code>core</code> (dependency-free) while the
-implementations live in the <code>continuum</code> module and are discovered at
-runtime via <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ServiceLoader.html" title="class or interface in java.util" class="external-link"><code>ServiceLoader</code></a>. This keeps <code>core</code> clean and
-lets callers use <code>Crdb.storage(...)</code> / <code>Crdb.aegis(...)</code> without a
-compile-time dependency on the implementation.</div>
+<p>
+The interfaces and records live in <code>core</code> (dependency-free) while the
+implementations live in the <code>continuum</code> module and are discovered at runtime via
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ServiceLoader.html" title="class or interface in java.util" class="external-link"><code>ServiceLoader</code></a>. This keeps <code>core</code> clean and lets callers use
+<code>Crdb.storage(...)</code> / <code>Crdb.aegis(...)</code> without a compile-time dependency
+on the implementation.</div>
 </section>
 </div>
 <section class="summary">
@@ -85,9 +86,9 @@ compile-time dependency on the implementation.</div>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color"><a href="../package-summary.html">com.cockroachlabs.crdb</a></div>
 <div class="col-last even-row-color">
-<div class="block">CockroachDB pure-Java library — a framework-free, annotation-driven toolkit
-that makes CockroachDB anomaly handling (serialization-conflict retries,
-circuit breaking) disappear behind runtime dynamic proxies.</div>
+<div class="block">CockroachDB pure-Java library — a framework-free, annotation-driven toolkit that makes
+CockroachDB anomaly handling (serialization-conflict retries, circuit breaking)
+disappear behind runtime dynamic proxies.</div>
 </div>
 </div>
 </div>
@@ -114,8 +115,7 @@ recommendations, plus an <a href="AegisClient.html#emit(com.cockroachlabs.crdb.s
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab4"><a href="AppEvent.html" title="class in com.cockroachlabs.crdb.spi">AppEvent</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab4">
-<div class="block">An application-level operational signal emitted to Cockroach Aegis (the
-"exhaust").</div>
+<div class="block">An application-level operational signal emitted to Cockroach Aegis (the "exhaust").</div>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab4"><a href="Finding.html" title="class in com.cockroachlabs.crdb.spi">Finding</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab4">

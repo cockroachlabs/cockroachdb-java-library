@@ -95,20 +95,21 @@ loadScripts(document, 'script');</script>
 <div class="type-signature"><span class="modifiers">public final class </span><span class="element-name type-name-label">ChangefeedWebhookHandler</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>
 implements <a href="https://docs.oracle.com/en/java/javase/25/docs/api/jdk.httpserver/com/sun/net/httpserver/HttpHandler.html" title="class or interface in com.sun.net.httpserver" class="external-link">HttpHandler</a></span></div>
-<div class="block">Receives CockroachDB changefeed webhook POSTs, parses the envelope, and
-dispatches decoded events to a <a href="ChangefeedHandlerRegistry.html" title="class in com.cockroachlabs.crdb.cdc"><code>ChangefeedHandlerRegistry</code></a>. Resolved
-timestamps are delivered to an optional callback instead of the registry.
+<div class="block">Receives CockroachDB changefeed webhook POSTs, parses the envelope, and dispatches
+decoded events to a <a href="ChangefeedHandlerRegistry.html" title="class in com.cockroachlabs.crdb.cdc"><code>ChangefeedHandlerRegistry</code></a>. Resolved timestamps are
+delivered to an optional callback instead of the registry.
 
-<p>Implements <a href="https://docs.oracle.com/en/java/javase/25/docs/api/jdk.httpserver/com/sun/net/httpserver/HttpHandler.html" title="class or interface in com.sun.net.httpserver" class="external-link"><code>HttpHandler</code></a> so it can be mounted directly on a JDK
-<code>HttpServer</code>:
-<pre><code>var handler = new ChangefeedWebhookHandler(registry).onResolved(ts -&gt; checkpoint(ts));
+<p>
+Implements <a href="https://docs.oracle.com/en/java/javase/25/docs/api/jdk.httpserver/com/sun/net/httpserver/HttpHandler.html" title="class or interface in com.sun.net.httpserver" class="external-link"><code>HttpHandler</code></a> so it can be mounted directly on a JDK
+<code>HttpServer</code>: <pre><code>var handler = new ChangefeedWebhookHandler(registry).onResolved(ts -&gt; checkpoint(ts));
 var server = HttpServer.create(new InetSocketAddress(8443), 0);
 server.createContext("/cdc", handler);
 server.start();
 </code></pre>
 
-<p>The core parsing/dispatch logic is also exposed as <a href="#handleBody(java.lang.String)"><code>handleBody(String)</code></a>
-so it can be unit-tested without an HTTP server.</div>
+<p>
+The core parsing/dispatch logic is also exposed as <a href="#handleBody(java.lang.String)"><code>handleBody(String)</code></a> so it
+can be unit-tested without an HTTP server.</div>
 </div>
 </section>
 <section class="summary">
@@ -265,9 +266,9 @@ so it can be unit-tested without an HTTP server.</div>
 <h3>handleBody</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">int</span>&nbsp;<span class="element-name">handleBody</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;body)</span></div>
-<div class="block">Parse a raw webhook body and dispatch it. A resolved-timestamp envelope
-invokes the <a href="#onResolved(java.util.function.Consumer)"><code>onResolved(Consumer)</code></a> callback (if set) and returns 0;
-a data envelope is decoded and dispatched via the registry.</div>
+<div class="block">Parse a raw webhook body and dispatch it. A resolved-timestamp envelope invokes the
+<a href="#onResolved(java.util.function.Consumer)"><code>onResolved(Consumer)</code></a> callback (if set) and returns 0; a data envelope is
+decoded and dispatched via the registry.</div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>the number of tables dispatched (0 for a resolved checkpoint)</dd>

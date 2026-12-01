@@ -82,11 +82,11 @@ loadScripts(document, 'script');</script>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="modifiers">public final class </span><span class="element-name type-name-label">RetrySimulator</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
-<div class="block">Simulates CockroachDB serialization failures for a configurable number of
-attempts, then succeeds. Throws <a href="SimulatedRetryException.html" title="class in com.cockroachlabs.crdb.testing"><code>SimulatedRetryException</code></a> (SQLSTATE
-<code>40001</code>) for the first <code>failCount</code> calls, so it drives the core
-<code>RetryEngine</code>/<code>TransactionTemplate</code> retry path deterministically
-without a live database. Thread-safe.</div>
+<div class="block">Simulates CockroachDB serialization failures for a configurable number of attempts,
+then succeeds. Throws <a href="SimulatedRetryException.html" title="class in com.cockroachlabs.crdb.testing"><code>SimulatedRetryException</code></a> (SQLSTATE <code>40001</code>) for the
+first <code>failCount</code> calls, so it drives the core
+<code>RetryEngine</code>/<code>TransactionTemplate</code> retry path deterministically without a
+live database. Thread-safe.</div>
 </div>
 </section>
 <section class="summary">

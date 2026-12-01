@@ -65,14 +65,15 @@ loadScripts(document, 'script');</script>
 <section class="package-description" id="package-description">
 <div class="block">Testing utilities for applications built on the library.
 
-<p><a href="CockroachHarness.html" title="class in com.cockroachlabs.crdb.testing"><code>CockroachHarness</code></a> provides a
+<p>
+<a href="CockroachHarness.html" title="class in com.cockroachlabs.crdb.testing"><code>CockroachHarness</code></a> provides a
 Testcontainers-backed or external CockroachDB node for integration tests;
-<a href="ConcurrencyRunner.html" title="class in com.cockroachlabs.crdb.testing"><code>ConcurrencyRunner</code></a> drives a task on many
-threads from a shared barrier to stress serialization behavior, with
-<a href="SerializationConflicts.html" title="class in com.cockroachlabs.crdb.testing"><code>SerializationConflicts</code></a> supplying a
-ready-made conflict workload. <a href="RetrySimulator.html" title="class in com.cockroachlabs.crdb.testing"><code>RetrySimulator</code></a>
-and <a href="SimulatedRetryException.html" title="class in com.cockroachlabs.crdb.testing"><code>SimulatedRetryException</code></a> exercise the
-core retry path deterministically without a live database.</div>
+<a href="ConcurrencyRunner.html" title="class in com.cockroachlabs.crdb.testing"><code>ConcurrencyRunner</code></a> drives a task on many threads
+from a shared barrier to stress serialization behavior, with
+<a href="SerializationConflicts.html" title="class in com.cockroachlabs.crdb.testing"><code>SerializationConflicts</code></a> supplying a ready-made
+conflict workload. <a href="RetrySimulator.html" title="class in com.cockroachlabs.crdb.testing"><code>RetrySimulator</code></a> and
+<a href="SimulatedRetryException.html" title="class in com.cockroachlabs.crdb.testing"><code>SimulatedRetryException</code></a> exercise the core retry
+path deterministically without a live database.</div>
 </section>
 </div>
 <section class="summary">
@@ -89,8 +90,8 @@ core retry path deterministically without a live database.</div>
 <div class="block">A CockroachDB test harness with two backends:
 
 
-  <b>container</b> — spins up an ephemeral single-node CockroachDB via
-      Testcontainers (<a href="CockroachHarness.html#container()"><code>CockroachHarness.container()</code></a>).</div>
+<b>container</b> — spins up an ephemeral single-node CockroachDB via Testcontainers
+(<a href="CockroachHarness.html#container()"><code>CockroachHarness.container()</code></a>).</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab4"><a href="ConcurrencyResult.html" title="class in com.cockroachlabs.crdb.testing">ConcurrencyResult</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab4">
@@ -98,8 +99,8 @@ core retry path deterministically without a live database.</div>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab2"><a href="ConcurrencyRunner.html" title="class in com.cockroachlabs.crdb.testing">ConcurrencyRunner</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab2">
-<div class="block">Spawns multiple threads that execute a task concurrently, releasing them from a
-common barrier to maximize contention.</div>
+<div class="block">Spawns multiple threads that execute a task concurrently, releasing them from a common
+barrier to maximize contention.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab1"><a href="ConcurrencyRunner.ConcurrentTask.html" title="interface in com.cockroachlabs.crdb.testing">ConcurrencyRunner.ConcurrentTask</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab1">
@@ -107,8 +108,8 @@ common barrier to maximize contention.</div>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab2"><a href="RetrySimulator.html" title="class in com.cockroachlabs.crdb.testing">RetrySimulator</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab2">
-<div class="block">Simulates CockroachDB serialization failures for a configurable number of
-attempts, then succeeds.</div>
+<div class="block">Simulates CockroachDB serialization failures for a configurable number of attempts,
+then succeeds.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab2"><a href="SerializationConflicts.html" title="class in com.cockroachlabs.crdb.testing">SerializationConflicts</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab2">

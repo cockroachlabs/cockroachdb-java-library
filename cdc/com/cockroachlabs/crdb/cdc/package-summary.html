@@ -65,17 +65,19 @@ loadScripts(document, 'script');</script>
 <section class="package-description" id="package-description">
 <div class="block">CockroachDB Change Data Capture (CDC) integration.
 
-<p><a href="ChangefeedBuilder.html" title="class in com.cockroachlabs.crdb.cdc"><code>ChangefeedBuilder</code></a> renders
+<p>
+<a href="ChangefeedBuilder.html" title="class in com.cockroachlabs.crdb.cdc"><code>ChangefeedBuilder</code></a> renders
 <code>CREATE CHANGEFEED ... INTO ... WITH ...</code> SQL;
-<a href="ChangefeedManager.html" title="class in com.cockroachlabs.crdb.cdc"><code>ChangefeedManager</code></a> creates and controls the
-resulting jobs over a <code>DataSource</code>. Incoming webhook deliveries are
-parsed by <a href="CdcEventDecoder.html" title="class in com.cockroachlabs.crdb.cdc"><code>CdcEventDecoder</code></a> into
+<a href="ChangefeedManager.html" title="class in com.cockroachlabs.crdb.cdc"><code>ChangefeedManager</code></a> creates and controls the resulting
+jobs over a <code>DataSource</code>. Incoming webhook deliveries are parsed by
+<a href="CdcEventDecoder.html" title="class in com.cockroachlabs.crdb.cdc"><code>CdcEventDecoder</code></a> into
 <a href="CdcEnvelope.html" title="class in com.cockroachlabs.crdb.cdc"><code>CdcEnvelope</code></a>/<a href="CdcEvent.html" title="class in com.cockroachlabs.crdb.cdc"><code>CdcEvent</code></a>
 records and routed to per-table handlers by
-<a href="ChangefeedHandlerRegistry.html" title="class in com.cockroachlabs.crdb.cdc"><code>ChangefeedHandlerRegistry</code></a>, wired to a JDK
-HTTP server through <a href="ChangefeedWebhookHandler.html" title="class in com.cockroachlabs.crdb.cdc"><code>ChangefeedWebhookHandler</code></a>.
+<a href="ChangefeedHandlerRegistry.html" title="class in com.cockroachlabs.crdb.cdc"><code>ChangefeedHandlerRegistry</code></a>, wired to a JDK HTTP
+server through <a href="ChangefeedWebhookHandler.html" title="class in com.cockroachlabs.crdb.cdc"><code>ChangefeedWebhookHandler</code></a>.
 
-<p>JSON (de)serialization uses Jackson, confined to this module.</div>
+<p>
+JSON (de)serialization uses Jackson, confined to this module.</div>
 </section>
 </div>
 <section class="summary">
@@ -98,8 +100,8 @@ HTTP server through <a href="ChangefeedWebhookHandler.html" title="class in com.
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab2"><a href="CdcEventDecoder.html" title="class in com.cockroachlabs.crdb.cdc">CdcEventDecoder</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab2">
-<div class="block">Parses CockroachDB changefeed webhook bodies into <a href="CdcEnvelope.html" title="class in com.cockroachlabs.crdb.cdc"><code>CdcEnvelope</code></a>s and
-decodes their payloads into application-facing <a href="CdcEvent.html" title="class in com.cockroachlabs.crdb.cdc"><code>CdcEvent</code></a>s.</div>
+<div class="block">Parses CockroachDB changefeed webhook bodies into <a href="CdcEnvelope.html" title="class in com.cockroachlabs.crdb.cdc"><code>CdcEnvelope</code></a>s and decodes
+their payloads into application-facing <a href="CdcEvent.html" title="class in com.cockroachlabs.crdb.cdc"><code>CdcEvent</code></a>s.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab1"><a href="CdcEventHandler.html" title="interface in com.cockroachlabs.crdb.cdc">CdcEventHandler</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab1">
@@ -107,8 +109,8 @@ decodes their payloads into application-facing <a href="CdcEvent.html" title="cl
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab4"><a href="CdcPayload.html" title="class in com.cockroachlabs.crdb.cdc">CdcPayload</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab4">
-<div class="block">A single row change within a changefeed webhook delivery, as emitted by
-CockroachDB's <code>wrapped</code> JSON envelope.</div>
+<div class="block">A single row change within a changefeed webhook delivery, as emitted by CockroachDB's
+<code>wrapped</code> JSON envelope.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab2"><a href="ChangefeedBuilder.html" title="class in com.cockroachlabs.crdb.cdc">ChangefeedBuilder</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab2">
@@ -128,8 +130,8 @@ CockroachDB's <code>wrapped</code> JSON envelope.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab2"><a href="ChangefeedWebhookHandler.html" title="class in com.cockroachlabs.crdb.cdc">ChangefeedWebhookHandler</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab2">
-<div class="block">Receives CockroachDB changefeed webhook POSTs, parses the envelope, and
-dispatches decoded events to a <a href="ChangefeedHandlerRegistry.html" title="class in com.cockroachlabs.crdb.cdc"><code>ChangefeedHandlerRegistry</code></a>.</div>
+<div class="block">Receives CockroachDB changefeed webhook POSTs, parses the envelope, and dispatches
+decoded events to a <a href="ChangefeedHandlerRegistry.html" title="class in com.cockroachlabs.crdb.cdc"><code>ChangefeedHandlerRegistry</code></a>.</div>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab3"><a href="Operation.html" title="enum class in com.cockroachlabs.crdb.cdc">Operation</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab3">

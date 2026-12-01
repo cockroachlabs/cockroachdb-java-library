@@ -70,8 +70,8 @@ loadScripts(document, 'script');</script>
 <div class="block">A CockroachDB test harness with two backends:
 
 
-  <b>container</b> — spins up an ephemeral single-node CockroachDB via
-      Testcontainers (<a href="com/cockroachlabs/crdb/testing/CockroachHarness.html#container()"><code>CockroachHarness.container()</code></a>).</div>
+<b>container</b> — spins up an ephemeral single-node CockroachDB via Testcontainers
+(<a href="com/cockroachlabs/crdb/testing/CockroachHarness.html#container()"><code>CockroachHarness.container()</code></a>).</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/testing/package-summary.html">com.cockroachlabs.crdb.testing</a> - package com.cockroachlabs.crdb.testing</dt>
 <dd>
@@ -87,8 +87,8 @@ loadScripts(document, 'script');</script>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/testing/ConcurrencyRunner.html" class="type-name-link" title="class in com.cockroachlabs.crdb.testing">ConcurrencyRunner</a> - Class in <a href="com/cockroachlabs/crdb/testing/package-summary.html">com.cockroachlabs.crdb.testing</a></dt>
 <dd>
-<div class="block">Spawns multiple threads that execute a task concurrently, releasing them from a
-common barrier to maximize contention.</div>
+<div class="block">Spawns multiple threads that execute a task concurrently, releasing them from a common
+barrier to maximize contention.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/testing/ConcurrencyRunner.html#%3Cinit%3E(int,int)" class="member-name-link">ConcurrencyRunner(int, int)</a> - Constructor for class com.cockroachlabs.crdb.testing.<a href="com/cockroachlabs/crdb/testing/ConcurrencyRunner.html" title="class in com.cockroachlabs.crdb.testing">ConcurrencyRunner</a></dt>
 <dd>&nbsp;</dd>
@@ -166,10 +166,9 @@ invocations; thereafter invoke and return <code>work</code>'s result.</div>
 <dl class="index">
 <dt><a href="com/cockroachlabs/crdb/testing/SerializationConflicts.html#incrementTask(javax.sql.DataSource,java.lang.String,java.lang.String)" class="member-name-link">incrementTask(DataSource, String, String)</a> - Static method in class com.cockroachlabs.crdb.testing.<a href="com/cockroachlabs/crdb/testing/SerializationConflicts.html" title="class in com.cockroachlabs.crdb.testing">SerializationConflicts</a></dt>
 <dd>
-<div class="block">A <a href="com/cockroachlabs/crdb/testing/ConcurrencyRunner.ConcurrentTask.html" title="interface in com.cockroachlabs.crdb.testing"><code>ConcurrencyRunner.ConcurrentTask</code></a> that increments a counter row
-inside an explicit <code>SERIALIZABLE</code> transaction via read-then-write,
-with a brief pause between the read and the write to widen the conflict
-window.</div>
+<div class="block">A <a href="com/cockroachlabs/crdb/testing/ConcurrencyRunner.ConcurrentTask.html" title="interface in com.cockroachlabs.crdb.testing"><code>ConcurrencyRunner.ConcurrentTask</code></a> that increments a counter row inside an
+explicit <code>SERIALIZABLE</code> transaction via read-then-write, with a brief pause
+between the read and the write to widen the conflict window.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/testing/RetrySimulator.html#invocations()" class="member-name-link">invocations()</a> - Method in class com.cockroachlabs.crdb.testing.<a href="com/cockroachlabs/crdb/testing/RetrySimulator.html" title="class in com.cockroachlabs.crdb.testing">RetrySimulator</a></dt>
 <dd>
@@ -199,8 +198,8 @@ window.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/testing/RetrySimulator.html" class="type-name-link" title="class in com.cockroachlabs.crdb.testing">RetrySimulator</a> - Class in <a href="com/cockroachlabs/crdb/testing/package-summary.html">com.cockroachlabs.crdb.testing</a></dt>
 <dd>
-<div class="block">Simulates CockroachDB serialization failures for a configurable number of
-attempts, then succeeds.</div>
+<div class="block">Simulates CockroachDB serialization failures for a configurable number of attempts,
+then succeeds.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/testing/RetrySimulator.html#%3Cinit%3E(int)" class="member-name-link">RetrySimulator(int)</a> - Constructor for class com.cockroachlabs.crdb.testing.<a href="com/cockroachlabs/crdb/testing/RetrySimulator.html" title="class in com.cockroachlabs.crdb.testing">RetrySimulator</a></dt>
 <dd>

@@ -90,13 +90,13 @@ loadScripts(document, 'script');</script>
 <div class="type-signature"><span class="modifiers">public final class </span><span class="element-name type-name-label">AegisExhaust</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>
 implements com.cockroachlabs.crdb.observe.CrdbEventListener, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/AutoCloseable.html" title="class or interface in java.lang" class="external-link">AutoCloseable</a></span></div>
-<div class="block">Feeds application-level operational signals (retries, retry exhaustion, circuit
-trips) into a Cockroach Aegis <code>AegisClient</code> as <code>AppEvent</code>s.
+<div class="block">Feeds application-level operational signals (retries, retry exhaustion, circuit trips)
+into a Cockroach Aegis <code>AegisClient</code> as <code>AppEvent</code>s.
 
-<p>It attaches to the core <code>CrdbEvents</code> bus as a <code>CrdbEventListener</code>,
-so coupling stays light: with Aegis disabled nothing registers and the engine
-pays only for atomic counters. The timestamp source is injectable for
-deterministic tests.</div>
+<p>
+It attaches to the core <code>CrdbEvents</code> bus as a <code>CrdbEventListener</code>, so
+coupling stays light: with Aegis disabled nothing registers and the engine pays only
+for atomic counters. The timestamp source is injectable for deterministic tests.</div>
 </div>
 </section>
 <section class="summary">

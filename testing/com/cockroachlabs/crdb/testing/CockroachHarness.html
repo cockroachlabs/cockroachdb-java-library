@@ -96,17 +96,16 @@ implements <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base
 <div class="block">A CockroachDB test harness with two backends:
 
 <ul>
-  <li><b>container</b> — spins up an ephemeral single-node CockroachDB via
-      Testcontainers (<a href="#container()"><code>container()</code></a>). Requires Docker <em>at test
-      runtime</em> only; this class compiles and links without a running
-      Docker daemon.</li>
-  <li><b>external</b> — targets an already-running node by JDBC URL
-      (<a href="#external(java.lang.String)"><code>external(String)</code></a>), e.g. a local dev cluster or a CI service.</li>
+<li><b>container</b> — spins up an ephemeral single-node CockroachDB via Testcontainers
+(<a href="#container()"><code>container()</code></a>). Requires Docker <em>at test runtime</em> only; this class
+compiles and links without a running Docker daemon.</li>
+<li><b>external</b> — targets an already-running node by JDBC URL
+(<a href="#external(java.lang.String)"><code>external(String)</code></a>), e.g. a local dev cluster or a CI service.</li>
 </ul>
 
-<p><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/AutoCloseable.html" title="class or interface in java.lang" class="external-link"><code>AutoCloseable</code></a> so it can be used in try-with-resources; closing a
-container-backed harness stops the container, while closing an external one is
-a no-op.</div>
+<p>
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/AutoCloseable.html" title="class or interface in java.lang" class="external-link"><code>AutoCloseable</code></a> so it can be used in try-with-resources; closing a
+container-backed harness stops the container, while closing an external one is a no-op.</div>
 </div>
 </section>
 <section class="summary">
@@ -256,8 +255,8 @@ a no-op.</div>
 <h3>start</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="CockroachHarness.html" title="class in com.cockroachlabs.crdb.testing">CockroachHarness</a></span>&nbsp;<span class="element-name">start</span>()</div>
-<div class="block">Start the container backend (no-op for the external backend). Requires
-Docker to be available.</div>
+<div class="block">Start the container backend (no-op for the external backend). Requires Docker to be
+available.</div>
 </div>
 </section>
 </li>

@@ -73,15 +73,17 @@ loadScripts(document, 'script');</script>
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/Retention.html" title="class or interface in java.lang.annotation" class="external-link">@Retention</a>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/RetentionPolicy.html#RUNTIME" title="class or interface in java.lang.annotation" class="external-link">RUNTIME</a>)
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/Target.html" title="class or interface in java.lang.annotation" class="external-link">@Target</a>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/ElementType.html#METHOD" title="class or interface in java.lang.annotation" class="external-link">METHOD</a>)
 </span><span class="modifiers">public @interface </span><span class="element-name type-name-label">VirtualCluster</span></div>
-<div class="block">Routes the annotated method to a Cockroach vCluster (virtual cluster) for
-workload isolation on shared capacity.
+<div class="block">Routes the annotated method to a Cockroach vCluster (virtual cluster) for workload
+isolation on shared capacity.
 
-<p>When a proxied method carrying this annotation opens a transaction, the
-value is applied as <code>SET LOCAL application_name</code> to tag the session.
-Combine with <a href="Workload.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>Workload</code></a> to also set the transaction QoS.
+<p>
+When a proxied method carrying this annotation opens a transaction, the value is
+applied as <code>SET LOCAL application_name</code> to tag the session. Combine with
+<a href="Workload.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>Workload</code></a> to also set the transaction QoS.
 
-<p><b>Scope (v1):</b> workload tagging/QoS. Routing to a distinct vCluster
-endpoint is platform-dependent and not performed here.</div>
+<p>
+<b>Scope (v1):</b> workload tagging/QoS. Routing to a distinct vCluster endpoint is
+platform-dependent and not performed here.</div>
 </div>
 </section>
 <section class="summary">

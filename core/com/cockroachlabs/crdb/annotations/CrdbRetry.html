@@ -75,12 +75,13 @@ loadScripts(document, 'script');</script>
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/Retention.html" title="class or interface in java.lang.annotation" class="external-link">@Retention</a>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/RetentionPolicy.html#RUNTIME" title="class or interface in java.lang.annotation" class="external-link">RUNTIME</a>)
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/Target.html" title="class or interface in java.lang.annotation" class="external-link">@Target</a>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/ElementType.html#METHOD" title="class or interface in java.lang.annotation" class="external-link">METHOD</a>)
 </span><span class="modifiers">public @interface </span><span class="element-name type-name-label">CrdbRetry</span></div>
-<div class="block">Retries the annotated method on CockroachDB serialization anomalies
-(SQLSTATE <code>40001</code> / <code>40P01</code>) using adaptive exponential backoff.
+<div class="block">Retries the annotated method on CockroachDB serialization anomalies (SQLSTATE
+<code>40001</code> / <code>40P01</code>) using adaptive exponential backoff.
 
-<p>Unlike <a href="Transactional.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>Transactional</code></a>, this annotation does not open a transaction;
-it simply re-invokes the method body. Combine with <a href="Transactional.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>Transactional</code></a> for
-transactional retry, or use standalone around an already-transactional unit.</div>
+<p>
+Unlike <a href="Transactional.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>Transactional</code></a>, this annotation does not open a transaction; it simply
+re-invokes the method body. Combine with <a href="Transactional.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>Transactional</code></a> for transactional retry,
+or use standalone around an already-transactional unit.</div>
 </div>
 </section>
 <section class="summary">

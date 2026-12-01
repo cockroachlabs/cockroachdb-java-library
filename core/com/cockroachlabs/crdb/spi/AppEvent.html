@@ -87,7 +87,8 @@ loadScripts(document, 'script');</script>
 <section class="class-description" id="class-description">
 <dl class="notes">
 <dt>Record Components:</dt>
-<dd><code><span id="param-kind">kind</span></code> - event kind (e.g. <code>retry</code>, <code>retry_exhausted</code>, <code>circuit_open</code>)</dd>
+<dd><code><span id="param-kind">kind</span></code> - event kind (e.g. <code>retry</code>, <code>retry_exhausted</code>,
+<code>circuit_open</code>)</dd>
 <dd><code><span id="param-source">source</span></code> - logical source of the event</dd>
 <dd><code><span id="param-attrs">attrs</span></code> - arbitrary attributes (defensively copied; immutable)</dd>
 <dd><code><span id="param-epochMillis">epochMillis</span></code> - event time in epoch milliseconds, supplied by the caller</dd>
@@ -96,9 +97,9 @@ loadScripts(document, 'script');</script>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="modifiers">public record </span><span class="element-name type-name-label">AppEvent</span>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;kind, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;source, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;&nbsp;attrs, long&nbsp;epochMillis)
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Record.html" title="class or interface in java.lang" class="external-link">Record</a></span></div>
-<div class="block">An application-level operational signal emitted to Cockroach Aegis (the
-"exhaust"). The timestamp is supplied explicitly (never read from the wall
-clock inside this type) so producers stay deterministic and testable.</div>
+<div class="block">An application-level operational signal emitted to Cockroach Aegis (the "exhaust"). The
+timestamp is supplied explicitly (never read from the wall clock inside this type) so
+producers stay deterministic and testable.</div>
 </div>
 </section>
 <section class="summary">

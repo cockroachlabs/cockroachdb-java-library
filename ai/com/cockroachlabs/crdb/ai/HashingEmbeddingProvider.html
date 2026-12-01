@@ -97,10 +97,11 @@ implements <a href="EmbeddingProvider.html" title="interface in com.cockroachlab
 whitespace-delimited tokens into a fixed-dimension bag-of-words vector and
 L2-normalizes the result.
 
-<p>It is not a semantic model, but it is stable and reproducible: identical
-text always yields the identical vector, and texts sharing tokens land close
-together under cosine distance. This makes it ideal for unit and integration
-tests and for local demos where calling a real embedding API is undesirable.</div>
+<p>
+It is not a semantic model, but it is stable and reproducible: identical text always
+yields the identical vector, and texts sharing tokens land close together under cosine
+distance. This makes it ideal for unit and integration tests and for local demos where
+calling a real embedding API is undesirable.</div>
 </div>
 </section>
 <section class="summary">
@@ -230,7 +231,8 @@ tests and for local demos where calling a real embedding API is undesirable.</di
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">float[]</span>&nbsp;<span class="element-name">embed</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;text)</span></div>
 <div class="block"><span class="description-from-type-label">Description copied from interface:&nbsp;<code><a href="EmbeddingProvider.html#embed(java.lang.String)">EmbeddingProvider</a></code></span></div>
-<div class="block">Embed a single piece of text. The returned array length must equal <a href="EmbeddingProvider.html#dimensions()"><code>EmbeddingProvider.dimensions()</code></a>.</div>
+<div class="block">Embed a single piece of text. The returned array length must equal
+<a href="EmbeddingProvider.html#dimensions()"><code>EmbeddingProvider.dimensions()</code></a>.</div>
 <dl class="notes">
 <dt>Specified by:</dt>
 <dd><code><a href="EmbeddingProvider.html#embed(java.lang.String)">embed</a></code>&nbsp;in interface&nbsp;<code><a href="EmbeddingProvider.html" title="interface in com.cockroachlabs.crdb.ai">EmbeddingProvider</a></code></dd>

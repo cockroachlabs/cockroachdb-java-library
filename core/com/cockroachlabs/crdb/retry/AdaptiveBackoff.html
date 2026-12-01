@@ -85,14 +85,15 @@ loadScripts(document, 'script');</script>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
 <div class="block">Computes backoff delays that <em>adapt</em> to observed contention.
 
-<p>The engine keeps a short rolling window of how many retries recent
-operations actually needed. When contention is high the base delay is
-lengthened (up to <a href="RetryPolicy.html#maxDelayMillis()"><code>RetryPolicy.maxDelayMillis()</code></a>); when the cluster is
-calm it shrinks back toward <a href="RetryPolicy.html#baseDelayMillis()"><code>RetryPolicy.baseDelayMillis()</code></a>. Jitter is
-drawn from an injectable <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/DoubleSupplier.html" title="class or interface in java.util.function" class="external-link"><code>DoubleSupplier</code></a>, so the class is fully
-deterministic under test.
+<p>
+The engine keeps a short rolling window of how many retries recent operations actually
+needed. When contention is high the base delay is lengthened (up to
+<a href="RetryPolicy.html#maxDelayMillis()"><code>RetryPolicy.maxDelayMillis()</code></a>); when the cluster is calm it shrinks back toward
+<a href="RetryPolicy.html#baseDelayMillis()"><code>RetryPolicy.baseDelayMillis()</code></a>. Jitter is drawn from an injectable
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/function/DoubleSupplier.html" title="class or interface in java.util.function" class="external-link"><code>DoubleSupplier</code></a>, so the class is fully deterministic under test.
 
-<p>Not thread-safe on its own; the retry engine synchronizes access.</div>
+<p>
+Not thread-safe on its own; the retry engine synchronizes access.</div>
 </div>
 </section>
 <section class="summary">
@@ -129,8 +130,8 @@ deterministic under test.
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>double</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#contentionRatio()" class="member-name-link">contentionRatio</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Contention estimate in [0, 1]: recent average retries relative to the
-policy's <code>maxRetries</code>.</div>
+<div class="block">Contention estimate in [0, 1]: recent average retries relative to the policy's
+<code>maxRetries</code>.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>long</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#nextDelayMillis(int)" class="member-name-link">nextDelayMillis</a><wbr>(int&nbsp;attempt)</code></div>
@@ -195,8 +196,8 @@ policy's <code>maxRetries</code>.</div>
 <h3>record</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">record</span><wbr><span class="parameters">(int&nbsp;retriesUsed)</span></div>
-<div class="block">Feed the observed number of retries an operation needed. Drives the
-adaptive contention estimate.</div>
+<div class="block">Feed the observed number of retries an operation needed. Drives the adaptive
+contention estimate.</div>
 </div>
 </section>
 </li>
@@ -205,8 +206,8 @@ adaptive contention estimate.</div>
 <h3>contentionRatio</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name">contentionRatio</span>()</div>
-<div class="block">Contention estimate in [0, 1]: recent average retries relative to the
-policy's <code>maxRetries</code>.</div>
+<div class="block">Contention estimate in [0, 1]: recent average retries relative to the policy's
+<code>maxRetries</code>.</div>
 </div>
 </section>
 </li>
@@ -215,9 +216,9 @@ policy's <code>maxRetries</code>.</div>
 <h3>nextDelayMillis</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">long</span>&nbsp;<span class="element-name">nextDelayMillis</span><wbr><span class="parameters">(int&nbsp;attempt)</span></div>
-<div class="block">The delay to wait before the given zero-based <code>attempt</code>.
-Guaranteed to lie within <code>[0, maxDelayMillis]</code>, and (with zero
-jitter) to be non-decreasing in <code>attempt</code>.</div>
+<div class="block">The delay to wait before the given zero-based <code>attempt</code>. Guaranteed to lie
+within <code>[0, maxDelayMillis]</code>, and (with zero jitter) to be non-decreasing in
+<code>attempt</code>.</div>
 </div>
 </section>
 </li>

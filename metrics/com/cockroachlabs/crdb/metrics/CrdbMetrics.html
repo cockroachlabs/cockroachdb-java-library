@@ -87,15 +87,16 @@ loadScripts(document, 'script');</script>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
 <div class="block">Small facade tying a <a href="MetricsRecorder.html" title="interface in com.cockroachlabs.crdb.metrics"><code>MetricsRecorder</code></a> to the core observability bus.
 
-<p>Typical use:
-<pre><code>var metrics = CrdbMetrics.inMemory().register();
+<p>
+Typical use: <pre><code>var metrics = CrdbMetrics.inMemory().register();
 String out = metrics.timeTransaction(() -&gt; template.execute(SERIALIZABLE, true, conn -&gt; ...));
 MetricsSnapshot snap = ((InMemoryMetricsRecorder) metrics.recorder()).snapshot();
 </code></pre>
 
-<p><a href="#register()"><code>register()</code></a> attaches a <a href="CrdbMetricsListener.html" title="class in com.cockroachlabs.crdb.metrics"><code>CrdbMetricsListener</code></a> so retries and
-circuit-opens are counted automatically. <a href="#timeTransaction(java.util.concurrent.Callable)"><code>timeTransaction(Callable)</code></a> additionally
-records transaction count, success/failure, and duration.</div>
+<p>
+<a href="#register()"><code>register()</code></a> attaches a <a href="CrdbMetricsListener.html" title="class in com.cockroachlabs.crdb.metrics"><code>CrdbMetricsListener</code></a> so retries and circuit-opens
+are counted automatically. <a href="#timeTransaction(java.util.concurrent.Callable)"><code>timeTransaction(Callable)</code></a> additionally records transaction
+count, success/failure, and duration.</div>
 </div>
 </section>
 <section class="summary">
@@ -204,7 +205,8 @@ success/failure.</div>
 <h3>recorder</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="MetricsRecorder.html" title="interface in com.cockroachlabs.crdb.metrics">MetricsRecorder</a></span>&nbsp;<span class="element-name">recorder</span>()</div>
-<div class="block">The underlying recorder (e.g. cast to <a href="InMemoryMetricsRecorder.html" title="class in com.cockroachlabs.crdb.metrics"><code>InMemoryMetricsRecorder</code></a> for snapshots).</div>
+<div class="block">The underlying recorder (e.g. cast to <a href="InMemoryMetricsRecorder.html" title="class in com.cockroachlabs.crdb.metrics"><code>InMemoryMetricsRecorder</code></a> for
+snapshots).</div>
 </div>
 </section>
 </li>
@@ -232,10 +234,10 @@ success/failure.</div>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="type-parameters">&lt;T&gt;</span>&nbsp;<span class="return-type">T</span>&nbsp;<span class="element-name">timeTransaction</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/Callable.html" title="class or interface in java.util.concurrent" class="external-link">Callable</a>&lt;T&gt;&nbsp;work)</span></div>
 <div class="block">Time <code>work</code> as a single transaction, recording its duration and
-success/failure. Retries occurring inside <code>work</code> are counted
-independently via the observe bus (see <a href="#register()"><code>register()</code></a>); the retry
-count passed to <a href="MetricsRecorder.html#recordTransaction(java.time.Duration,int,boolean)"><code>MetricsRecorder.recordTransaction(Duration, int, boolean)</code></a> here is 0 because
-this helper cannot observe the inner attempt count.</div>
+success/failure. Retries occurring inside <code>work</code> are counted independently
+via the observe bus (see <a href="#register()"><code>register()</code></a>); the retry count passed to
+<a href="MetricsRecorder.html#recordTransaction(java.time.Duration,int,boolean)"><code>MetricsRecorder.recordTransaction(Duration, int, boolean)</code></a> here is 0 because this helper cannot
+observe the inner attempt count.</div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>the value produced by <code>work</code></dd>

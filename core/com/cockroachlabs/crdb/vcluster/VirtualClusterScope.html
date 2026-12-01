@@ -85,14 +85,15 @@ loadScripts(document, 'script');</script>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="modifiers">public final class </span><span class="element-name type-name-label">VirtualClusterScope</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
-<div class="block">A context-scoped executor for a Cockroach vCluster. Binds the vCluster (and
-optional workload priority) into <a href="../context/CrdbContext.html" title="class in com.cockroachlabs.crdb.context"><code>CrdbContext</code></a> for the duration of the
-work, so any <a href="../Crdb.html#tx(javax.sql.DataSource,com.cockroachlabs.crdb.tx.ConnectionCallback)"><code>Crdb.tx(DataSource, ConnectionCallback)</code></a> run inside tags
-the session (<code>SET application_name</code> + workload QoS) at transaction start.
+<div class="block">A context-scoped executor for a Cockroach vCluster. Binds the vCluster (and optional
+workload priority) into <a href="../context/CrdbContext.html" title="class in com.cockroachlabs.crdb.context"><code>CrdbContext</code></a> for the duration of the work, so any
+<a href="../Crdb.html#tx(javax.sql.DataSource,com.cockroachlabs.crdb.tx.ConnectionCallback)"><code>Crdb.tx(DataSource, ConnectionCallback)</code></a> run inside tags the session
+(<code>SET application_name</code> + workload QoS) at transaction start.
 
-<p><b>Scope (v1):</b> this performs workload <em>tagging</em> and QoS
-assignment. Routing a workload to a different vCluster endpoint is
-platform-dependent and is intentionally not faked here — that is future work.</div>
+<p>
+<b>Scope (v1):</b> this performs workload <em>tagging</em> and QoS assignment. Routing
+a workload to a different vCluster endpoint is platform-dependent and is intentionally
+not faked here — that is future work.</div>
 </div>
 </section>
 <section class="summary">
@@ -145,9 +146,9 @@ platform-dependent and is intentionally not faked here — that is future work.<
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#tx(javax.sql.DataSource,com.cockroachlabs.crdb.tx.ConnectionCallback)" class="member-name-link">tx</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/javax/sql/DataSource.html" title="class or interface in javax.sql" class="external-link">DataSource</a>&nbsp;ds,
  <a href="../tx/ConnectionCallback.html" title="interface in com.cockroachlabs.crdb.tx">ConnectionCallback</a>&lt;T&gt;&nbsp;work)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Run a SERIALIZABLE, auto-retrying transaction with this vCluster context
-bound; the transaction is tagged with <code>application_name</code> and the
-mapped workload QoS at start.</div>
+<div class="block">Run a SERIALIZABLE, auto-retrying transaction with this vCluster context bound; the
+transaction is tagged with <code>application_name</code> and the mapped workload QoS at
+start.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="VirtualClusterScope.html" title="class in com.cockroachlabs.crdb.vcluster">VirtualClusterScope</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#workload(com.cockroachlabs.crdb.annotations.Workload.Priority)" class="member-name-link">workload</a><wbr>(<a href="../annotations/Workload.Priority.html" title="enum class in com.cockroachlabs.crdb.annotations">Workload.Priority</a>&nbsp;priority)</code></div>
@@ -238,9 +239,9 @@ mapped workload QoS at start.</div>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="type-parameters">&lt;T&gt;</span>&nbsp;<span class="return-type">T</span>&nbsp;<span class="element-name">tx</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/javax/sql/DataSource.html" title="class or interface in javax.sql" class="external-link">DataSource</a>&nbsp;ds,
  <a href="../tx/ConnectionCallback.html" title="interface in com.cockroachlabs.crdb.tx">ConnectionCallback</a>&lt;T&gt;&nbsp;work)</span></div>
-<div class="block">Run a SERIALIZABLE, auto-retrying transaction with this vCluster context
-bound; the transaction is tagged with <code>application_name</code> and the
-mapped workload QoS at start.</div>
+<div class="block">Run a SERIALIZABLE, auto-retrying transaction with this vCluster context bound; the
+transaction is tagged with <code>application_name</code> and the mapped workload QoS at
+start.</div>
 </div>
 </section>
 </li>

@@ -73,27 +73,29 @@ loadScripts(document, 'script');</script>
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/Retention.html" title="class or interface in java.lang.annotation" class="external-link">@Retention</a>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/RetentionPolicy.html#RUNTIME" title="class or interface in java.lang.annotation" class="external-link">RUNTIME</a>)
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/Target.html" title="class or interface in java.lang.annotation" class="external-link">@Target</a>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/ElementType.html#TYPE" title="class or interface in java.lang.annotation" class="external-link">TYPE</a>)
 </span><span class="modifiers">public @interface </span><span class="element-name type-name-label">GlobalTable</span></div>
-<div class="block">Declares that the annotated entity's table should have the CockroachDB
-<code>GLOBAL</code> locality — optimized for low-latency reads from every region,
-at the cost of slower writes. Reference/lookup tables (currencies, feature
-flags, product catalogs) are the usual candidates.
+<div class="block">Declares that the annotated entity's table should have the CockroachDB <code>GLOBAL</code>
+locality — optimized for low-latency reads from every region, at the cost of slower
+writes. Reference/lookup tables (currencies, feature flags, product catalogs) are the
+usual candidates.
 
-<p>This annotation is <strong>declared intent only</strong>: it does not
-change the schema. Your migrations still own
-<code>ALTER TABLE ... SET LOCALITY GLOBAL</code>. Pair it with
-<a href="../Crdb.html#verifyLocality(javax.sql.DataSource,java.lang.Class...)"><code>Crdb.verifyLocality(DataSource, Class...)</code></a> to check, at an explicit
-point you choose, that the live table actually matches the annotation (and
-to get the exact fix-up SQL when it does not).
+<p>
+This annotation is <strong>declared intent only</strong>: it does not change the
+schema. Your migrations still own <code>ALTER TABLE ... SET LOCALITY GLOBAL</code>. Pair it
+with <a href="../Crdb.html#verifyLocality(javax.sql.DataSource,java.lang.Class...)"><code>Crdb.verifyLocality(DataSource, Class...)</code></a> to check, at an explicit point
+you choose, that the live table actually matches the annotation (and to get the exact
+fix-up SQL when it does not).
 
-<p>An entity must not carry both <code>@GlobalTable</code> and
-<a href="RegionalByRow.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>RegionalByRow</code></a>; that is a contradiction the check always reports.
+<p>
+An entity must not carry both <code>@GlobalTable</code> and <a href="RegionalByRow.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>RegionalByRow</code></a>; that is a
+contradiction the check always reports.
 
-<p><strong>Table-name resolution.</strong> Because this is a low-level JDBC
-library with no ORM metamodel, the table name defaults to the entity's
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Class.html#getSimpleName()" title="class or interface in java.lang" class="external-link">simple class name</a>, folded to lower case the
-way CockroachDB folds an unquoted identifier (so <code>Currency</code> resolves to
-<code>currency</code>). There is <em>no</em> camelCase-to-snake_case conversion: if
-your table is <code>feature_flags</code> but your class is <code>FeatureFlag</code>, set
+<p>
+<strong>Table-name resolution.</strong> Because this is a low-level JDBC library with
+no ORM metamodel, the table name defaults to the entity's
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Class.html#getSimpleName()" title="class or interface in java.lang" class="external-link">simple class name</a>, folded to lower case the way
+CockroachDB folds an unquoted identifier (so <code>Currency</code> resolves to
+<code>currency</code>). There is <em>no</em> camelCase-to-snake_case conversion: if your
+table is <code>feature_flags</code> but your class is <code>FeatureFlag</code>, set
 <a href="#table()"><code>table()</code></a> explicitly. The value may be schema-qualified
 (<code>"app.currencies"</code>) and may use double-quotes for names that need them
 (<code>"\"Currency\""</code>).</div>
@@ -132,10 +134,10 @@ your table is <code>feature_flags</code> but your class is <code>FeatureFlag</co
 <h3>table</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">table</span></div>
-<div class="block">The table this entity maps to, optionally schema-qualified and/or quoted.
-Empty (the default) means the entity's simple class name, folded to lower
-case. See the type-level javadoc for the resolution rules and their one
-limitation (no snake_case conversion).</div>
+<div class="block">The table this entity maps to, optionally schema-qualified and/or quoted. Empty
+(the default) means the entity's simple class name, folded to lower case. See the
+type-level javadoc for the resolution rules and their one limitation (no snake_case
+conversion).</div>
 <dl class="notes">
 <dt>Default:</dt>
 <dd><code>""</code></dd>

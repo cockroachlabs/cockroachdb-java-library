@@ -85,20 +85,21 @@ loadScripts(document, 'script');</script>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
 <div class="block">The one-stop entry point for the CockroachDB pure-Java library.
 
-<p>Two things you reach for constantly:
+<p>
+Two things you reach for constantly:
 <ul>
-  <li><a href="#enhance(T)"><code>enhance(Object)</code></a> — wrap an annotated object so retry, circuit
-      breaking, and context "just happen"; the anomaly <code>try/catch</code>
-      disappears from your code.</li>
-  <li><a href="#tx(javax.sql.DataSource,com.cockroachlabs.crdb.tx.ConnectionCallback)"><code>tx(DataSource, ConnectionCallback)</code></a> — the always-available
-      functional core: a SERIALIZABLE, auto-retrying transaction.</li>
+<li><a href="#enhance(T)"><code>enhance(Object)</code></a> — wrap an annotated object so retry, circuit breaking, and
+context "just happen"; the anomaly <code>try/catch</code> disappears from your code.</li>
+<li><a href="#tx(javax.sql.DataSource,com.cockroachlabs.crdb.tx.ConnectionCallback)"><code>tx(DataSource, ConnectionCallback)</code></a> — the always-available functional core:
+a SERIALIZABLE, auto-retrying transaction.</li>
 </ul>
 
-<p>The <code>storage</code>, <code>vcluster</code>, and <code>aegis</code> methods expose the
-Cockroach Continuum surface (Plenum, vCluster, Aegis); <code>storage</code>/<code>aegis</code>
-providers are discovered from the <code>continuum</code> module via
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ServiceLoader.html" title="class or interface in java.util" class="external-link"><code>ServiceLoader</code></a>. The agent/MCP surface lives in the <code>agent</code>
-module (<code>CrdbAgent</code>). See docs/CONTINUUM_PLAN.md.</div>
+<p>
+The <code>storage</code>, <code>vcluster</code>, and <code>aegis</code> methods expose the Cockroach
+Continuum surface (Plenum, vCluster, Aegis); <code>storage</code>/<code>aegis</code> providers
+are discovered from the <code>continuum</code> module via <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ServiceLoader.html" title="class or interface in java.util" class="external-link"><code>ServiceLoader</code></a>.
+The agent/MCP surface lives in the <code>agent</code> module (<code>CrdbAgent</code>). See
+docs/CONTINUUM_PLAN.md.</div>
 </div>
 </section>
 <section class="summary">
@@ -127,8 +128,8 @@ module (<code>CrdbAgent</code>). See docs/CONTINUUM_PLAN.md.</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static &lt;T&gt;&nbsp;T</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#enhance(T)" class="member-name-link">enhance</a><wbr>(T&nbsp;target)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">Return an enhanced view of <code>target</code> whose annotated methods gain
-retry / circuit-breaking / context behavior.</div>
+<div class="block">Return an enhanced view of <code>target</code> whose annotated methods gain retry /
+circuit-breaking / context behavior.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static &lt;T&gt;&nbsp;T</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#enhance(T,com.cockroachlabs.crdb.config.CrdbConfig)" class="member-name-link">enhance</a><wbr>(T&nbsp;target,
@@ -156,8 +157,8 @@ serialization conflicts.</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="vcluster/VirtualClusterScope.html" title="class in com.cockroachlabs.crdb.vcluster">VirtualClusterScope</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#vcluster(java.lang.String)" class="member-name-link">vcluster</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">Cockroach vCluster handle: a context-scoped executor that tags work with a
-vCluster name and (optionally) a workload priority/QoS.</div>
+<div class="block">Cockroach vCluster handle: a context-scoped executor that tags work with a vCluster
+name and (optionally) a workload priority/QoS.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="multiregion/MultiregionReport.html" title="class in com.cockroachlabs.crdb.multiregion">MultiregionReport</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#verifyLocality(javax.sql.DataSource,com.cockroachlabs.crdb.multiregion.Mode,java.lang.Class...)" class="member-name-link">verifyLocality</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/javax/sql/DataSource.html" title="class or interface in javax.sql" class="external-link">DataSource</a>&nbsp;ds,
@@ -172,9 +173,10 @@ vCluster name and (optionally) a workload priority/QoS.</div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#verifyLocality(javax.sql.DataSource,java.lang.Class...)" class="member-name-link">verifyLocality</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/javax/sql/DataSource.html" title="class or interface in javax.sql" class="external-link">DataSource</a>&nbsp;ds,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;?&gt;...&nbsp;entities)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">Check that <code>entities</code>' <code>@GlobalTable</code>/<code>@RegionalByRow</code>/<code>@CrdbRegion</code>
-annotations match the live schema of <code>ds</code>, in <a href="multiregion/Mode.html#WARN"><code>Mode.WARN</code></a>: log any problems with
-fix-up SQL and return the <a href="multiregion/MultiregionReport.html" title="class in com.cockroachlabs.crdb.multiregion"><code>MultiregionReport</code></a>.</div>
+<div class="block">Check that <code>entities</code>'
+<code>@GlobalTable</code>/<code>@RegionalByRow</code>/<code>@CrdbRegion</code> annotations match
+the live schema of <code>ds</code>, in <a href="multiregion/Mode.html#WARN"><code>Mode.WARN</code></a>: log any problems with fix-up
+SQL and return the <a href="multiregion/MultiregionReport.html" title="class in com.cockroachlabs.crdb.multiregion"><code>MultiregionReport</code></a>.</div>
 </div>
 </div>
 </div>
@@ -198,9 +200,9 @@ fix-up SQL and return the <a href="multiregion/MultiregionReport.html" title="cl
 <h3 id="enhance(java.lang.Object)">enhance</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="type-parameters">&lt;T&gt;</span>&nbsp;<span class="return-type">T</span>&nbsp;<span class="element-name">enhance</span><wbr><span class="parameters">(T&nbsp;target)</span></div>
-<div class="block">Return an enhanced view of <code>target</code> whose annotated methods gain
-retry / circuit-breaking / context behavior. See
-<a href="proxy/CrdbProxyFactory.html#enhance(T)"><code>CrdbProxyFactory.enhance(Object)</code></a> for the interface-vs-class caveat.</div>
+<div class="block">Return an enhanced view of <code>target</code> whose annotated methods gain retry /
+circuit-breaking / context behavior. See <a href="proxy/CrdbProxyFactory.html#enhance(T)"><code>CrdbProxyFactory.enhance(Object)</code></a>
+for the interface-vs-class caveat.</div>
 </div>
 </section>
 </li>
@@ -221,8 +223,8 @@ retry / circuit-breaking / context behavior. See
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="type-parameters">&lt;T&gt;</span>&nbsp;<span class="return-type">T</span>&nbsp;<span class="element-name">tx</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/javax/sql/DataSource.html" title="class or interface in javax.sql" class="external-link">DataSource</a>&nbsp;ds,
  <a href="tx/ConnectionCallback.html" title="interface in com.cockroachlabs.crdb.tx">ConnectionCallback</a>&lt;T&gt;&nbsp;work)</span></div>
 <div class="block">Run <code>work</code> in a SERIALIZABLE transaction with automatic retry on
-serialization conflicts. This is the functional core that never needs a
-proxy or annotations.</div>
+serialization conflicts. This is the functional core that never needs a proxy or
+annotations.</div>
 </div>
 </section>
 </li>
@@ -241,17 +243,21 @@ proxy or annotations.</div>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="multiregion/MultiregionReport.html" title="class in com.cockroachlabs.crdb.multiregion">MultiregionReport</a></span>&nbsp;<span class="element-name">verifyLocality</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/javax/sql/DataSource.html" title="class or interface in javax.sql" class="external-link">DataSource</a>&nbsp;ds,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;?&gt;...&nbsp;entities)</span></div>
-<div class="block">Check that <code>entities</code>' <code>@GlobalTable</code>/<code>@RegionalByRow</code>/<code>@CrdbRegion</code>
-annotations match the live schema of <code>ds</code>, in <a href="multiregion/Mode.html#WARN"><code>Mode.WARN</code></a>: log any problems with
-fix-up SQL and return the <a href="multiregion/MultiregionReport.html" title="class in com.cockroachlabs.crdb.multiregion"><code>MultiregionReport</code></a>. A contradiction (the annotations and the
-schema disagree about where rows live) throws <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link"><code>IllegalStateException</code></a> even here.
+<div class="block">Check that <code>entities</code>'
+<code>@GlobalTable</code>/<code>@RegionalByRow</code>/<code>@CrdbRegion</code> annotations match
+the live schema of <code>ds</code>, in <a href="multiregion/Mode.html#WARN"><code>Mode.WARN</code></a>: log any problems with fix-up
+SQL and return the <a href="multiregion/MultiregionReport.html" title="class in com.cockroachlabs.crdb.multiregion"><code>MultiregionReport</code></a>. A contradiction (the annotations and
+the schema disagree about where rows live) throws <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link"><code>IllegalStateException</code></a>
+even here.
 
-<p>This library has no ORM and no startup hook, so — unlike the Spring starter, which runs
-this automatically — you call it explicitly, e.g. once after your migrations have run. The
-check only reads; it never changes the schema. It skips quietly when <code>ds</code> is not
-CockroachDB. Table names are resolved from each class's simple name (override with the
-annotation's <code>table</code>); see
-<a href="annotations/GlobalTable.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>GlobalTable</code></a> for that rule and its limitation.</div>
+<p>
+This library has no ORM and no startup hook, so — unlike the Spring starter, which
+runs this automatically — you call it explicitly, e.g. once after your migrations
+have run. The check only reads; it never changes the schema. It skips quietly when
+<code>ds</code> is not CockroachDB. Table names are resolved from each class's simple
+name (override with the annotation's <code>table</code>); see
+<a href="annotations/GlobalTable.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>GlobalTable</code></a> for that rule and its
+limitation.</div>
 <dl class="notes">
 <dt>Throws:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link">IllegalStateException</a></code> - on a contradiction</dd>
@@ -268,11 +274,12 @@ annotation's <code>table</code>); see
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;?&gt;...&nbsp;entities)</span></div>
 <div class="block">As <a href="#verifyLocality(javax.sql.DataSource,java.lang.Class...)"><code>verifyLocality(DataSource, Class[])</code></a> but with an explicit <a href="multiregion/Mode.html" title="enum class in com.cockroachlabs.crdb.multiregion"><code>Mode</code></a>:
 <a href="multiregion/Mode.html#NONE"><code>Mode.NONE</code></a> is off, <a href="multiregion/Mode.html#WARN"><code>Mode.WARN</code></a> logs (contradictions still throw), and
-<a href="multiregion/Mode.html#VALIDATE"><code>Mode.VALIDATE</code></a> throws <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link"><code>IllegalStateException</code></a> on any problem. The thrown
-exception's message is the report's <a href="multiregion/MultiregionReport.html#format(com.cockroachlabs.crdb.multiregion.Mode)"><code>MultiregionReport.format(Mode)</code></a>.</div>
+<a href="multiregion/Mode.html#VALIDATE"><code>Mode.VALIDATE</code></a> throws <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link"><code>IllegalStateException</code></a> on any problem. The
+thrown exception's message is the report's <a href="multiregion/MultiregionReport.html#format(com.cockroachlabs.crdb.multiregion.Mode)"><code>MultiregionReport.format(Mode)</code></a>.</div>
 <dl class="notes">
 <dt>Throws:</dt>
-<dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link">IllegalStateException</a></code> - in validate mode on any problem, or on a contradiction in any mode but none</dd>
+<dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link">IllegalStateException</a></code> - in validate mode on any problem, or on a
+contradiction in any mode but none</dd>
 </dl>
 </div>
 </section>
@@ -282,12 +289,12 @@ exception's message is the report's <a href="multiregion/MultiregionReport.html#
 <h3>storage</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="spi/StorageInsights.html" title="interface in com.cockroachlabs.crdb.spi">StorageInsights</a></span>&nbsp;<span class="element-name">storage</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/javax/sql/DataSource.html" title="class or interface in javax.sql" class="external-link">DataSource</a>&nbsp;ds)</span></div>
-<div class="block">Cockroach Plenum storage insights (read-only usage signals). The provider
-is discovered from the <code>continuum</code> module via <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ServiceLoader.html" title="class or interface in java.util" class="external-link"><code>ServiceLoader</code></a>.</div>
+<div class="block">Cockroach Plenum storage insights (read-only usage signals). The provider is
+discovered from the <code>continuum</code> module via <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ServiceLoader.html" title="class or interface in java.util" class="external-link"><code>ServiceLoader</code></a>.</div>
 <dl class="notes">
 <dt>Throws:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link">IllegalStateException</a></code> - if the <code>continuum</code> module is not on the
-                              classpath</dd>
+classpath</dd>
 </dl>
 </div>
 </section>
@@ -297,8 +304,8 @@ is discovered from the <code>continuum</code> module via <a href="https://docs.o
 <h3>vcluster</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="vcluster/VirtualClusterScope.html" title="class in com.cockroachlabs.crdb.vcluster">VirtualClusterScope</a></span>&nbsp;<span class="element-name">vcluster</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name)</span></div>
-<div class="block">Cockroach vCluster handle: a context-scoped executor that tags work with a
-vCluster name and (optionally) a workload priority/QoS.</div>
+<div class="block">Cockroach vCluster handle: a context-scoped executor that tags work with a vCluster
+name and (optionally) a workload priority/QoS.</div>
 </div>
 </section>
 </li>
@@ -307,14 +314,13 @@ vCluster name and (optionally) a workload priority/QoS.</div>
 <h3>aegis</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="spi/AegisClient.html" title="interface in com.cockroachlabs.crdb.spi">AegisClient</a></span>&nbsp;<span class="element-name">aegis</span><wbr><span class="parameters">(<a href="spi/AegisConfig.html" title="class in com.cockroachlabs.crdb.spi">AegisConfig</a>&nbsp;config)</span></div>
-<div class="block">Cockroach Aegis client (autonomous-ops findings/recommendations + exhaust).
-The provider is discovered from the <code>continuum</code> module via
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ServiceLoader.html" title="class or interface in java.util" class="external-link"><code>ServiceLoader</code></a>; a disabled/endpoint-less config selects the simulated
-in-memory backend.</div>
+<div class="block">Cockroach Aegis client (autonomous-ops findings/recommendations + exhaust). The
+provider is discovered from the <code>continuum</code> module via <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ServiceLoader.html" title="class or interface in java.util" class="external-link"><code>ServiceLoader</code></a>;
+a disabled/endpoint-less config selects the simulated in-memory backend.</div>
 <dl class="notes">
 <dt>Throws:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link">IllegalStateException</a></code> - if the <code>continuum</code> module is not on the
-                              classpath</dd>
+classpath</dd>
 </dl>
 </div>
 </section>
@@ -324,12 +330,12 @@ in-memory backend.</div>
 <h3>agent</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span>&nbsp;<span class="element-name">agent</span>()</div>
-<div class="block">Agent / MCP surface. Use <code>CrdbAgent.from(...)</code> in the <code>agent</code>
-module to build the tool surface.</div>
+<div class="block">Agent / MCP surface. Use <code>CrdbAgent.from(...)</code> in the <code>agent</code> module to
+build the tool surface.</div>
 <dl class="notes">
 <dt>Throws:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/UnsupportedOperationException.html" title="class or interface in java.lang" class="external-link">UnsupportedOperationException</a></code> - always; this is a signpost to the
-        <code>agent</code> module's <code>CrdbAgent</code> entry point</dd>
+<code>agent</code> module's <code>CrdbAgent</code> entry point</dd>
 </dl>
 </div>
 </section>

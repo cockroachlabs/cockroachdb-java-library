@@ -79,11 +79,12 @@ loadScripts(document, 'script');</script>
 <div class="type-signature"><span class="modifiers">public final class </span><span class="element-name type-name-label">MultiregionReport</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
 <div class="block">The problems the multi-region check found, and SQL that fixes them. A contradiction (an
-annotation that names one locality while the table has the other, or annotations that disagree
-with each other) is a problem that throws even in <a href="Mode.html#WARN"><code>Mode.WARN</code></a>.
+annotation that names one locality while the table has the other, or annotations that
+disagree with each other) is a problem that throws even in <a href="Mode.html#WARN"><code>Mode.WARN</code></a>.
 
-<p>Returned by <a href="../Crdb.html#verifyLocality(javax.sql.DataSource,java.lang.Class...)"><code>Crdb.verifyLocality(DataSource, Class...)</code></a> so a caller can inspect what
-was found. When the check throws (validate mode, or any contradiction), the thrown
+<p>
+Returned by <a href="../Crdb.html#verifyLocality(javax.sql.DataSource,java.lang.Class...)"><code>Crdb.verifyLocality(DataSource, Class...)</code></a> so a caller can inspect
+what was found. When the check throws (validate mode, or any contradiction), the thrown
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link"><code>IllegalStateException</code></a>'s message is this report's <a href="#format(com.cockroachlabs.crdb.multiregion.Mode)"><code>format(Mode)</code></a>.</div>
 </div>
 </section>
@@ -118,7 +119,8 @@ was found. When the check throws (validate mode, or any contradiction), the thro
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#problems()" class="member-name-link">problems</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">The problems found, each a human-readable line; contradictions are prefixed <code>Contradiction:</code>.</div>
+<div class="block">The problems found, each a human-readable line; contradictions are prefixed
+<code>Contradiction:</code>.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a><wbr>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#statements()" class="member-name-link">statements</a>()</code></div>
@@ -147,7 +149,8 @@ was found. When the check throws (validate mode, or any contradiction), the thro
 <h3>problems</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&gt;</span>&nbsp;<span class="element-name">problems</span>()</div>
-<div class="block">The problems found, each a human-readable line; contradictions are prefixed <code>Contradiction:</code>.</div>
+<div class="block">The problems found, each a human-readable line; contradictions are prefixed
+<code>Contradiction:</code>.</div>
 </div>
 </section>
 </li>

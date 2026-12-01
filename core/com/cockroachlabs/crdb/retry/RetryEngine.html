@@ -83,11 +83,12 @@ loadScripts(document, 'script');</script>
 <div class="type-signature"><span class="modifiers">public final class </span><span class="element-name type-name-label">RetryEngine</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
 <div class="block">Executes a unit of work, retrying on retryable CockroachDB anomalies with
-<a href="AdaptiveBackoff.html" title="class in com.cockroachlabs.crdb.retry"><code>AdaptiveBackoff</code></a>. When attempts are exhausted it throws
-<a href="../anomaly/CrdbException.html" title="class in com.cockroachlabs.crdb.anomaly"><code>CrdbException</code></a> carrying a <a href="../anomaly/RetryExhausted.html" title="class in com.cockroachlabs.crdb.anomaly"><code>RetryExhausted</code></a> anomaly.
+<a href="AdaptiveBackoff.html" title="class in com.cockroachlabs.crdb.retry"><code>AdaptiveBackoff</code></a>. When attempts are exhausted it throws <a href="../anomaly/CrdbException.html" title="class in com.cockroachlabs.crdb.anomaly"><code>CrdbException</code></a>
+carrying a <a href="../anomaly/RetryExhausted.html" title="class in com.cockroachlabs.crdb.anomaly"><code>RetryExhausted</code></a> anomaly.
 
-<p>The engine keeps a persistent <a href="AdaptiveBackoff.html" title="class in com.cockroachlabs.crdb.retry"><code>AdaptiveBackoff</code></a> so contention learned
-from one operation informs the next.</div>
+<p>
+The engine keeps a persistent <a href="AdaptiveBackoff.html" title="class in com.cockroachlabs.crdb.retry"><code>AdaptiveBackoff</code></a> so contention learned from one
+operation informs the next.</div>
 </div>
 </section>
 <section class="summary">
@@ -198,9 +199,8 @@ from one operation informs the next.</div>
 <div class="block">Run <code>work</code>, retrying on retryable anomalies per <code>policy</code>.</div>
 <dl class="notes">
 <dt>Throws:</dt>
-<dd><code><a href="../anomaly/CrdbException.html" title="class in com.cockroachlabs.crdb.anomaly">CrdbException</a></code> - with a <a href="../anomaly/RetryExhausted.html" title="class in com.cockroachlabs.crdb.anomaly"><code>RetryExhausted</code></a> anomaly when all
-                      attempts fail, or with the classified anomaly for a
-                      non-retryable <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/java/sql/SQLException.html" title="class or interface in java.sql" class="external-link"><code>SQLException</code></a></dd>
+<dd><code><a href="../anomaly/CrdbException.html" title="class in com.cockroachlabs.crdb.anomaly">CrdbException</a></code> - with a <a href="../anomaly/RetryExhausted.html" title="class in com.cockroachlabs.crdb.anomaly"><code>RetryExhausted</code></a> anomaly when all attempts fail,
+or with the classified anomaly for a non-retryable <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/java/sql/SQLException.html" title="class or interface in java.sql" class="external-link"><code>SQLException</code></a></dd>
 </dl>
 </div>
 </section>

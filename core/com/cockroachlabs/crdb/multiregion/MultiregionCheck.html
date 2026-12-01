@@ -78,13 +78,16 @@ loadScripts(document, 'script');</script>
 and tables, and suggests SQL for every difference. It only reads; it never changes the
 schema.
 
-<p>All queries use <code>SHOW</code> statements and <code>information_schema</code>, not
+<p>
+All queries use <code>SHOW</code> statements and <code>information_schema</code>, not
 <code>crdb_internal</code>, which recent CockroachDB versions restrict by default.
 
-<p>Unlike the Spring starter — which reads entities from Hibernate's metamodel and runs
+<p>
+Unlike the Spring starter — which reads entities from Hibernate's metamodel and runs
 automatically at startup — this library has no ORM and no startup hook, so
-<a href="#verify(javax.sql.DataSource,com.cockroachlabs.crdb.multiregion.Mode,java.lang.Class...)"><code>verify(DataSource, Mode, Class...)</code></a> is an explicit entry point (<a href="../Crdb.html#verifyLocality(javax.sql.DataSource,java.lang.Class...)"><code>Crdb.verifyLocality(DataSource, Class...)</code></a>)
-and entities are discovered by reflecting over the classes the caller passes in.</div>
+<a href="#verify(javax.sql.DataSource,com.cockroachlabs.crdb.multiregion.Mode,java.lang.Class...)"><code>verify(DataSource, Mode, Class...)</code></a> is an explicit entry point
+(<a href="../Crdb.html#verifyLocality(javax.sql.DataSource,java.lang.Class...)"><code>Crdb.verifyLocality(DataSource, Class...)</code></a>) and entities are discovered by
+reflecting over the classes the caller passes in.</div>
 </div>
 </section>
 <section class="summary">
@@ -106,8 +109,9 @@ and entities are discovered by reflecting over the classes the caller passes in.
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;?&gt;...&nbsp;entities)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
 <div class="block">Connect, run the check for <code>entities</code>, and react per <code>mode</code>: in
-<a href="Mode.html#WARN"><code>Mode.WARN</code></a> log any problems and return the report; in <a href="Mode.html#VALIDATE"><code>Mode.VALIDATE</code></a>, or on
-any contradiction, throw <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link"><code>IllegalStateException</code></a> whose message is the report.</div>
+<a href="Mode.html#WARN"><code>Mode.WARN</code></a> log any problems and return the report; in <a href="Mode.html#VALIDATE"><code>Mode.VALIDATE</code></a>,
+or on any contradiction, throw <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link"><code>IllegalStateException</code></a> whose message is the
+report.</div>
 </div>
 </div>
 </div>
@@ -134,10 +138,11 @@ any contradiction, throw <a href="https://docs.oracle.com/en/java/javase/25/docs
  <a href="Mode.html" title="enum class in com.cockroachlabs.crdb.multiregion">Mode</a>&nbsp;mode,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;?&gt;...&nbsp;entities)</span></div>
 <div class="block">Connect, run the check for <code>entities</code>, and react per <code>mode</code>: in
-<a href="Mode.html#WARN"><code>Mode.WARN</code></a> log any problems and return the report; in <a href="Mode.html#VALIDATE"><code>Mode.VALIDATE</code></a>, or on
-any contradiction, throw <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link"><code>IllegalStateException</code></a> whose message is the report. Skips
-quietly (returning an empty report) when the database is not CockroachDB, or when there are
-no entities. <a href="Mode.html#NONE"><code>Mode.NONE</code></a> is off and returns an empty report without connecting.</div>
+<a href="Mode.html#WARN"><code>Mode.WARN</code></a> log any problems and return the report; in <a href="Mode.html#VALIDATE"><code>Mode.VALIDATE</code></a>,
+or on any contradiction, throw <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link"><code>IllegalStateException</code></a> whose message is the
+report. Skips quietly (returning an empty report) when the database is not
+CockroachDB, or when there are no entities. <a href="Mode.html#NONE"><code>Mode.NONE</code></a> is off and returns an
+empty report without connecting.</div>
 </div>
 </section>
 </li>

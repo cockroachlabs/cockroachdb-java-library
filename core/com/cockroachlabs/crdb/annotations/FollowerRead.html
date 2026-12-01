@@ -77,18 +77,19 @@ loadScripts(document, 'script');</script>
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/Target.html" title="class or interface in java.lang.annotation" class="external-link">@Target</a>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/annotation/ElementType.html#METHOD" title="class or interface in java.lang.annotation" class="external-link">METHOD</a>)
 </span><span class="modifiers">public @interface </span><span class="element-name type-name-label">FollowerRead</span></div>
 <div class="block">Marks the annotated method as a follower-read call. The proxy engine sets the
-follower-read staleness in <a href="../context/CrdbContext.html" title="class in com.cockroachlabs.crdb.context"><code>CrdbContext</code></a>,
-so reads run with <code>AS OF SYSTEM TIME</code> against the nearest replica for
-low-latency, slightly-stale results. A plain <code>@FollowerRead</code> always does
-a follower read; there is no fallback to a current read.
+follower-read staleness in <a href="../context/CrdbContext.html" title="class in com.cockroachlabs.crdb.context"><code>CrdbContext</code></a>, so reads
+run with <code>AS OF SYSTEM TIME</code> against the nearest replica for low-latency,
+slightly-stale results. A plain <code>@FollowerRead</code> always does a follower read;
+there is no fallback to a current read.
 
-<p>With nothing set (the default), it reads at <code>follower_read_timestamp()</code>,
-the most recent time any replica can serve (about 4.2s ago). Otherwise the
+<p>
+With nothing set (the default), it reads at <code>follower_read_timestamp()</code>, the most
+recent time any replica can serve (about 4.2s ago). Otherwise the
 <code>hoursAgo</code>/<code>minutesAgo</code>/<code>secondsAgo</code> parts add up, so
 <code>@FollowerRead(hoursAgo = 1, minutesAgo = 30)</code> reads as of 1h30m ago
 (<code>AS OF SYSTEM TIME '-5400s'</code>). If any of those parts is set, they take
-precedence over <a href="#staleness()"><code>staleness()</code></a>. A negative part fails fast when the
-annotated method is called.</div>
+precedence over <a href="#staleness()"><code>staleness()</code></a>. A negative part fails fast when the annotated
+method is called.</div>
 </div>
 </section>
 <section class="summary">
@@ -139,10 +140,9 @@ annotated method is called.</div>
 <h3>staleness</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">staleness</span></div>
-<div class="block">Raw staleness expression, inlined after <code>AS OF SYSTEM TIME</code>. Used
-only when <code>hoursAgo</code>/<code>minutesAgo</code>/<code>secondsAgo</code> are all 0.
-Defaults to CockroachDB's exact-staleness helper
-<code>follower_read_timestamp()</code>.</div>
+<div class="block">Raw staleness expression, inlined after <code>AS OF SYSTEM TIME</code>. Used only when
+<code>hoursAgo</code>/<code>minutesAgo</code>/<code>secondsAgo</code> are all 0. Defaults to
+CockroachDB's exact-staleness helper <code>follower_read_timestamp()</code>.</div>
 <dl class="notes">
 <dt>Default:</dt>
 <dd><code>"follower_read_timestamp()"</code></dd>

@@ -99,13 +99,12 @@ recommendations, plus an <a href="com/cockroachlabs/crdb/spi/AegisClient.html#em
 </dd>
 <dt><a href="com/cockroachlabs/crdb/anomaly/AnomalyClassifier.html" class="type-name-link" title="class in com.cockroachlabs.crdb.anomaly">AnomalyClassifier</a> - Class in <a href="com/cockroachlabs/crdb/anomaly/package-summary.html">com.cockroachlabs.crdb.anomaly</a></dt>
 <dd>
-<div class="block">Maps raw <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/java/sql/SQLException.html" title="class or interface in java.sql" class="external-link"><code>SQLException</code></a>s onto the typed <a href="com/cockroachlabs/crdb/anomaly/CrdbAnomaly.html" title="interface in com.cockroachlabs.crdb.anomaly"><code>CrdbAnomaly</code></a> hierarchy and
-decides retryability, based on SQLSTATE.</div>
+<div class="block">Maps raw <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/java/sql/SQLException.html" title="class or interface in java.sql" class="external-link"><code>SQLException</code></a>s onto the typed <a href="com/cockroachlabs/crdb/anomaly/CrdbAnomaly.html" title="interface in com.cockroachlabs.crdb.anomaly"><code>CrdbAnomaly</code></a> hierarchy and decides
+retryability, based on SQLSTATE.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/spi/AppEvent.html" class="type-name-link" title="class in com.cockroachlabs.crdb.spi">AppEvent</a> - Record Class in <a href="com/cockroachlabs/crdb/spi/package-summary.html">com.cockroachlabs.crdb.spi</a></dt>
 <dd>
-<div class="block">An application-level operational signal emitted to Cockroach Aegis (the
-"exhaust").</div>
+<div class="block">An application-level operational signal emitted to Cockroach Aegis (the "exhaust").</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/spi/AppEvent.html#%3Cinit%3E(java.lang.String,java.lang.String,java.util.Map,long)" class="member-name-link">AppEvent(String, String, Map, long)</a> - Constructor for record class com.cockroachlabs.crdb.spi.<a href="com/cockroachlabs/crdb/spi/AppEvent.html" title="class in com.cockroachlabs.crdb.spi">AppEvent</a></dt>
 <dd>
@@ -202,9 +201,9 @@ attempted.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/package-summary.html">com.cockroachlabs.crdb</a> - package com.cockroachlabs.crdb</dt>
 <dd>
-<div class="block">CockroachDB pure-Java library — a framework-free, annotation-driven toolkit
-that makes CockroachDB anomaly handling (serialization-conflict retries,
-circuit breaking) disappear behind runtime dynamic proxies.</div>
+<div class="block">CockroachDB pure-Java library — a framework-free, annotation-driven toolkit that makes
+CockroachDB anomaly handling (serialization-conflict retries, circuit breaking)
+disappear behind runtime dynamic proxies.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/annotations/package-summary.html">com.cockroachlabs.crdb.annotations</a> - package com.cockroachlabs.crdb.annotations</dt>
 <dd>
@@ -225,10 +224,9 @@ circuit breaking) disappear behind runtime dynamic proxies.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/context/package-summary.html">com.cockroachlabs.crdb.context</a> - package com.cockroachlabs.crdb.context</dt>
 <dd>
-<div class="block">Virtual-thread-safe call context (region, vCluster, workload, follower-read
-staleness) carried via Java's <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ScopedValue.html" title="class or interface in java.lang" class="external-link"><code>ScopedValue</code></a> — not
-<code>ThreadLocal</code> — so it propagates correctly across structured concurrency
-and virtual threads.</div>
+<div class="block">Virtual-thread-safe call context (region, vCluster, workload, follower-read staleness)
+carried via Java's <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ScopedValue.html" title="class or interface in java.lang" class="external-link"><code>ScopedValue</code></a> — not <code>ThreadLocal</code> — so it
+propagates correctly across structured concurrency and virtual threads.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/multiregion/package-summary.html">com.cockroachlabs.crdb.multiregion</a> - package com.cockroachlabs.crdb.multiregion</dt>
 <dd>
@@ -242,8 +240,8 @@ prints the exact fix-up SQL when it does not.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/proxy/package-summary.html">com.cockroachlabs.crdb.proxy</a> - package com.cockroachlabs.crdb.proxy</dt>
 <dd>
-<div class="block">The dynamic-proxy engine: the headline feature that makes CockroachDB
-anomaly <code>try/catch</code> disappear.</div>
+<div class="block">The dynamic-proxy engine: the headline feature that makes CockroachDB anomaly
+<code>try/catch</code> disappear.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/retry/package-summary.html">com.cockroachlabs.crdb.retry</a> - package com.cockroachlabs.crdb.retry</dt>
 <dd>
@@ -251,13 +249,13 @@ anomaly <code>try/catch</code> disappear.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/spi/package-summary.html">com.cockroachlabs.crdb.spi</a> - package com.cockroachlabs.crdb.spi</dt>
 <dd>
-<div class="block">Service-provider interfaces and value types for the Cockroach Continuum
-surfaces exposed through <a href="com/cockroachlabs/crdb/Crdb.html" title="class in com.cockroachlabs.crdb"><code>Crdb</code></a>.</div>
+<div class="block">Service-provider interfaces and value types for the Cockroach Continuum surfaces
+exposed through <a href="com/cockroachlabs/crdb/Crdb.html" title="class in com.cockroachlabs.crdb"><code>Crdb</code></a>.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/tx/package-summary.html">com.cockroachlabs.crdb.tx</a> - package com.cockroachlabs.crdb.tx</dt>
 <dd>
-<div class="block">Programmatic transaction execution with adaptive retry and follower-read
-support — the always-available functional core of the library.</div>
+<div class="block">Programmatic transaction execution with adaptive retry and follower-read support — the
+always-available functional core of the library.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/vcluster/package-summary.html">com.cockroachlabs.crdb.vcluster</a> - package com.cockroachlabs.crdb.vcluster</dt>
 <dd>
@@ -278,8 +276,8 @@ support — the always-available functional core of the library.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/retry/AdaptiveBackoff.html#contentionRatio()" class="member-name-link">contentionRatio()</a> - Method in class com.cockroachlabs.crdb.retry.<a href="com/cockroachlabs/crdb/retry/AdaptiveBackoff.html" title="class in com.cockroachlabs.crdb.retry">AdaptiveBackoff</a></dt>
 <dd>
-<div class="block">Contention estimate in [0, 1]: recent average retries relative to the
-policy's <code>maxRetries</code>.</div>
+<div class="block">Contention estimate in [0, 1]: recent average retries relative to the policy's
+<code>maxRetries</code>.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/Crdb.html" class="type-name-link" title="class in com.cockroachlabs.crdb">Crdb</a> - Class in <a href="com/cockroachlabs/crdb/package-summary.html">com.cockroachlabs.crdb</a></dt>
 <dd>
@@ -300,8 +298,8 @@ policy's <code>maxRetries</code>.</div>
 <dt><a href="com/cockroachlabs/crdb/context/CrdbContext.html" class="type-name-link" title="class in com.cockroachlabs.crdb.context">CrdbContext</a> - Class in <a href="com/cockroachlabs/crdb/context/package-summary.html">com.cockroachlabs.crdb.context</a></dt>
 <dd>
 <div class="block">Access point for the current <a href="com/cockroachlabs/crdb/context/CrdbContextValues.html" title="class in com.cockroachlabs.crdb.context"><code>CrdbContextValues</code></a>, bound via
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ScopedValue.html" title="class or interface in java.lang" class="external-link"><code>ScopedValue</code></a> so it is safe under virtual threads and
-structured concurrency.</div>
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ScopedValue.html" title="class or interface in java.lang" class="external-link"><code>ScopedValue</code></a> so it is safe under virtual threads and structured
+concurrency.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/context/CrdbContextValues.html" class="type-name-link" title="class in com.cockroachlabs.crdb.context">CrdbContextValues</a> - Record Class in <a href="com/cockroachlabs/crdb/context/package-summary.html">com.cockroachlabs.crdb.context</a></dt>
 <dd>
@@ -340,13 +338,13 @@ machinery.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/annotations/CrdbRegion.html" class="type-name-link" title="annotation interface in com.cockroachlabs.crdb.annotations">CrdbRegion</a> - Annotation Interface in <a href="com/cockroachlabs/crdb/annotations/package-summary.html">com.cockroachlabs.crdb.annotations</a></dt>
 <dd>
-<div class="block">Marks the field that maps to the <code>crdb_region</code> column of a
-<a href="com/cockroachlabs/crdb/annotations/RegionalByRow.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>RegionalByRow</code></a> entity — the column that homes each row in a region.</div>
+<div class="block">Marks the field that maps to the <code>crdb_region</code> column of a <a href="com/cockroachlabs/crdb/annotations/RegionalByRow.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>RegionalByRow</code></a>
+entity — the column that homes each row in a region.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/annotations/CrdbRetry.html" class="type-name-link" title="annotation interface in com.cockroachlabs.crdb.annotations">CrdbRetry</a> - Annotation Interface in <a href="com/cockroachlabs/crdb/annotations/package-summary.html">com.cockroachlabs.crdb.annotations</a></dt>
 <dd>
-<div class="block">Retries the annotated method on CockroachDB serialization anomalies
-(SQLSTATE <code>40001</code> / <code>40P01</code>) using adaptive exponential backoff.</div>
+<div class="block">Retries the annotated method on CockroachDB serialization anomalies (SQLSTATE
+<code>40001</code> / <code>40P01</code>) using adaptive exponential backoff.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/observe/CrdbStats.html" class="type-name-link" title="class in com.cockroachlabs.crdb.observe">CrdbStats</a> - Record Class in <a href="com/cockroachlabs/crdb/observe/package-summary.html">com.cockroachlabs.crdb.observe</a></dt>
 <dd>
@@ -389,9 +387,9 @@ machinery.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/anomaly/CrdbException.html#describe(com.cockroachlabs.crdb.anomaly.CrdbAnomaly)" class="member-name-link">describe(CrdbAnomaly)</a> - Static method in exception class com.cockroachlabs.crdb.anomaly.<a href="com/cockroachlabs/crdb/anomaly/CrdbException.html" title="class in com.cockroachlabs.crdb.anomaly">CrdbException</a></dt>
 <dd>
-<div class="block">Formats an anomaly for logging/telemetry using an exhaustive
-pattern-matching <code>switch</code> over the sealed hierarchy — the compiler
-guarantees every kind is handled.</div>
+<div class="block">Formats an anomaly for logging/telemetry using an exhaustive pattern-matching
+<code>switch</code> over the sealed hierarchy — the compiler guarantees every kind is
+handled.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/annotations/AgentTool.html#destructive()" class="member-name-link">destructive()</a> - Element in annotation interface com.cockroachlabs.crdb.annotations.<a href="com/cockroachlabs/crdb/annotations/AgentTool.html" title="annotation interface in com.cockroachlabs.crdb.annotations">AgentTool</a></dt>
 <dd>
@@ -426,8 +424,8 @@ guarantees every kind is handled.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/Crdb.html#enhance(T)" class="member-name-link">enhance(T)</a> - Static method in class com.cockroachlabs.crdb.<a href="com/cockroachlabs/crdb/Crdb.html" title="class in com.cockroachlabs.crdb">Crdb</a></dt>
 <dd>
-<div class="block">Return an enhanced view of <code>target</code> whose annotated methods gain
-retry / circuit-breaking / context behavior.</div>
+<div class="block">Return an enhanced view of <code>target</code> whose annotated methods gain retry /
+circuit-breaking / context behavior.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/proxy/CrdbProxyFactory.html#enhance(T)" class="member-name-link">enhance(T)</a> - Method in class com.cockroachlabs.crdb.proxy.<a href="com/cockroachlabs/crdb/proxy/CrdbProxyFactory.html" title="class in com.cockroachlabs.crdb.proxy">CrdbProxyFactory</a></dt>
 <dd>
@@ -552,9 +550,9 @@ cluster.</div>
 <dl class="index">
 <dt><a href="com/cockroachlabs/crdb/annotations/GlobalTable.html" class="type-name-link" title="annotation interface in com.cockroachlabs.crdb.annotations">GlobalTable</a> - Annotation Interface in <a href="com/cockroachlabs/crdb/annotations/package-summary.html">com.cockroachlabs.crdb.annotations</a></dt>
 <dd>
-<div class="block">Declares that the annotated entity's table should have the CockroachDB
-<code>GLOBAL</code> locality — optimized for low-latency reads from every region,
-at the cost of slower writes.</div>
+<div class="block">Declares that the annotated entity's table should have the CockroachDB <code>GLOBAL</code>
+locality — optimized for low-latency reads from every region, at the cost of slower
+writes.</div>
 </dd>
 </dl>
 <h2 class="title" id="I:H">H</h2>
@@ -710,8 +708,8 @@ at the cost of slower writes.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/context/CrdbContextValues.html#merge(com.cockroachlabs.crdb.context.CrdbContextValues)" class="member-name-link">merge(CrdbContextValues)</a> - Method in record class com.cockroachlabs.crdb.context.<a href="com/cockroachlabs/crdb/context/CrdbContextValues.html" title="class in com.cockroachlabs.crdb.context">CrdbContextValues</a></dt>
 <dd>
-<div class="block">Overlay <code>other</code> onto this one: any non-null field of <code>other</code>
-wins, otherwise this value is retained.</div>
+<div class="block">Overlay <code>other</code> onto this one: any non-null field of <code>other</code> wins,
+otherwise this value is retained.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/anomaly/CircuitOpen.html#message()" class="member-name-link">message()</a> - Method in record class com.cockroachlabs.crdb.anomaly.<a href="com/cockroachlabs/crdb/anomaly/CircuitOpen.html" title="class in com.cockroachlabs.crdb.anomaly">CircuitOpen</a></dt>
 <dd>&nbsp;</dd>
@@ -739,8 +737,8 @@ wins, otherwise this value is retained.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/multiregion/Mode.html" class="type-name-link" title="enum class in com.cockroachlabs.crdb.multiregion">Mode</a> - Enum Class in <a href="com/cockroachlabs/crdb/multiregion/package-summary.html">com.cockroachlabs.crdb.multiregion</a></dt>
 <dd>
-<div class="block">How <a href="com/cockroachlabs/crdb/Crdb.html#verifyLocality(javax.sql.DataSource,java.lang.Class...)"><code>Crdb.verifyLocality(DataSource, Class...)</code></a> reacts to what the
-multi-region check finds.</div>
+<div class="block">How <a href="com/cockroachlabs/crdb/Crdb.html#verifyLocality(javax.sql.DataSource,java.lang.Class...)"><code>Crdb.verifyLocality(DataSource, Class...)</code></a> reacts to what the multi-region
+check finds.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/retry/RetryPolicy.html#multiplier()" class="member-name-link">multiplier()</a> - Method in record class com.cockroachlabs.crdb.retry.<a href="com/cockroachlabs/crdb/retry/RetryPolicy.html" title="class in com.cockroachlabs.crdb.retry">RetryPolicy</a></dt>
 <dd>
@@ -814,15 +812,16 @@ and tables, and suggests SQL for every difference.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/multiregion/MultiregionReport.html#problems()" class="member-name-link">problems()</a> - Method in class com.cockroachlabs.crdb.multiregion.<a href="com/cockroachlabs/crdb/multiregion/MultiregionReport.html" title="class in com.cockroachlabs.crdb.multiregion">MultiregionReport</a></dt>
 <dd>
-<div class="block">The problems found, each a human-readable line; contradictions are prefixed <code>Contradiction:</code>.</div>
+<div class="block">The problems found, each a human-readable line; contradictions are prefixed
+<code>Contradiction:</code>.</div>
 </dd>
 </dl>
 <h2 class="title" id="I:Q">Q</h2>
 <dl class="index">
 <dt><a href="com/cockroachlabs/crdb/annotations/Workload.Priority.html#qos()" class="member-name-link">qos()</a> - Method in enum class com.cockroachlabs.crdb.annotations.<a href="com/cockroachlabs/crdb/annotations/Workload.Priority.html" title="enum class in com.cockroachlabs.crdb.annotations">Workload.Priority</a></dt>
 <dd>
-<div class="block">The CockroachDB <code>default_transaction_quality_of_service</code> value for
-this priority: one of <code>critical</code>, <code>regular</code>, <code>background</code>.</div>
+<div class="block">The CockroachDB <code>default_transaction_quality_of_service</code> value for this
+priority: one of <code>critical</code>, <code>regular</code>, <code>background</code>.</div>
 </dd>
 </dl>
 <h2 class="title" id="I:R">R</h2>
@@ -863,8 +862,8 @@ this priority: one of <code>critical</code>, <code>regular</code>, <code>backgro
 <dd>
 <div class="block">Declares that the annotated entity's table should have the CockroachDB
 <code>REGIONAL BY ROW</code> locality — each row is homed in a region (its
-<code>crdb_region</code> value) so that region's nodes own the leaseholder and
-reads/writes from there are fast.</div>
+<code>crdb_region</code> value) so that region's nodes own the leaseholder and reads/writes
+from there are fast.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/annotations/RegionalByRow.html#regionColumn()" class="member-name-link">regionColumn()</a> - Element in annotation interface com.cockroachlabs.crdb.annotations.<a href="com/cockroachlabs/crdb/annotations/RegionalByRow.html" title="annotation interface in com.cockroachlabs.crdb.annotations">RegionalByRow</a></dt>
 <dd>
@@ -1161,9 +1160,9 @@ serialization conflicts.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/vcluster/VirtualClusterScope.html#tx(javax.sql.DataSource,com.cockroachlabs.crdb.tx.ConnectionCallback)" class="member-name-link">tx(DataSource, ConnectionCallback)</a> - Method in class com.cockroachlabs.crdb.vcluster.<a href="com/cockroachlabs/crdb/vcluster/VirtualClusterScope.html" title="class in com.cockroachlabs.crdb.vcluster">VirtualClusterScope</a></dt>
 <dd>
-<div class="block">Run a SERIALIZABLE, auto-retrying transaction with this vCluster context
-bound; the transaction is tagged with <code>application_name</code> and the
-mapped workload QoS at start.</div>
+<div class="block">Run a SERIALIZABLE, auto-retrying transaction with this vCluster context bound; the
+transaction is tagged with <code>application_name</code> and the mapped workload QoS at
+start.</div>
 </dd>
 </dl>
 <h2 class="title" id="I:U">U</h2>
@@ -1241,14 +1240,15 @@ the order they are declared.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/Crdb.html#vcluster(java.lang.String)" class="member-name-link">vcluster(String)</a> - Static method in class com.cockroachlabs.crdb.<a href="com/cockroachlabs/crdb/Crdb.html" title="class in com.cockroachlabs.crdb">Crdb</a></dt>
 <dd>
-<div class="block">Cockroach vCluster handle: a context-scoped executor that tags work with a
-vCluster name and (optionally) a workload priority/QoS.</div>
+<div class="block">Cockroach vCluster handle: a context-scoped executor that tags work with a vCluster
+name and (optionally) a workload priority/QoS.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/multiregion/MultiregionCheck.html#verify(javax.sql.DataSource,com.cockroachlabs.crdb.multiregion.Mode,java.lang.Class...)" class="member-name-link">verify(DataSource, Mode, Class...)</a> - Static method in class com.cockroachlabs.crdb.multiregion.<a href="com/cockroachlabs/crdb/multiregion/MultiregionCheck.html" title="class in com.cockroachlabs.crdb.multiregion">MultiregionCheck</a></dt>
 <dd>
 <div class="block">Connect, run the check for <code>entities</code>, and react per <code>mode</code>: in
-<a href="com/cockroachlabs/crdb/multiregion/Mode.html#WARN"><code>Mode.WARN</code></a> log any problems and return the report; in <a href="com/cockroachlabs/crdb/multiregion/Mode.html#VALIDATE"><code>Mode.VALIDATE</code></a>, or on
-any contradiction, throw <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link"><code>IllegalStateException</code></a> whose message is the report.</div>
+<a href="com/cockroachlabs/crdb/multiregion/Mode.html#WARN"><code>Mode.WARN</code></a> log any problems and return the report; in <a href="com/cockroachlabs/crdb/multiregion/Mode.html#VALIDATE"><code>Mode.VALIDATE</code></a>,
+or on any contradiction, throw <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalStateException.html" title="class or interface in java.lang" class="external-link"><code>IllegalStateException</code></a> whose message is the
+report.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/Crdb.html#verifyLocality(javax.sql.DataSource,com.cockroachlabs.crdb.multiregion.Mode,java.lang.Class...)" class="member-name-link">verifyLocality(DataSource, Mode, Class...)</a> - Static method in class com.cockroachlabs.crdb.<a href="com/cockroachlabs/crdb/Crdb.html" title="class in com.cockroachlabs.crdb">Crdb</a></dt>
 <dd>
@@ -1258,9 +1258,10 @@ any contradiction, throw <a href="https://docs.oracle.com/en/java/javase/25/docs
 </dd>
 <dt><a href="com/cockroachlabs/crdb/Crdb.html#verifyLocality(javax.sql.DataSource,java.lang.Class...)" class="member-name-link">verifyLocality(DataSource, Class...)</a> - Static method in class com.cockroachlabs.crdb.<a href="com/cockroachlabs/crdb/Crdb.html" title="class in com.cockroachlabs.crdb">Crdb</a></dt>
 <dd>
-<div class="block">Check that <code>entities</code>' <code>@GlobalTable</code>/<code>@RegionalByRow</code>/<code>@CrdbRegion</code>
-annotations match the live schema of <code>ds</code>, in <a href="com/cockroachlabs/crdb/multiregion/Mode.html#WARN"><code>Mode.WARN</code></a>: log any problems with
-fix-up SQL and return the <a href="com/cockroachlabs/crdb/multiregion/MultiregionReport.html" title="class in com.cockroachlabs.crdb.multiregion"><code>MultiregionReport</code></a>.</div>
+<div class="block">Check that <code>entities</code>'
+<code>@GlobalTable</code>/<code>@RegionalByRow</code>/<code>@CrdbRegion</code> annotations match
+the live schema of <code>ds</code>, in <a href="com/cockroachlabs/crdb/multiregion/Mode.html#WARN"><code>Mode.WARN</code></a>: log any problems with fix-up
+SQL and return the <a href="com/cockroachlabs/crdb/multiregion/MultiregionReport.html" title="class in com.cockroachlabs.crdb.multiregion"><code>MultiregionReport</code></a>.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/context/CrdbContext.html#virtualCluster()" class="member-name-link">virtualCluster()</a> - Static method in class com.cockroachlabs.crdb.context.<a href="com/cockroachlabs/crdb/context/CrdbContext.html" title="class in com.cockroachlabs.crdb.context">CrdbContext</a></dt>
 <dd>
@@ -1272,8 +1273,8 @@ fix-up SQL and return the <a href="com/cockroachlabs/crdb/multiregion/Multiregio
 </dd>
 <dt><a href="com/cockroachlabs/crdb/annotations/VirtualCluster.html" class="type-name-link" title="annotation interface in com.cockroachlabs.crdb.annotations">VirtualCluster</a> - Annotation Interface in <a href="com/cockroachlabs/crdb/annotations/package-summary.html">com.cockroachlabs.crdb.annotations</a></dt>
 <dd>
-<div class="block">Routes the annotated method to a Cockroach vCluster (virtual cluster) for
-workload isolation on shared capacity.</div>
+<div class="block">Routes the annotated method to a Cockroach vCluster (virtual cluster) for workload
+isolation on shared capacity.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/vcluster/VirtualClusterScope.html" class="type-name-link" title="class in com.cockroachlabs.crdb.vcluster">VirtualClusterScope</a> - Class in <a href="com/cockroachlabs/crdb/vcluster/package-summary.html">com.cockroachlabs.crdb.vcluster</a></dt>
 <dd>
@@ -1286,13 +1287,11 @@ workload isolation on shared capacity.</div>
 <dl class="index">
 <dt><a href="com/cockroachlabs/crdb/multiregion/Mode.html#WARN" class="member-name-link">WARN</a> - Enum constant in enum class com.cockroachlabs.crdb.multiregion.<a href="com/cockroachlabs/crdb/multiregion/Mode.html" title="enum class in com.cockroachlabs.crdb.multiregion">Mode</a></dt>
 <dd>
-<div class="block">Log any problems, with SQL that fixes them, and return the report (the
-default).</div>
+<div class="block">Log any problems, with SQL that fixes them, and return the report (the default).</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/context/CrdbContext.html#with(com.cockroachlabs.crdb.context.CrdbContextValues,java.util.concurrent.Callable)" class="member-name-link">with(CrdbContextValues, Callable)</a> - Static method in class com.cockroachlabs.crdb.context.<a href="com/cockroachlabs/crdb/context/CrdbContext.html" title="class in com.cockroachlabs.crdb.context">CrdbContext</a></dt>
 <dd>
-<div class="block">Run <code>body</code> with <code>values</code> merged onto any currently-bound
-context.</div>
+<div class="block">Run <code>body</code> with <code>values</code> merged onto any currently-bound context.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/context/CrdbContextValues.html#withFollowerReadStaleness(java.lang.String)" class="member-name-link">withFollowerReadStaleness(String)</a> - Method in record class com.cockroachlabs.crdb.context.<a href="com/cockroachlabs/crdb/context/CrdbContextValues.html" title="class in com.cockroachlabs.crdb.context">CrdbContextValues</a></dt>
 <dd>&nbsp;</dd>

@@ -88,12 +88,12 @@ loadScripts(document, 'script');</script>
 implements com.cockroachlabs.crdb.spi.StorageInsights</span></div>
 <div class="block">Cockroach Plenum storage insights over customer-safe SQL surfaces.
 
-<p>Rows come from <code>SHOW TABLES ... estimated_row_count</code>; approximate
-on-disk size is aggregated from <code>SHOW RANGES ... WITH TABLES, DETAILS</code>
-(<code>range_size</code>). Both are best-effort and <em>version-tolerant</em>: if a
-column or surface is unavailable, the corresponding field degrades to
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/OptionalLong.html#empty()" title="class or interface in java.util" class="external-link"><code>OptionalLong.empty()</code></a> rather than throwing. No <code>crdb_internal</code>
-access is required.</div>
+<p>
+Rows come from <code>SHOW TABLES ... estimated_row_count</code>; approximate on-disk size is
+aggregated from <code>SHOW RANGES ... WITH TABLES, DETAILS</code> (<code>range_size</code>). Both
+are best-effort and <em>version-tolerant</em>: if a column or surface is unavailable,
+the corresponding field degrades to <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/OptionalLong.html#empty()" title="class or interface in java.util" class="external-link"><code>OptionalLong.empty()</code></a> rather than throwing.
+No <code>crdb_internal</code> access is required.</div>
 </div>
 </section>
 <section class="summary">

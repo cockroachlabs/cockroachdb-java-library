@@ -94,9 +94,9 @@ loadScripts(document, 'script');</script>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="modifiers">public record </span><span class="element-name type-name-label">CdcEnvelope</span>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="CdcPayload.html" title="class in com.cockroachlabs.crdb.cdc">CdcPayload</a>&gt;&nbsp;payload, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Integer.html" title="class or interface in java.lang" class="external-link">Integer</a>&nbsp;length, <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;resolved)
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Record.html" title="class or interface in java.lang" class="external-link">Record</a></span></div>
-<div class="block">The top-level JSON structure sent by CockroachDB's webhook sink. Each HTTP
-POST from a changefeed carries exactly one envelope: either a batch of row
-changes (<code>payload</code>) or a resolved-timestamp checkpoint (<code>resolved</code>).</div>
+<div class="block">The top-level JSON structure sent by CockroachDB's webhook sink. Each HTTP POST from a
+changefeed carries exactly one envelope: either a batch of row changes
+(<code>payload</code>) or a resolved-timestamp checkpoint (<code>resolved</code>).</div>
 </div>
 </section>
 <section class="summary">
@@ -142,8 +142,8 @@ changes (<code>payload</code>) or a resolved-timestamp checkpoint (<code>resolve
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>boolean</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#isResolved()" class="member-name-link">isResolved</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Whether this envelope is a resolved-timestamp checkpoint (no data changes,
-just a high-watermark).</div>
+<div class="block">Whether this envelope is a resolved-timestamp checkpoint (no data changes, just a
+high-watermark).</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Integer.html" title="class or interface in java.lang" class="external-link">Integer</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#length()" class="member-name-link">length</a>()</code></div>
@@ -212,8 +212,8 @@ just a high-watermark).</div>
 <h3>isResolved</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">isResolved</span>()</div>
-<div class="block">Whether this envelope is a resolved-timestamp checkpoint (no data changes,
-just a high-watermark).</div>
+<div class="block">Whether this envelope is a resolved-timestamp checkpoint (no data changes, just a
+high-watermark).</div>
 </div>
 </section>
 </li>

@@ -80,8 +80,8 @@ loadScripts(document, 'script');</script>
 <div class="type-signature"><span class="modifiers">public final class </span><span class="element-name type-name-label">CrdbContext</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
 <div class="block">Access point for the current <a href="CrdbContextValues.html" title="class in com.cockroachlabs.crdb.context"><code>CrdbContextValues</code></a>, bound via
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ScopedValue.html" title="class or interface in java.lang" class="external-link"><code>ScopedValue</code></a> so it is safe under virtual threads and
-structured concurrency.</div>
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ScopedValue.html" title="class or interface in java.lang" class="external-link"><code>ScopedValue</code></a> so it is safe under virtual threads and structured
+concurrency.</div>
 </div>
 </section>
 <section class="summary">
@@ -121,8 +121,7 @@ structured concurrency.</div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#with(com.cockroachlabs.crdb.context.CrdbContextValues,java.util.concurrent.Callable)" class="member-name-link">with</a><wbr>(<a href="CrdbContextValues.html" title="class in com.cockroachlabs.crdb.context">CrdbContextValues</a>&nbsp;values,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/Callable.html" title="class or interface in java.util.concurrent" class="external-link">Callable</a>&lt;T&gt;&nbsp;body)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">Run <code>body</code> with <code>values</code> merged onto any currently-bound
-context.</div>
+<div class="block">Run <code>body</code> with <code>values</code> merged onto any currently-bound context.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Optional.html" title="class or interface in java.util" class="external-link">Optional</a><wbr>&lt;<a href="../annotations/Workload.Priority.html" title="enum class in com.cockroachlabs.crdb.annotations">Workload.Priority</a>&gt;</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#workload()" class="member-name-link">workload</a>()</code></div>
@@ -152,8 +151,8 @@ context.</div>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="type-parameters">&lt;T&gt;</span>&nbsp;<span class="return-type">T</span>&nbsp;<span class="element-name">with</span><wbr><span class="parameters">(<a href="CrdbContextValues.html" title="class in com.cockroachlabs.crdb.context">CrdbContextValues</a>&nbsp;values,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/Callable.html" title="class or interface in java.util.concurrent" class="external-link">Callable</a>&lt;T&gt;&nbsp;body)</span></div>
-<div class="block">Run <code>body</code> with <code>values</code> merged onto any currently-bound
-context. Nested calls refine, they do not clobber, the parent scope.</div>
+<div class="block">Run <code>body</code> with <code>values</code> merged onto any currently-bound context.
+Nested calls refine, they do not clobber, the parent scope.</div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>the value produced by <code>body</code></dd>

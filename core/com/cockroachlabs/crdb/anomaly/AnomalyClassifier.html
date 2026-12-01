@@ -82,15 +82,15 @@ loadScripts(document, 'script');</script>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="modifiers">public final class </span><span class="element-name type-name-label">AnomalyClassifier</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
-<div class="block">Maps raw <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/java/sql/SQLException.html" title="class or interface in java.sql" class="external-link"><code>SQLException</code></a>s onto the typed <a href="CrdbAnomaly.html" title="interface in com.cockroachlabs.crdb.anomaly"><code>CrdbAnomaly</code></a> hierarchy and
-decides retryability, based on SQLSTATE.
+<div class="block">Maps raw <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/java/sql/SQLException.html" title="class or interface in java.sql" class="external-link"><code>SQLException</code></a>s onto the typed <a href="CrdbAnomaly.html" title="interface in com.cockroachlabs.crdb.anomaly"><code>CrdbAnomaly</code></a> hierarchy and decides
+retryability, based on SQLSTATE.
 
 <ul>
-  <li><code>40001</code> (serialization_failure) and <code>40P01</code> (deadlock) →
-      <a href="SerializationConflict.html" title="class in com.cockroachlabs.crdb.anomaly"><code>SerializationConflict</code></a> — retryable.</li>
-  <li>class <code>08*</code> (connection exceptions) → <a href="ConnectionAnomaly.html" title="class in com.cockroachlabs.crdb.anomaly"><code>ConnectionAnomaly</code></a> —
-      retryable (a fresh connection may succeed).</li>
-  <li>everything else → <a href="UnknownAnomaly.html" title="class in com.cockroachlabs.crdb.anomaly"><code>UnknownAnomaly</code></a> — not retryable.</li>
+<li><code>40001</code> (serialization_failure) and <code>40P01</code> (deadlock) →
+<a href="SerializationConflict.html" title="class in com.cockroachlabs.crdb.anomaly"><code>SerializationConflict</code></a> — retryable.</li>
+<li>class <code>08*</code> (connection exceptions) → <a href="ConnectionAnomaly.html" title="class in com.cockroachlabs.crdb.anomaly"><code>ConnectionAnomaly</code></a> — retryable
+(a fresh connection may succeed).</li>
+<li>everything else → <a href="UnknownAnomaly.html" title="class in com.cockroachlabs.crdb.anomaly"><code>UnknownAnomaly</code></a> — not retryable.</li>
 </ul></div>
 </div>
 </section>
@@ -212,8 +212,8 @@ decides retryability, based on SQLSTATE.
 <h3>isRetryable</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public static</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name">isRetryable</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/java/sql/SQLException.html" title="class or interface in java.sql" class="external-link">SQLException</a>&nbsp;e)</span></div>
-<div class="block">Whether a <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/java/sql/SQLException.html" title="class or interface in java.sql" class="external-link"><code>SQLException</code></a> represents a retryable anomaly. Retryable
-kinds are serialization conflicts and connection anomalies.</div>
+<div class="block">Whether a <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/java/sql/SQLException.html" title="class or interface in java.sql" class="external-link"><code>SQLException</code></a> represents a retryable anomaly. Retryable kinds are
+serialization conflicts and connection anomalies.</div>
 </div>
 </section>
 </li>

@@ -57,13 +57,13 @@ loadScripts(document, 'script');</script>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="com/cockroachlabs/crdb/continuum/aegis/AegisExhaust.html" title="class in com.cockroachlabs.crdb.continuum.aegis">AegisExhaust</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab2">
-<div class="block">Feeds application-level operational signals (retries, retry exhaustion, circuit
-trips) into a Cockroach Aegis <code>AegisClient</code> as <code>AppEvent</code>s.</div>
+<div class="block">Feeds application-level operational signals (retries, retry exhaustion, circuit trips)
+into a Cockroach Aegis <code>AegisClient</code> as <code>AppEvent</code>s.</div>
 </div>
 <div class="col-first odd-row-color all-classes-table all-classes-table-tab1"><a href="com/cockroachlabs/crdb/continuum/cloud/CloudClient.html" title="interface in com.cockroachlabs.crdb.continuum.cloud">CloudClient</a></div>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab1">
-<div class="block">Client for the CockroachDB Cloud control-plane API (part of Cockroach
-Continuum): list clusters and configure metric export.</div>
+<div class="block">Client for the CockroachDB Cloud control-plane API (part of Cockroach Continuum): list
+clusters and configure metric export.</div>
 </div>
 <div class="col-first even-row-color all-classes-table all-classes-table-tab4"><a href="com/cockroachlabs/crdb/continuum/cloud/CloudClient.Cluster.html" title="class in com.cockroachlabs.crdb.continuum.cloud">CloudClient.Cluster</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab4">
@@ -95,13 +95,13 @@ Continuum): list clusters and configure metric export.</div>
 </div>
 <div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="com/cockroachlabs/crdb/continuum/cloud/ContinuumCloudFactory.html" title="class in com.cockroachlabs.crdb.continuum.cloud">ContinuumCloudFactory</a></div>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
-<div class="block">Factory for <a href="com/cockroachlabs/crdb/continuum/cloud/CloudClient.html" title="interface in com.cockroachlabs.crdb.continuum.cloud"><code>CloudClient</code></a>: returns a <a href="com/cockroachlabs/crdb/continuum/cloud/SimulatedCloudClient.html" title="class in com.cockroachlabs.crdb.continuum.cloud"><code>SimulatedCloudClient</code></a> when the
-client is disabled or has no API key, otherwise an <a href="com/cockroachlabs/crdb/continuum/cloud/HttpCloudClient.html" title="class in com.cockroachlabs.crdb.continuum.cloud"><code>HttpCloudClient</code></a>.</div>
+<div class="block">Factory for <a href="com/cockroachlabs/crdb/continuum/cloud/CloudClient.html" title="interface in com.cockroachlabs.crdb.continuum.cloud"><code>CloudClient</code></a>: returns a <a href="com/cockroachlabs/crdb/continuum/cloud/SimulatedCloudClient.html" title="class in com.cockroachlabs.crdb.continuum.cloud"><code>SimulatedCloudClient</code></a> when the client
+is disabled or has no API key, otherwise an <a href="com/cockroachlabs/crdb/continuum/cloud/HttpCloudClient.html" title="class in com.cockroachlabs.crdb.continuum.cloud"><code>HttpCloudClient</code></a>.</div>
 </div>
 <div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="com/cockroachlabs/crdb/continuum/mcp/ContinuumMcpFactory.html" title="class in com.cockroachlabs.crdb.continuum.mcp">ContinuumMcpFactory</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab2">
-<div class="block">Factory for <a href="com/cockroachlabs/crdb/continuum/mcp/McpClient.html" title="interface in com.cockroachlabs.crdb.continuum.mcp"><code>McpClient</code></a>: returns a <a href="com/cockroachlabs/crdb/continuum/mcp/SimulatedMcpClient.html" title="class in com.cockroachlabs.crdb.continuum.mcp"><code>SimulatedMcpClient</code></a> when the
-client is disabled or has no endpoint, otherwise an <a href="com/cockroachlabs/crdb/continuum/mcp/HttpMcpClient.html" title="class in com.cockroachlabs.crdb.continuum.mcp"><code>HttpMcpClient</code></a>.</div>
+<div class="block">Factory for <a href="com/cockroachlabs/crdb/continuum/mcp/McpClient.html" title="interface in com.cockroachlabs.crdb.continuum.mcp"><code>McpClient</code></a>: returns a <a href="com/cockroachlabs/crdb/continuum/mcp/SimulatedMcpClient.html" title="class in com.cockroachlabs.crdb.continuum.mcp"><code>SimulatedMcpClient</code></a> when the client is
+disabled or has no endpoint, otherwise an <a href="com/cockroachlabs/crdb/continuum/mcp/HttpMcpClient.html" title="class in com.cockroachlabs.crdb.continuum.mcp"><code>HttpMcpClient</code></a>.</div>
 </div>
 <div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="com/cockroachlabs/crdb/continuum/aegis/HttpAegisClient.html" title="class in com.cockroachlabs.crdb.continuum.aegis">HttpAegisClient</a></div>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
@@ -166,8 +166,8 @@ client is disabled or has no endpoint, otherwise an <a href="com/cockroachlabs/c
 </div>
 <div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="com/cockroachlabs/crdb/continuum/plenum/PlenumStorageInsightsFactory.html" title="class in com.cockroachlabs.crdb.continuum.plenum">PlenumStorageInsightsFactory</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab2">
-<div class="block"><code>StorageInsightsFactory</code> provider registered via <code>META-INF/services</code>
-so <code>Crdb.storage(ds)</code> resolves to <a href="com/cockroachlabs/crdb/continuum/plenum/StorageInsightsImpl.html" title="class in com.cockroachlabs.crdb.continuum.plenum"><code>StorageInsightsImpl</code></a>.</div>
+<div class="block"><code>StorageInsightsFactory</code> provider registered via <code>META-INF/services</code> so
+<code>Crdb.storage(ds)</code> resolves to <a href="com/cockroachlabs/crdb/continuum/plenum/StorageInsightsImpl.html" title="class in com.cockroachlabs.crdb.continuum.plenum"><code>StorageInsightsImpl</code></a>.</div>
 </div>
 <div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="com/cockroachlabs/crdb/continuum/aegis/SimulatedAegisClient.html" title="class in com.cockroachlabs.crdb.continuum.aegis">SimulatedAegisClient</a></div>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab2">

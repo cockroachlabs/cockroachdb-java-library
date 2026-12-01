@@ -65,10 +65,9 @@ loadScripts(document, 'script');</script>
 <div class="package-signature"><span class="annotations">@NullMarked
 </span>package <span class="element-name">com.cockroachlabs.crdb.context</span></div>
 <section class="package-description" id="package-description">
-<div class="block">Virtual-thread-safe call context (region, vCluster, workload, follower-read
-staleness) carried via Java's <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ScopedValue.html" title="class or interface in java.lang" class="external-link"><code>ScopedValue</code></a> — not
-<code>ThreadLocal</code> — so it propagates correctly across structured concurrency
-and virtual threads.</div>
+<div class="block">Virtual-thread-safe call context (region, vCluster, workload, follower-read staleness)
+carried via Java's <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ScopedValue.html" title="class or interface in java.lang" class="external-link"><code>ScopedValue</code></a> — not <code>ThreadLocal</code> — so it
+propagates correctly across structured concurrency and virtual threads.</div>
 </section>
 </div>
 <section class="summary">
@@ -81,9 +80,9 @@ and virtual threads.</div>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color"><a href="../package-summary.html">com.cockroachlabs.crdb</a></div>
 <div class="col-last even-row-color">
-<div class="block">CockroachDB pure-Java library — a framework-free, annotation-driven toolkit
-that makes CockroachDB anomaly handling (serialization-conflict retries,
-circuit breaking) disappear behind runtime dynamic proxies.</div>
+<div class="block">CockroachDB pure-Java library — a framework-free, annotation-driven toolkit that makes
+CockroachDB anomaly handling (serialization-conflict retries, circuit breaking)
+disappear behind runtime dynamic proxies.</div>
 </div>
 </div>
 </div>
@@ -98,8 +97,8 @@ circuit breaking) disappear behind runtime dynamic proxies.</div>
 <div class="col-first even-row-color class-summary class-summary-tab2"><a href="CrdbContext.html" title="class in com.cockroachlabs.crdb.context">CrdbContext</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab2">
 <div class="block">Access point for the current <a href="CrdbContextValues.html" title="class in com.cockroachlabs.crdb.context"><code>CrdbContextValues</code></a>, bound via
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ScopedValue.html" title="class or interface in java.lang" class="external-link"><code>ScopedValue</code></a> so it is safe under virtual threads and
-structured concurrency.</div>
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ScopedValue.html" title="class or interface in java.lang" class="external-link"><code>ScopedValue</code></a> so it is safe under virtual threads and structured
+concurrency.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab4"><a href="CrdbContextValues.html" title="class in com.cockroachlabs.crdb.context">CrdbContextValues</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab4">

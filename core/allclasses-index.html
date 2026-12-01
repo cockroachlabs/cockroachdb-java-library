@@ -78,13 +78,12 @@ recommendations, plus an <a href="com/cockroachlabs/crdb/spi/AegisClient.html#em
 </div>
 <div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="com/cockroachlabs/crdb/anomaly/AnomalyClassifier.html" title="class in com.cockroachlabs.crdb.anomaly">AnomalyClassifier</a></div>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
-<div class="block">Maps raw <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/java/sql/SQLException.html" title="class or interface in java.sql" class="external-link"><code>SQLException</code></a>s onto the typed <a href="com/cockroachlabs/crdb/anomaly/CrdbAnomaly.html" title="interface in com.cockroachlabs.crdb.anomaly"><code>CrdbAnomaly</code></a> hierarchy and
-decides retryability, based on SQLSTATE.</div>
+<div class="block">Maps raw <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/java/sql/SQLException.html" title="class or interface in java.sql" class="external-link"><code>SQLException</code></a>s onto the typed <a href="com/cockroachlabs/crdb/anomaly/CrdbAnomaly.html" title="interface in com.cockroachlabs.crdb.anomaly"><code>CrdbAnomaly</code></a> hierarchy and decides
+retryability, based on SQLSTATE.</div>
 </div>
 <div class="col-first even-row-color all-classes-table all-classes-table-tab4"><a href="com/cockroachlabs/crdb/spi/AppEvent.html" title="class in com.cockroachlabs.crdb.spi">AppEvent</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab4">
-<div class="block">An application-level operational signal emitted to Cockroach Aegis (the
-"exhaust").</div>
+<div class="block">An application-level operational signal emitted to Cockroach Aegis (the "exhaust").</div>
 </div>
 <div class="col-first odd-row-color all-classes-table all-classes-table-tab6"><a href="com/cockroachlabs/crdb/annotations/CircuitBreaker.html" title="annotation interface in com.cockroachlabs.crdb.annotations">CircuitBreaker</a></div>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab6">
@@ -122,8 +121,8 @@ attempted.</div>
 <div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="com/cockroachlabs/crdb/context/CrdbContext.html" title="class in com.cockroachlabs.crdb.context">CrdbContext</a></div>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab2">
 <div class="block">Access point for the current <a href="com/cockroachlabs/crdb/context/CrdbContextValues.html" title="class in com.cockroachlabs.crdb.context"><code>CrdbContextValues</code></a>, bound via
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ScopedValue.html" title="class or interface in java.lang" class="external-link"><code>ScopedValue</code></a> so it is safe under virtual threads and
-structured concurrency.</div>
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/ScopedValue.html" title="class or interface in java.lang" class="external-link"><code>ScopedValue</code></a> so it is safe under virtual threads and structured
+concurrency.</div>
 </div>
 <div class="col-first even-row-color all-classes-table all-classes-table-tab4"><a href="com/cockroachlabs/crdb/context/CrdbContextValues.html" title="class in com.cockroachlabs.crdb.context">CrdbContextValues</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab4">
@@ -152,13 +151,13 @@ machinery.</div>
 </div>
 <div class="col-first even-row-color all-classes-table all-classes-table-tab6"><a href="com/cockroachlabs/crdb/annotations/CrdbRegion.html" title="annotation interface in com.cockroachlabs.crdb.annotations">CrdbRegion</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab6">
-<div class="block">Marks the field that maps to the <code>crdb_region</code> column of a
-<a href="com/cockroachlabs/crdb/annotations/RegionalByRow.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>RegionalByRow</code></a> entity — the column that homes each row in a region.</div>
+<div class="block">Marks the field that maps to the <code>crdb_region</code> column of a <a href="com/cockroachlabs/crdb/annotations/RegionalByRow.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>RegionalByRow</code></a>
+entity — the column that homes each row in a region.</div>
 </div>
 <div class="col-first odd-row-color all-classes-table all-classes-table-tab6"><a href="com/cockroachlabs/crdb/annotations/CrdbRetry.html" title="annotation interface in com.cockroachlabs.crdb.annotations">CrdbRetry</a></div>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab6">
-<div class="block">Retries the annotated method on CockroachDB serialization anomalies
-(SQLSTATE <code>40001</code> / <code>40P01</code>) using adaptive exponential backoff.</div>
+<div class="block">Retries the annotated method on CockroachDB serialization anomalies (SQLSTATE
+<code>40001</code> / <code>40P01</code>) using adaptive exponential backoff.</div>
 </div>
 <div class="col-first even-row-color all-classes-table all-classes-table-tab4"><a href="com/cockroachlabs/crdb/observe/CrdbStats.html" title="class in com.cockroachlabs.crdb.observe">CrdbStats</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab4">
@@ -175,9 +174,9 @@ cluster.</div>
 </div>
 <div class="col-first odd-row-color all-classes-table all-classes-table-tab6"><a href="com/cockroachlabs/crdb/annotations/GlobalTable.html" title="annotation interface in com.cockroachlabs.crdb.annotations">GlobalTable</a></div>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab6">
-<div class="block">Declares that the annotated entity's table should have the CockroachDB
-<code>GLOBAL</code> locality — optimized for low-latency reads from every region,
-at the cost of slower writes.</div>
+<div class="block">Declares that the annotated entity's table should have the CockroachDB <code>GLOBAL</code>
+locality — optimized for low-latency reads from every region, at the cost of slower
+writes.</div>
 </div>
 <div class="col-first even-row-color all-classes-table all-classes-table-tab3"><a href="com/cockroachlabs/crdb/tx/Isolation.html" title="enum class in com.cockroachlabs.crdb.tx">Isolation</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab3">
@@ -185,8 +184,8 @@ at the cost of slower writes.</div>
 </div>
 <div class="col-first odd-row-color all-classes-table all-classes-table-tab3"><a href="com/cockroachlabs/crdb/multiregion/Mode.html" title="enum class in com.cockroachlabs.crdb.multiregion">Mode</a></div>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab3">
-<div class="block">How <a href="com/cockroachlabs/crdb/Crdb.html#verifyLocality(javax.sql.DataSource,java.lang.Class...)"><code>Crdb.verifyLocality(DataSource, Class...)</code></a> reacts to what the
-multi-region check finds.</div>
+<div class="block">How <a href="com/cockroachlabs/crdb/Crdb.html#verifyLocality(javax.sql.DataSource,java.lang.Class...)"><code>Crdb.verifyLocality(DataSource, Class...)</code></a> reacts to what the multi-region
+check finds.</div>
 </div>
 <div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="com/cockroachlabs/crdb/multiregion/MultiregionCheck.html" title="class in com.cockroachlabs.crdb.multiregion">MultiregionCheck</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab2">
@@ -213,8 +212,8 @@ and tables, and suggests SQL for every difference.</div>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab6">
 <div class="block">Declares that the annotated entity's table should have the CockroachDB
 <code>REGIONAL BY ROW</code> locality — each row is homed in a region (its
-<code>crdb_region</code> value) so that region's nodes own the leaseholder and
-reads/writes from there are fast.</div>
+<code>crdb_region</code> value) so that region's nodes own the leaseholder and reads/writes
+from there are fast.</div>
 </div>
 <div class="col-first even-row-color all-classes-table all-classes-table-tab2"><a href="com/cockroachlabs/crdb/retry/RetryEngine.html" title="class in com.cockroachlabs.crdb.retry">RetryEngine</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab2">
@@ -268,8 +267,8 @@ reads/writes from there are fast.</div>
 </div>
 <div class="col-first even-row-color all-classes-table all-classes-table-tab6"><a href="com/cockroachlabs/crdb/annotations/VirtualCluster.html" title="annotation interface in com.cockroachlabs.crdb.annotations">VirtualCluster</a></div>
 <div class="col-last even-row-color all-classes-table all-classes-table-tab6">
-<div class="block">Routes the annotated method to a Cockroach vCluster (virtual cluster) for
-workload isolation on shared capacity.</div>
+<div class="block">Routes the annotated method to a Cockroach vCluster (virtual cluster) for workload
+isolation on shared capacity.</div>
 </div>
 <div class="col-first odd-row-color all-classes-table all-classes-table-tab2"><a href="com/cockroachlabs/crdb/vcluster/VirtualClusterScope.html" title="class in com.cockroachlabs.crdb.vcluster">VirtualClusterScope</a></div>
 <div class="col-last odd-row-color all-classes-table all-classes-table-tab2">

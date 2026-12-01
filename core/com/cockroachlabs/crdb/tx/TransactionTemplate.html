@@ -83,23 +83,25 @@ loadScripts(document, 'script');</script>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
 <div class="block">Runs <a href="ConnectionCallback.html" title="interface in com.cockroachlabs.crdb.tx"><code>ConnectionCallback</code></a>s inside a managed JDBC transaction.
 
-<p>The template opens a connection, sets the requested <a href="Isolation.html" title="enum class in com.cockroachlabs.crdb.tx"><code>Isolation</code></a>,
-applies follower-read staleness from <a href="../context/CrdbContext.html" title="class in com.cockroachlabs.crdb.context"><code>CrdbContext</code></a> (via
-<code>SET TRANSACTION AS OF SYSTEM TIME</code>), applies Cockroach vCluster tagging
-from <a href="../context/CrdbContext.html" title="class in com.cockroachlabs.crdb.context"><code>CrdbContext</code></a> — <code>SET LOCAL application_name</code> for the vCluster
-name and <code>SET LOCAL default_transaction_quality_of_service</code> for the
-workload QoS (<code>HIGH→critical</code>, <code>NORMAL→regular</code>, <code>LOW→background</code>) —
-runs the callback, and commits. <code>SET LOCAL</code> scopes the tags to this
-transaction so pooled connections are not polluted for the next borrower.
+<p>
+The template opens a connection, sets the requested <a href="Isolation.html" title="enum class in com.cockroachlabs.crdb.tx"><code>Isolation</code></a>, applies
+follower-read staleness from <a href="../context/CrdbContext.html" title="class in com.cockroachlabs.crdb.context"><code>CrdbContext</code></a> (via
+<code>SET TRANSACTION AS OF SYSTEM TIME</code>), applies Cockroach vCluster tagging from
+<a href="../context/CrdbContext.html" title="class in com.cockroachlabs.crdb.context"><code>CrdbContext</code></a> — <code>SET LOCAL application_name</code> for the vCluster name and
+<code>SET LOCAL default_transaction_quality_of_service</code> for the workload QoS
+(<code>HIGH→critical</code>, <code>NORMAL→regular</code>, <code>LOW→background</code>) — runs the
+callback, and commits. <code>SET LOCAL</code> scopes the tags to this transaction so pooled
+connections are not polluted for the next borrower.
 
-<p>On a serialization conflict it rolls back and — when <code>retry</code> is enabled —
-replays the whole transaction through <a href="../retry/RetryEngine.html" title="class in com.cockroachlabs.crdb.retry"><code>RetryEngine</code></a>, realizing
-CockroachDB's <code>cockroach_restart</code> retry semantics as a full-transaction
-restart.
+<p>
+On a serialization conflict it rolls back and — when <code>retry</code> is enabled — replays
+the whole transaction through <a href="../retry/RetryEngine.html" title="class in com.cockroachlabs.crdb.retry"><code>RetryEngine</code></a>, realizing CockroachDB's
+<code>cockroach_restart</code> retry semantics as a full-transaction restart.
 
-<p><b>vCluster scope (v1):</b> this is workload <em>tagging</em> and QoS
-assignment. Routing a workload to a different vCluster endpoint is
-platform-dependent and is not performed here.</div>
+<p>
+<b>vCluster scope (v1):</b> this is workload <em>tagging</em> and QoS assignment.
+Routing a workload to a different vCluster endpoint is platform-dependent and is not
+performed here.</div>
 </div>
 </section>
 <section class="summary">

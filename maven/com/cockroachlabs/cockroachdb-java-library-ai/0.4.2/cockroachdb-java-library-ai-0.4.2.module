@@ -43,11 +43,11 @@
         {
           "name": "cockroachdb-java-library-ai-0.4.2.jar",
           "url": "cockroachdb-java-library-ai-0.4.2.jar",
-          "size": 28364,
-          "sha512": "09594705042b8db2b8d5eb47cdf51acc5423a144dc4a2d447258859ff62f2f7a8865bc558d4b2c4ee6eb48cf662ebaa70db8fad3138c64490aec39f875f28f9c",
-          "sha256": "b90d027b9a2cbb6397ad7a03e95751a69f0ee2153cafbfeb75aa39b5b844c387",
-          "sha1": "90af07d66e6f92692e1fbf68393dadf0041150f6",
-          "md5": "998eb1d8eb0a27bab710c8e570da3253"
+          "size": 28430,
+          "sha512": "93bea5d50892510a1d72c6c2532ba0b43c89e244e76be71bc7faea2f41978ee2cd149d3659226e33540d9f354409173316b32640d10634ebd6c229353472512e",
+          "sha256": "0fa24cf0e097d7e1a3dc975f6f944d0738b3a66374e1d76c09976044c209d4ae",
+          "sha1": "8c38e6b9ce564e24a13afe9612b718e69a99a6ac",
+          "md5": "24ddf8188d1b5cd28f4f41f6690ff92b"
         }
       ]
     },
@@ -80,11 +80,11 @@
         {
           "name": "cockroachdb-java-library-ai-0.4.2.jar",
           "url": "cockroachdb-java-library-ai-0.4.2.jar",
-          "size": 28364,
-          "sha512": "09594705042b8db2b8d5eb47cdf51acc5423a144dc4a2d447258859ff62f2f7a8865bc558d4b2c4ee6eb48cf662ebaa70db8fad3138c64490aec39f875f28f9c",
-          "sha256": "b90d027b9a2cbb6397ad7a03e95751a69f0ee2153cafbfeb75aa39b5b844c387",
-          "sha1": "90af07d66e6f92692e1fbf68393dadf0041150f6",
-          "md5": "998eb1d8eb0a27bab710c8e570da3253"
+          "size": 28430,
+          "sha512": "93bea5d50892510a1d72c6c2532ba0b43c89e244e76be71bc7faea2f41978ee2cd149d3659226e33540d9f354409173316b32640d10634ebd6c229353472512e",
+          "sha256": "0fa24cf0e097d7e1a3dc975f6f944d0738b3a66374e1d76c09976044c209d4ae",
+          "sha1": "8c38e6b9ce564e24a13afe9612b718e69a99a6ac",
+          "md5": "24ddf8188d1b5cd28f4f41f6690ff92b"
         }
       ]
     },
@@ -100,11 +100,11 @@
         {
           "name": "cockroachdb-java-library-ai-0.4.2-javadoc.jar",
           "url": "cockroachdb-java-library-ai-0.4.2-javadoc.jar",
-          "size": 4202865,
-          "sha512": "3aea845403d5130f256ccbf877d5538a2ecb7d59189ee7c5d83c18802b99fcb7cf938f37c138ef5943277e38af2c483344a395f4b80b5e2706af09ea1ea5475e",
-          "sha256": "c7d7d1b4d3b89d60b63e30259a7ba0d9f2e61180a196e688add5eed258c47b04",
-          "sha1": "1610fbbc090bceb62fbd6ae7684ba35892b9cc29",
-          "md5": "f358fa2b1d719ceadbbf8823260ea0b8"
+          "size": 4202854,
+          "sha512": "79a0e498146a59aced7e7b13854d5f89a02455cfbc12640f98f7622936ce1895b2164adb7699b251edaed349b1dba1186690155fce97ba1fe24d55d116ca7b11",
+          "sha256": "6b1eda427be8e53a1a5d37ddf23cc1142b4586057e03a62c5f96f53062f08aef",
+          "sha1": "b416261bddaea902a615a557d186567136850645",
+          "md5": "e4616ce2852c479cf1000fb278149938"
         }
       ]
     },
@@ -120,11 +120,11 @@
         {
           "name": "cockroachdb-java-library-ai-0.4.2-sources.jar",
           "url": "cockroachdb-java-library-ai-0.4.2-sources.jar",
-          "size": 16018,
-          "sha512": "15b4faa1505834b61be06fc38d9f1883f5141848e55fb35d7d7424656f8fb4ce6664c8f97f2289fcd18751966f21aae29dcbb9ca47f6b44a5e12d0dda12a238a",
-          "sha256": "f9b6ca943f63eeb314d41b61b9a471c2d18b561555aa686da4f317ac6b01a656",
-          "sha1": "f8a342e91f8b8ce7df8e4cf8a9945fdf906e5397",
-          "md5": "ea0cc8ba28c4fec18be8d0d2d1c8edbf"
+          "size": 15740,
+          "sha512": "515fd835aba8b9109a60343330aafd8cb0fa40ce09f17e07d56e7f2369c3aa045d5891680be2ba763e23808518f830dd5e388fa3bc72c0339bc8385127bc5473",
+          "sha256": "45680553e44318cb17b378a54d85ee994e7c8178d6e84f1fa1aad8ddf5122357",
+          "sha1": "0b3e081687c9c69185e209feb5187f0c0cc2b3c9",
+          "md5": "14ae1afb68e5ffafc45716456b6b1b5b"
         }
       ]
     }

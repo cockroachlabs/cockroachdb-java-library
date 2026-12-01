@@ -76,10 +76,10 @@ loadScripts(document, 'script');</script>
 </span><span class="modifiers">public @interface </span><span class="element-name type-name-label">Transactional</span></div>
 <div class="block">Runs the annotated method inside a JDBC transaction (SERIALIZABLE by default).
 
-<p>When <a href="#retry()"><code>retry()</code></a> is <code>true</code> (the default) the transaction is
-retried on serialization conflicts using CockroachDB's
-<code>SAVEPOINT cockroach_restart</code> semantics, so callers never write the
-classic <code>40001</code> retry loop by hand.</div>
+<p>
+When <a href="#retry()"><code>retry()</code></a> is <code>true</code> (the default) the transaction is retried on
+serialization conflicts using CockroachDB's <code>SAVEPOINT cockroach_restart</code>
+semantics, so callers never write the classic <code>40001</code> retry loop by hand.</div>
 </div>
 </section>
 <section class="summary">

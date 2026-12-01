@@ -76,29 +76,30 @@ loadScripts(document, 'script');</script>
 </span><span class="modifiers">public @interface </span><span class="element-name type-name-label">RegionalByRow</span></div>
 <div class="block">Declares that the annotated entity's table should have the CockroachDB
 <code>REGIONAL BY ROW</code> locality — each row is homed in a region (its
-<code>crdb_region</code> value) so that region's nodes own the leaseholder and
-reads/writes from there are fast. Per-user or per-tenant data is the usual
-candidate.
+<code>crdb_region</code> value) so that region's nodes own the leaseholder and reads/writes
+from there are fast. Per-user or per-tenant data is the usual candidate.
 
-<p>This annotation is <strong>declared intent only</strong>: it does not
-change the schema. Your migrations still own
-<code>ALTER TABLE ... SET LOCALITY REGIONAL BY ROW</code>, and that statement
-<em>rewrites the table</em>. Pair it with
-<a href="../Crdb.html#verifyLocality(javax.sql.DataSource,java.lang.Class...)"><code>Crdb.verifyLocality(DataSource, Class...)</code></a> to check, at an explicit
-point you choose, that the live table matches the annotation (and to get the
-exact fix-up SQL when it does not).
+<p>
+This annotation is <strong>declared intent only</strong>: it does not change the
+schema. Your migrations still own <code>ALTER TABLE ... SET LOCALITY REGIONAL BY ROW</code>,
+and that statement <em>rewrites the table</em>. Pair it with
+<a href="../Crdb.html#verifyLocality(javax.sql.DataSource,java.lang.Class...)"><code>Crdb.verifyLocality(DataSource, Class...)</code></a> to check, at an explicit point you
+choose, that the live table matches the annotation (and to get the exact fix-up SQL
+when it does not).
 
-<p>Mark the field mapped to the region column with <a href="CrdbRegion.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>CrdbRegion</code></a> so the
-check knows which column homes the rows; or name the column directly with
-<a href="#regionColumn()"><code>regionColumn()</code></a>. With neither, CockroachDB's implicit
-<code>crdb_region</code> column is assumed.
+<p>
+Mark the field mapped to the region column with <a href="CrdbRegion.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>CrdbRegion</code></a> so the check knows
+which column homes the rows; or name the column directly with <a href="#regionColumn()"><code>regionColumn()</code></a>.
+With neither, CockroachDB's implicit <code>crdb_region</code> column is assumed.
 
-<p>An entity must not carry both <code>@RegionalByRow</code> and
-<a href="GlobalTable.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>GlobalTable</code></a>; that is a contradiction the check always reports.
+<p>
+An entity must not carry both <code>@RegionalByRow</code> and <a href="GlobalTable.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>GlobalTable</code></a>; that is a
+contradiction the check always reports.
 
-<p><strong>Table-name resolution</strong> follows the same rule and the same
-one limitation as <a href="GlobalTable.html#table()"><code>GlobalTable.table()</code></a>: the simple class name folded to
-lower case, no snake_case conversion; override with <a href="#table()"><code>table()</code></a>.</div>
+<p>
+<strong>Table-name resolution</strong> follows the same rule and the same one
+limitation as <a href="GlobalTable.html#table()"><code>GlobalTable.table()</code></a>: the simple class name folded to lower case,
+no snake_case conversion; override with <a href="#table()"><code>table()</code></a>.</div>
 </div>
 </section>
 <section class="summary">
@@ -139,9 +140,9 @@ lower case, no snake_case conversion; override with <a href="#table()"><code>tab
 <h3>table</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">table</span></div>
-<div class="block">The table this entity maps to, optionally schema-qualified and/or quoted.
-Empty (the default) means the entity's simple class name, folded to lower
-case. See <a href="GlobalTable.html#table()"><code>GlobalTable.table()</code></a> for the resolution rules.</div>
+<div class="block">The table this entity maps to, optionally schema-qualified and/or quoted. Empty
+(the default) means the entity's simple class name, folded to lower case. See
+<a href="GlobalTable.html#table()"><code>GlobalTable.table()</code></a> for the resolution rules.</div>
 <dl class="notes">
 <dt>Default:</dt>
 <dd><code>""</code></dd>
@@ -154,11 +155,10 @@ case. See <a href="GlobalTable.html#table()"><code>GlobalTable.table()</code></a
 <h3>regionColumn</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">regionColumn</span></div>
-<div class="block">The name of the region column that homes each row. Empty (the default)
-means: use the column of the <a href="CrdbRegion.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>CrdbRegion</code></a>-annotated field if there
-is one, otherwise CockroachDB's implicit <code>crdb_region</code>. Set this
-when the region column is not represented by a field. Folded to lower case
-like any unquoted identifier.</div>
+<div class="block">The name of the region column that homes each row. Empty (the default) means: use
+the column of the <a href="CrdbRegion.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>CrdbRegion</code></a>-annotated field if there is one, otherwise
+CockroachDB's implicit <code>crdb_region</code>. Set this when the region column is not
+represented by a field. Folded to lower case like any unquoted identifier.</div>
 <dl class="notes">
 <dt>Default:</dt>
 <dd><code>""</code></dd>

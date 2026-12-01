@@ -90,12 +90,13 @@ loadScripts(document, 'script');</script>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="modifiers">public enum </span><span class="element-name type-name-label">Mode</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Enum.html" title="class or interface in java.lang" class="external-link">Enum</a>&lt;<a href="Mode.html" title="enum class in com.cockroachlabs.crdb.multiregion">Mode</a>&gt;</span></div>
-<div class="block">How <a href="../Crdb.html#verifyLocality(javax.sql.DataSource,java.lang.Class...)"><code>Crdb.verifyLocality(DataSource, Class...)</code></a> reacts to what the
-multi-region check finds.
+<div class="block">How <a href="../Crdb.html#verifyLocality(javax.sql.DataSource,java.lang.Class...)"><code>Crdb.verifyLocality(DataSource, Class...)</code></a> reacts to what the multi-region
+check finds.
 
-<p>A <em>contradiction</em> (the annotations and the schema disagree about
-where rows live) always fails in <a href="#WARN"><code>WARN</code></a> as well as <a href="#VALIDATE"><code>VALIDATE</code></a>;
-only <a href="#NONE"><code>NONE</code></a> lets it pass.</div>
+<p>
+A <em>contradiction</em> (the annotations and the schema disagree about where rows
+live) always fails in <a href="#WARN"><code>WARN</code></a> as well as <a href="#VALIDATE"><code>VALIDATE</code></a>; only <a href="#NONE"><code>NONE</code></a>
+lets it pass.</div>
 </div>
 </section>
 <section class="summary">
@@ -127,8 +128,7 @@ only <a href="#NONE"><code>NONE</code></a> lets it pass.</div>
 </div>
 <div class="col-first even-row-color"><code><a href="#WARN" class="member-name-link">WARN</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">Log any problems, with SQL that fixes them, and return the report (the
-default).</div>
+<div class="block">Log any problems, with SQL that fixes them, and return the report (the default).</div>
 </div>
 </div>
 </section>
@@ -189,8 +189,8 @@ the order they are declared.</div>
 <h3>WARN</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="Mode.html" title="enum class in com.cockroachlabs.crdb.multiregion">Mode</a></span>&nbsp;<span class="element-name">WARN</span></div>
-<div class="block">Log any problems, with SQL that fixes them, and return the report (the
-default). A contradiction still throws.</div>
+<div class="block">Log any problems, with SQL that fixes them, and return the report (the default). A
+contradiction still throws.</div>
 </div>
 </section>
 </li>

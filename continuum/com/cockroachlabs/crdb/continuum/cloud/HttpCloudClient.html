@@ -97,7 +97,8 @@ loadScripts(document, 'script');</script>
 implements <a href="CloudClient.html" title="interface in com.cockroachlabs.crdb.continuum.cloud">CloudClient</a></span></div>
 <div class="block">HTTP-backed <a href="CloudClient.html" title="interface in com.cockroachlabs.crdb.continuum.cloud"><code>CloudClient</code></a> using a service-account Bearer token.
 
-<p>HTTP I/O goes through a pluggable <a href="HttpCloudClient.Transport.html" title="interface in com.cockroachlabs.crdb.continuum.cloud"><code>HttpCloudClient.Transport</code></a> (default: the JDK
+<p>
+HTTP I/O goes through a pluggable <a href="HttpCloudClient.Transport.html" title="interface in com.cockroachlabs.crdb.continuum.cloud"><code>HttpCloudClient.Transport</code></a> (default: the JDK
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.net.http/java/net/http/HttpClient.html" title="class or interface in java.net.http" class="external-link"><code>HttpClient</code></a>) so the client is trivially testable without a live server.
 Responses are parsed by their documented (snake_case) field names.</div>
 </div>

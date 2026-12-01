@@ -96,12 +96,12 @@ loadScripts(document, 'script');</script>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
 <div class="block">Fluent builder for a CockroachDB <code>CREATE CHANGEFEED</code> statement.
 
-<p>Produces SQL of the form:
-<pre><code>CREATE CHANGEFEED FOR TABLE &lt;tables&gt; INTO '&lt;sink&gt;' WITH &lt;k = 'v'&gt;, &lt;flag&gt;, ...
+<p>
+Produces SQL of the form: <pre><code>CREATE CHANGEFEED FOR TABLE &lt;tables&gt; INTO '&lt;sink&gt;' WITH &lt;k = 'v'&gt;, &lt;flag&gt;, ...
 </code></pre>
 
-<p>Example:
-<pre><code>String sql = ChangefeedBuilder.forTables("orders", "payments")
+<p>
+Example: <pre><code>String sql = ChangefeedBuilder.forTables("orders", "payments")
         .intoWebhook("https://sink.example/cdc")
         .format("json")
         .updated()
@@ -110,9 +110,10 @@ loadScripts(document, 'script');</script>
         .toSql();
 </code></pre>
 
-<p>Table identifiers are validated to guard against injection; option values
-are single-quote escaped. WITH options preserve insertion order so generated
-SQL is deterministic.</div>
+<p>
+Table identifiers are validated to guard against injection; option values are
+single-quote escaped. WITH options preserve insertion order so generated SQL is
+deterministic.</div>
 </div>
 </section>
 <section class="summary">
@@ -202,12 +203,14 @@ SQL is deterministic.</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="ChangefeedBuilder.html" title="class in com.cockroachlabs.crdb.cdc">ChangefeedBuilder</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#resolved()" class="member-name-link">resolved</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block"><code>WITH resolved</code> — emit resolved-timestamp checkpoints at CockroachDB's default cadence.</div>
+<div class="block"><code>WITH resolved</code> — emit resolved-timestamp checkpoints at CockroachDB's
+default cadence.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="ChangefeedBuilder.html" title="class in com.cockroachlabs.crdb.cdc">ChangefeedBuilder</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#resolved(java.lang.String)" class="member-name-link">resolved</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;interval)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block"><code>WITH resolved = '&lt;interval&gt;'</code> — emit resolved checkpoints at the given interval (e.g.</div>
+<div class="block"><code>WITH resolved = '&lt;interval&gt;'</code> — emit resolved checkpoints at the given
+interval (e.g.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>@Nullable <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#sink()" class="member-name-link">sink</a>()</code></div>
@@ -272,7 +275,8 @@ SQL is deterministic.</div>
 <h3>into</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="ChangefeedBuilder.html" title="class in com.cockroachlabs.crdb.cdc">ChangefeedBuilder</a></span>&nbsp;<span class="element-name">into</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;sinkUri)</span></div>
-<div class="block">Set the sink URI verbatim (e.g. <code>kafka://...</code>, <code>webhook-https://...</code>, <code>external://...</code>).</div>
+<div class="block">Set the sink URI verbatim (e.g. <code>kafka://...</code>, <code>webhook-https://...</code>,
+<code>external://...</code>).</div>
 </div>
 </section>
 </li>
@@ -290,7 +294,8 @@ SQL is deterministic.</div>
 <h3>format</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="ChangefeedBuilder.html" title="class in com.cockroachlabs.crdb.cdc">ChangefeedBuilder</a></span>&nbsp;<span class="element-name">format</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;format)</span></div>
-<div class="block"><code>WITH format = '&lt;fmt&gt;'</code> (e.g. <code>json</code>, <code>avro</code>, <code>csv</code>, <code>parquet</code>).</div>
+<div class="block"><code>WITH format = '&lt;fmt&gt;'</code> (e.g. <code>json</code>, <code>avro</code>, <code>csv</code>,
+<code>parquet</code>).</div>
 </div>
 </section>
 </li>
@@ -299,7 +304,8 @@ SQL is deterministic.</div>
 <h3>envelope</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="ChangefeedBuilder.html" title="class in com.cockroachlabs.crdb.cdc">ChangefeedBuilder</a></span>&nbsp;<span class="element-name">envelope</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;envelope)</span></div>
-<div class="block"><code>WITH envelope = '&lt;env&gt;'</code> (e.g. <code>wrapped</code>, <code>bare</code>, <code>key_only</code>, <code>row</code>).</div>
+<div class="block"><code>WITH envelope = '&lt;env&gt;'</code> (e.g. <code>wrapped</code>, <code>bare</code>,
+<code>key_only</code>, <code>row</code>).</div>
 </div>
 </section>
 </li>
@@ -326,7 +332,8 @@ SQL is deterministic.</div>
 <h3>resolved</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="ChangefeedBuilder.html" title="class in com.cockroachlabs.crdb.cdc">ChangefeedBuilder</a></span>&nbsp;<span class="element-name">resolved</span>()</div>
-<div class="block"><code>WITH resolved</code> — emit resolved-timestamp checkpoints at CockroachDB's default cadence.</div>
+<div class="block"><code>WITH resolved</code> — emit resolved-timestamp checkpoints at CockroachDB's
+default cadence.</div>
 </div>
 </section>
 </li>
@@ -335,7 +342,8 @@ SQL is deterministic.</div>
 <h3>resolved</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="ChangefeedBuilder.html" title="class in com.cockroachlabs.crdb.cdc">ChangefeedBuilder</a></span>&nbsp;<span class="element-name">resolved</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;interval)</span></div>
-<div class="block"><code>WITH resolved = '&lt;interval&gt;'</code> — emit resolved checkpoints at the given interval (e.g. <code>10s</code>).</div>
+<div class="block"><code>WITH resolved = '&lt;interval&gt;'</code> — emit resolved checkpoints at the given
+interval (e.g. <code>10s</code>).</div>
 </div>
 </section>
 </li>

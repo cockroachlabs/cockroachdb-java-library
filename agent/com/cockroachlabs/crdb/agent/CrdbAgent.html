@@ -81,15 +81,16 @@ loadScripts(document, 'script');</script>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
 <div class="block">A minimal, dependency-light MCP-style facade over <code>@AgentTool</code> methods.
 
-<p>Build it from one or more provider objects with <a href="#from(java.lang.Object...)"><code>from(Object...)</code></a>,
-then use <a href="#listTools()"><code>listTools()</code></a> (MCP <code>tools/list</code> shape) and
-<a href="#invoke(java.lang.String,java.lang.String)"><code>invoke(String, String)</code></a> (MCP <code>tools/call</code> shape). Least-privilege
-by default: only <code>@AgentTool</code> methods are exposed, and destructive tools
-are hidden and rejected unless <a href="#allowDestructive(boolean)"><code>allowDestructive(boolean)</code></a> is set.
+<p>
+Build it from one or more provider objects with <a href="#from(java.lang.Object...)"><code>from(Object...)</code></a>, then use
+<a href="#listTools()"><code>listTools()</code></a> (MCP <code>tools/list</code> shape) and <a href="#invoke(java.lang.String,java.lang.String)"><code>invoke(String, String)</code></a>
+(MCP <code>tools/call</code> shape). Least-privilege by default: only <code>@AgentTool</code>
+methods are exposed, and destructive tools are hidden and rejected unless
+<a href="#allowDestructive(boolean)"><code>allowDestructive(boolean)</code></a> is set.
 
-<p>A network transport (stdio/HTTP) is intentionally out of scope for this
-increment; <code>listTools</code>/<code>invoke</code> return JSON strings a transport can
-relay.</div>
+<p>
+A network transport (stdio/HTTP) is intentionally out of scope for this increment;
+<code>listTools</code>/<code>invoke</code> return JSON strings a transport can relay.</div>
 </div>
 </section>
 <section class="summary">
@@ -119,8 +120,8 @@ relay.</div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#invoke(java.lang.String,java.lang.String)" class="member-name-link">invoke</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;argsJson)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">MCP <code>tools/call</code> for <code>name</code> with JSON arguments, returning the
-result as an MCP tool-result JSON string.</div>
+<div class="block">MCP <code>tools/call</code> for <code>name</code> with JSON arguments, returning the result
+as an MCP tool-result JSON string.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#listTools()" class="member-name-link">listTools</a>()</code></div>
@@ -205,8 +206,8 @@ result as an MCP tool-result JSON string.</div>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">invoke</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;name,
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;argsJson)</span></div>
-<div class="block">MCP <code>tools/call</code> for <code>name</code> with JSON arguments, returning the
-result as an MCP tool-result JSON string.</div>
+<div class="block">MCP <code>tools/call</code> for <code>name</code> with JSON arguments, returning the result
+as an MCP tool-result JSON string.</div>
 <dl class="notes">
 <dt>Throws:</dt>
 <dd><code><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IllegalArgumentException.html" title="class or interface in java.lang" class="external-link">IllegalArgumentException</a></code> - if the tool is unknown or not permitted</dd>

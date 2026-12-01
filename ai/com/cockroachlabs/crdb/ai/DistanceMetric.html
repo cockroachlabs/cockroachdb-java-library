@@ -93,9 +93,9 @@ loadScripts(document, 'script');</script>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="modifiers">public enum </span><span class="element-name type-name-label">DistanceMetric</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Enum.html" title="class or interface in java.lang" class="external-link">Enum</a>&lt;<a href="DistanceMetric.html" title="enum class in com.cockroachlabs.crdb.ai">DistanceMetric</a>&gt;</span></div>
-<div class="block">A vector distance function. CockroachDB exposes three native distance
-operators for its <code>VECTOR</code> type; each pairs with an operator class used
-when building a vector index.</div>
+<div class="block">A vector distance function. CockroachDB exposes three native distance operators for its
+<code>VECTOR</code> type; each pairs with an operator class used when building a vector
+index.</div>
 </div>
 </section>
 <section class="summary">
@@ -156,8 +156,8 @@ when building a vector index.</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>double</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#toSimilarity(double)" class="member-name-link">toSimilarity</a><wbr>(double&nbsp;distance)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Convert a raw distance into a monotonic similarity score where higher is
-more similar: cosine → <code>1 - d</code>, inner product → <code>-d</code>, L2 →
+<div class="block">Convert a raw distance into a monotonic similarity score where higher is more
+similar: cosine → <code>1 - d</code>, inner product → <code>-d</code>, L2 →
 <code>1 / (1 + d)</code>.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>static <a href="DistanceMetric.html" title="enum class in com.cockroachlabs.crdb.ai">DistanceMetric</a></code></div>
@@ -284,8 +284,8 @@ not permitted.)</div>
 <h3>toSimilarity</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">double</span>&nbsp;<span class="element-name">toSimilarity</span><wbr><span class="parameters">(double&nbsp;distance)</span></div>
-<div class="block">Convert a raw distance into a monotonic similarity score where higher is
-more similar: cosine → <code>1 - d</code>, inner product → <code>-d</code>, L2 →
+<div class="block">Convert a raw distance into a monotonic similarity score where higher is more
+similar: cosine → <code>1 - d</code>, inner product → <code>-d</code>, L2 →
 <code>1 / (1 + d)</code>.</div>
 </div>
 </section>

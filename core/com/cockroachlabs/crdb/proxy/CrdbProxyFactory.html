@@ -85,12 +85,11 @@ loadScripts(document, 'script');</script>
 <div class="block">Produces enhanced instances of annotated targets.
 
 <ul>
-  <li>If the target implements at least one interface, a JDK
-      <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/reflect/Proxy.html" title="class or interface in java.lang.reflect" class="external-link"><code>Proxy</code></a> is created over those interfaces and delegates to the
-      original instance. <b>Note:</b> the returned object is the interface
-      type, so assign it to an interface-typed reference.</li>
-  <li>Otherwise a ByteBuddy subclass of the concrete class is generated; the
-      target's field state is copied into the new instance.</li>
+<li>If the target implements at least one interface, a JDK <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/reflect/Proxy.html" title="class or interface in java.lang.reflect" class="external-link"><code>Proxy</code></a> is created
+over those interfaces and delegates to the original instance. <b>Note:</b> the returned
+object is the interface type, so assign it to an interface-typed reference.</li>
+<li>Otherwise a ByteBuddy subclass of the concrete class is generated; the target's
+field state is copied into the new instance.</li>
 </ul></div>
 </div>
 </section>

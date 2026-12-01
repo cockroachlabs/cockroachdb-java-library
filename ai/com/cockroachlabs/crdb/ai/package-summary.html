@@ -65,17 +65,18 @@ loadScripts(document, 'script');</script>
 <section class="package-description" id="package-description">
 <div class="block">AI integration over CockroachDB's native <code>VECTOR</code> type.
 
-<p><a href="VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorStore</code></a> is the high-level document
-store (schema init, embedding, upsert, delete, similarity search);
-<a href="VectorSearchTemplate.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorSearchTemplate</code></a> is the low-level search
-engine over arbitrary tables. <a href="DistanceMetric.html" title="enum class in com.cockroachlabs.crdb.ai"><code>DistanceMetric</code></a>
-maps L2/cosine/inner-product to CockroachDB's <code>&lt;-&gt;</code>/<code>&lt;=&gt;</code>/<code>&lt;#&gt;</code>
-operators and index operator classes.
+<p>
+<a href="VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorStore</code></a> is the high-level document store (schema
+init, embedding, upsert, delete, similarity search);
+<a href="VectorSearchTemplate.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorSearchTemplate</code></a> is the low-level search engine
+over arbitrary tables. <a href="DistanceMetric.html" title="enum class in com.cockroachlabs.crdb.ai"><code>DistanceMetric</code></a> maps
+L2/cosine/inner-product to CockroachDB's <code>&lt;-&gt;</code>/<code>&lt;=&gt;</code>/<code>&lt;#&gt;</code> operators
+and index operator classes.
 
-<p>Embeddings come from a pluggable
-<a href="EmbeddingProvider.html" title="interface in com.cockroachlabs.crdb.ai"><code>EmbeddingProvider</code></a> (with a dependency-free
-<a href="HashingEmbeddingProvider.html" title="class in com.cockroachlabs.crdb.ai"><code>HashingEmbeddingProvider</code></a> for tests/demos);
-<a href="RagTemplate.html" title="class in com.cockroachlabs.crdb.ai"><code>RagTemplate</code></a> combines retrieval with a
+<p>
+Embeddings come from a pluggable <a href="EmbeddingProvider.html" title="interface in com.cockroachlabs.crdb.ai"><code>EmbeddingProvider</code></a>
+(with a dependency-free <a href="HashingEmbeddingProvider.html" title="class in com.cockroachlabs.crdb.ai"><code>HashingEmbeddingProvider</code></a> for
+tests/demos); <a href="RagTemplate.html" title="class in com.cockroachlabs.crdb.ai"><code>RagTemplate</code></a> combines retrieval with a
 pluggable <a href="ChatModel.html" title="interface in com.cockroachlabs.crdb.ai"><code>ChatModel</code></a> for RAG.</div>
 </section>
 </div>
@@ -98,13 +99,13 @@ pluggable <a href="ChatModel.html" title="interface in com.cockroachlabs.crdb.ai
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab2"><a href="EchoChatModel.html" title="class in com.cockroachlabs.crdb.ai">EchoChatModel</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab2">
-<div class="block">A trivial, deterministic <a href="ChatModel.html" title="interface in com.cockroachlabs.crdb.ai"><code>ChatModel</code></a> that echoes the question and the
-retrieved context instead of calling a real LLM.</div>
+<div class="block">A trivial, deterministic <a href="ChatModel.html" title="interface in com.cockroachlabs.crdb.ai"><code>ChatModel</code></a> that echoes the question and the retrieved
+context instead of calling a real LLM.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab1"><a href="EmbeddingProvider.html" title="interface in com.cockroachlabs.crdb.ai">EmbeddingProvider</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab1">
-<div class="block">Converts text into a vector embedding for storage in a CockroachDB
-<code>VECTOR</code> column.</div>
+<div class="block">Converts text into a vector embedding for storage in a CockroachDB <code>VECTOR</code>
+column.</div>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab2"><a href="HashingEmbeddingProvider.html" title="class in com.cockroachlabs.crdb.ai">HashingEmbeddingProvider</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab2">
@@ -114,9 +115,9 @@ L2-normalizes the result.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab2"><a href="RagTemplate.html" title="class in com.cockroachlabs.crdb.ai">RagTemplate</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab2">
-<div class="block">A minimal Retrieval-Augmented Generation helper: retrieve the most similar
-documents from a <a href="VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorStore</code></a>, then hand their content to a
-<a href="ChatModel.html" title="interface in com.cockroachlabs.crdb.ai"><code>ChatModel</code></a> to generate a grounded answer.</div>
+<div class="block">A minimal Retrieval-Augmented Generation helper: retrieve the most similar documents
+from a <a href="VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorStore</code></a>, then hand their content to a <a href="ChatModel.html" title="interface in com.cockroachlabs.crdb.ai"><code>ChatModel</code></a> to generate
+a grounded answer.</div>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab4"><a href="VectorDocument.html" title="class in com.cockroachlabs.crdb.ai">VectorDocument</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab4">
@@ -132,8 +133,8 @@ documents from a <a href="VectorStore.html" title="class in com.cockroachlabs.cr
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab2"><a href="VectorSearchTemplate.html" title="class in com.cockroachlabs.crdb.ai">VectorSearchTemplate</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab2">
-<div class="block">Low-level vector similarity search over an arbitrary CockroachDB table using
-the native <code>VECTOR</code> operators.</div>
+<div class="block">Low-level vector similarity search over an arbitrary CockroachDB table using the native
+<code>VECTOR</code> operators.</div>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab2"><a href="VectorSearchTemplate.SearchRequest.html" title="class in com.cockroachlabs.crdb.ai">VectorSearchTemplate.SearchRequest</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab2">
@@ -149,9 +150,8 @@ the native <code>VECTOR</code> operators.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab2"><a href="VectorStoreConfig.html" title="class in com.cockroachlabs.crdb.ai">VectorStoreConfig</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab2">
-<div class="block">Immutable configuration for a <a href="VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorStore</code></a>: table and column names,
-distance metric, vector dimensionality, and vector-index options for
-CockroachDB v26.2+.</div>
+<div class="block">Immutable configuration for a <a href="VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorStore</code></a>: table and column names, distance
+metric, vector dimensionality, and vector-index options for CockroachDB v26.2+.</div>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab2"><a href="VectorStoreConfig.Builder.html" title="class in com.cockroachlabs.crdb.ai">VectorStoreConfig.Builder</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab2">

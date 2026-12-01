@@ -84,10 +84,11 @@ loadScripts(document, 'script');</script>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
 <div class="block">A thread-safe circuit breaker.
 
-<p>In <a href="State.html#CLOSED"><code>State.CLOSED</code></a> it counts consecutive failures; once the count
-reaches the threshold it trips <a href="State.html#OPEN"><code>State.OPEN</code></a> and rejects calls with
-<a href="../anomaly/CrdbException.html" title="class in com.cockroachlabs.crdb.anomaly"><code>CrdbException</code></a>(<a href="../anomaly/CircuitOpen.html" title="class in com.cockroachlabs.crdb.anomaly"><code>CircuitOpen</code></a>) until the reset timeout elapses,
-after which a single <a href="State.html#HALF_OPEN"><code>State.HALF_OPEN</code></a> trial probes recovery.</div>
+<p>
+In <a href="State.html#CLOSED"><code>State.CLOSED</code></a> it counts consecutive failures; once the count reaches the
+threshold it trips <a href="State.html#OPEN"><code>State.OPEN</code></a> and rejects calls with
+<a href="../anomaly/CrdbException.html" title="class in com.cockroachlabs.crdb.anomaly"><code>CrdbException</code></a>(<a href="../anomaly/CircuitOpen.html" title="class in com.cockroachlabs.crdb.anomaly"><code>CircuitOpen</code></a>) until the reset timeout elapses, after which
+a single <a href="State.html#HALF_OPEN"><code>State.HALF_OPEN</code></a> trial probes recovery.</div>
 </div>
 </section>
 <section class="summary">
@@ -196,8 +197,8 @@ after which a single <a href="State.html#HALF_OPEN"><code>State.HALF_OPEN</code>
 <div class="block">Execute <code>work</code> through the breaker.</div>
 <dl class="notes">
 <dt>Throws:</dt>
-<dd><code><a href="../anomaly/CrdbException.html" title="class in com.cockroachlabs.crdb.anomaly">CrdbException</a></code> - with a <a href="../anomaly/CircuitOpen.html" title="class in com.cockroachlabs.crdb.anomaly"><code>CircuitOpen</code></a> anomaly when the breaker
-                      is open (call is not attempted)</dd>
+<dd><code><a href="../anomaly/CrdbException.html" title="class in com.cockroachlabs.crdb.anomaly">CrdbException</a></code> - with a <a href="../anomaly/CircuitOpen.html" title="class in com.cockroachlabs.crdb.anomaly"><code>CircuitOpen</code></a> anomaly when the breaker is open
+(call is not attempted)</dd>
 </dl>
 </div>
 </section>

@@ -83,9 +83,9 @@ loadScripts(document, 'script');</script>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="modifiers">public final class </span><span class="element-name type-name-label">RagTemplate</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
-<div class="block">A minimal Retrieval-Augmented Generation helper: retrieve the most similar
-documents from a <a href="VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorStore</code></a>, then hand their content to a
-<a href="ChatModel.html" title="interface in com.cockroachlabs.crdb.ai"><code>ChatModel</code></a> to generate a grounded answer.
+<div class="block">A minimal Retrieval-Augmented Generation helper: retrieve the most similar documents
+from a <a href="VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorStore</code></a>, then hand their content to a <a href="ChatModel.html" title="interface in com.cockroachlabs.crdb.ai"><code>ChatModel</code></a> to generate
+a grounded answer.
 
 <pre><code>var rag = new RagTemplate(vectorStore, new EchoChatModel());
 String answer = rag.answer("How does CockroachDB retry?", 4);

@@ -82,11 +82,10 @@ loadScripts(document, 'script');</script>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="modifiers">public final class </span><span class="element-name type-name-label">VectorSearchTemplate</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
-<div class="block">Low-level vector similarity search over an arbitrary CockroachDB table using
-the native <code>VECTOR</code> operators. Unlike <a href="VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorStore</code></a> it makes no
-assumptions about the table's shape: you name the table, the vector column, the
-columns to return, and an optional filter, and it returns rows plus a
-<code>distance</code>.</div>
+<div class="block">Low-level vector similarity search over an arbitrary CockroachDB table using the native
+<code>VECTOR</code> operators. Unlike <a href="VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorStore</code></a> it makes no assumptions about the
+table's shape: you name the table, the vector column, the columns to return, and an
+optional filter, and it returns rows plus a <code>distance</code>.</div>
 </div>
 </section>
 <section class="summary">
@@ -195,7 +194,8 @@ columns to return, and an optional filter, and it returns rows plus a
 <dd><code>embeddingColumn</code> - the <code>VECTOR</code> column name</dd>
 <dd><code>dims</code> - vector dimensionality</dd>
 <dd><code>metric</code> - distance metric for the index (null = no index)</dd>
-<dd><code>prefixColumns</code> - optional partition columns preceding the vector column in the index</dd>
+<dd><code>prefixColumns</code> - optional partition columns preceding the vector column in the
+index</dd>
 </dl>
 </div>
 </section>
@@ -205,8 +205,8 @@ columns to return, and an optional filter, and it returns rows plus a
 <h3>search</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;&gt;</span>&nbsp;<span class="element-name">search</span><wbr><span class="parameters">(<a href="VectorSearchTemplate.SearchRequest.html" title="class in com.cockroachlabs.crdb.ai">VectorSearchTemplate.SearchRequest</a>&nbsp;req)</span></div>
-<div class="block">Run a similarity search. Each returned map contains the requested columns
-(or all columns when none are specified) plus a <code>distance</code> entry.</div>
+<div class="block">Run a similarity search. Each returned map contains the requested columns (or all
+columns when none are specified) plus a <code>distance</code> entry.</div>
 </div>
 </section>
 </li>

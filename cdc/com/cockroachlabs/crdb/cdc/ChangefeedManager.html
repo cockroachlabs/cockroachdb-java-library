@@ -88,11 +88,12 @@ loadScripts(document, 'script');</script>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
 <div class="block">Creates and controls CockroachDB changefeed jobs over a <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/javax/sql/DataSource.html" title="class or interface in javax.sql" class="external-link"><code>DataSource</code></a>.
 
-<p><a href="#create(com.cockroachlabs.crdb.cdc.ChangefeedBuilder)"><code>create(ChangefeedBuilder)</code></a> runs the builder's <code>CREATE CHANGEFEED</code>
+<p>
+<a href="#create(com.cockroachlabs.crdb.cdc.ChangefeedBuilder)"><code>create(ChangefeedBuilder)</code></a> runs the builder's <code>CREATE CHANGEFEED</code>
 statement and returns the resulting job id; <a href="#pause(long)"><code>pause(long)</code></a>,
 <a href="#resume(long)"><code>resume(long)</code></a>, and <a href="#cancel(long)"><code>cancel(long)</code></a> drive the job lifecycle via
-<code>PAUSE/RESUME/CANCEL JOB</code>. SQL failures are surfaced as
-<code>CrdbException</code> so callers share one error model with the core library.</div>
+<code>PAUSE/RESUME/CANCEL JOB</code>. SQL failures are surfaced as <code>CrdbException</code> so
+callers share one error model with the core library.</div>
 </div>
 </section>
 <section class="summary">
@@ -239,7 +240,8 @@ statement and returns the resulting job id; <a href="#pause(long)"><code>pause(l
 <h3>status</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">@Nullable <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name">status</span><wbr><span class="parameters">(long&nbsp;jobId)</span></div>
-<div class="block">The current status of a changefeed job (e.g. <code>running</code>, <code>paused</code>), or <code>null</code> if unknown.</div>
+<div class="block">The current status of a changefeed job (e.g. <code>running</code>, <code>paused</code>), or
+<code>null</code> if unknown.</div>
 </div>
 </section>
 </li>

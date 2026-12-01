@@ -89,10 +89,11 @@ loadScripts(document, 'script');</script>
 implements com.cockroachlabs.crdb.observe.CrdbEventListener</span></div>
 <div class="block">Bridges the core <code>observe</code> event bus into a <a href="MetricsRecorder.html" title="interface in com.cockroachlabs.crdb.metrics"><code>MetricsRecorder</code></a>.
 
-<p>Register it with <code>CrdbEvents.addListener(...)</code> — or, more simply, use
+<p>
+Register it with <code>CrdbEvents.addListener(...)</code> — or, more simply, use
 <a href="CrdbMetrics.html#register()"><code>CrdbMetrics.register()</code></a> — and every retry attempt, exhausted retry, and
-circuit-open transition emitted anywhere in the library is counted
-automatically, with no changes to application code.</div>
+circuit-open transition emitted anywhere in the library is counted automatically, with
+no changes to application code.</div>
 </div>
 </section>
 <section class="summary">

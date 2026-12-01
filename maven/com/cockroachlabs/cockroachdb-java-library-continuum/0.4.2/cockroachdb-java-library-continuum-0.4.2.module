@@ -43,11 +43,11 @@
         {
           "name": "cockroachdb-java-library-continuum-0.4.2.jar",
           "url": "cockroachdb-java-library-continuum-0.4.2.jar",
-          "size": 54463,
-          "sha512": "238f1e0606e6b288929a31de6382c409761fd3b895775e49f206089c011e5304c2109c17c6919b80ba9025d3b931fe40db798323347b3c18ef5f97b0df8dfed9",
-          "sha256": "989388eda83a2324acf82542db8242c13dcaec0b5288926420c1d8bef895fab2",
-          "sha1": "71aefe08c02b1c8e6523680b07b8869e068a9182",
-          "md5": "77a9cb54702e6d61517ac406573ea563"
+          "size": 54429,
+          "sha512": "e525a5e02c2668c663e40ec7c096bcd44f2d254798c225934b74e72ef111af322784716b1da90d5054a93c92c3ae869a99f98a2605c9c7666caddbfdff89baba",
+          "sha256": "be5393a82b34c751850a72fed43ce25b74d5ab889f12fcbb458ce3e715fa5666",
+          "sha1": "1865df7642b2a393a1cf9dc2f40644b20cfe1656",
+          "md5": "acf64a55795806560f2c88057579d7b0"
         }
       ]
     },
@@ -87,11 +87,11 @@
         {
           "name": "cockroachdb-java-library-continuum-0.4.2.jar",
           "url": "cockroachdb-java-library-continuum-0.4.2.jar",
-          "size": 54463,
-          "sha512": "238f1e0606e6b288929a31de6382c409761fd3b895775e49f206089c011e5304c2109c17c6919b80ba9025d3b931fe40db798323347b3c18ef5f97b0df8dfed9",
-          "sha256": "989388eda83a2324acf82542db8242c13dcaec0b5288926420c1d8bef895fab2",
-          "sha1": "71aefe08c02b1c8e6523680b07b8869e068a9182",
-          "md5": "77a9cb54702e6d61517ac406573ea563"
+          "size": 54429,
+          "sha512": "e525a5e02c2668c663e40ec7c096bcd44f2d254798c225934b74e72ef111af322784716b1da90d5054a93c92c3ae869a99f98a2605c9c7666caddbfdff89baba",
+          "sha256": "be5393a82b34c751850a72fed43ce25b74d5ab889f12fcbb458ce3e715fa5666",
+          "sha1": "1865df7642b2a393a1cf9dc2f40644b20cfe1656",
+          "md5": "acf64a55795806560f2c88057579d7b0"
         }
       ]
     },
@@ -107,11 +107,11 @@
         {
           "name": "cockroachdb-java-library-continuum-0.4.2-javadoc.jar",
           "url": "cockroachdb-java-library-continuum-0.4.2-javadoc.jar",
-          "size": 4284846,
-          "sha512": "360bb5425d4d5494b6898b7ff4791b305015e296f6f119915106ca44b5cea17481e8c552658e097a1fc28f49cd230b2044ffa1f67f72283cfc07e89dfb1ef338",
-          "sha256": "ba96444de697db7f1d4f2a1cb36a37d12c25ca13c12732b0aef0dded8d25472e",
-          "sha1": "d0bd779692d5290116aa86b8dda930788a38c928",
-          "md5": "cb5572342755d1d0dfdde6672898fd9b"
+          "size": 4284872,
+          "sha512": "1560e17ed3396ae01840b71c5a6a061cff9947477dba09a6aa89703ea7e6f7fb16f93cf40a9ebef8b990b7114ee7dcda84c9c3dd94d09a09fb536d8bf1ea1676",
+          "sha256": "504cf9aebf23315a28396abf39e238f541f5fb146d7325d85488f37f77ad2723",
+          "sha1": "36f2689019bfec537156287b3bf4c3c05d06c1b7",
+          "md5": "ab9ff9eaf6260ed9f850ba872c569db9"
         }
       ]
     },
@@ -127,11 +127,11 @@
         {
           "name": "cockroachdb-java-library-continuum-0.4.2-sources.jar",
           "url": "cockroachdb-java-library-continuum-0.4.2-sources.jar",
-          "size": 24603,
-          "sha512": "4dcd7ff96ff310fe890ef24c1054271226633a897d56bf505194ad0b08fb751679c95eac4c2c91d228e86ae254140adf0affcdb360112e7ecfd0492d831b000c",
-          "sha256": "a01feb51b1be9f5a1dbcaffd0ac1c5bd005f1cde3d4cea23ac0ae95fd0b53e67",
-          "sha1": "1d6bb63cdecb49d1774e9597366fcafa98192912",
-          "md5": "fd9e0ac05ddda6e31b7aa3d7d1d1d9c0"
+          "size": 24319,
+          "sha512": "3cb0305f603a3beadb40928e21b0cdb61f7a2526429c524193c20d1e113c4e76907d9aba52783f6adcaf9d30c58a08249b1bfbbf1057d796b7ea891c40f99a93",
+          "sha256": "b2643c0796fd623208d348067d65928b5917e44ba86dcb18bde3b1fff80a8e17",
+          "sha1": "6e7d0c8cbcfaff12f2fad24b224971a81b4d2a9e",
+          "md5": "21b85aff5bf2ef3a2cc0c94ffe88de77"
         }
       ]
     }

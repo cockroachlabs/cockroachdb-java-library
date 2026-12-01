@@ -96,14 +96,15 @@ loadScripts(document, 'script');</script>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>
 implements <a href="McpClient.html" title="interface in com.cockroachlabs.crdb.continuum.mcp">McpClient</a></span></div>
 <div class="block">HTTP-backed <a href="McpClient.html" title="interface in com.cockroachlabs.crdb.continuum.mcp"><code>McpClient</code></a> speaking the MCP Streamable HTTP transport (spec
-2025-06-18). Lazily performs the initialize handshake before the first tools
-call, echoes the server-assigned <code>Mcp-Session-Id</code> and the
-<code>MCP-Protocol-Version</code> header, and handles both <code>application/json</code> and
-<code>text/event-stream</code> responses.
+2025-06-18). Lazily performs the initialize handshake before the first tools call,
+echoes the server-assigned <code>Mcp-Session-Id</code> and the <code>MCP-Protocol-Version</code>
+header, and handles both <code>application/json</code> and <code>text/event-stream</code>
+responses.
 
-<p>HTTP I/O goes through a pluggable <a href="HttpMcpClient.Transport.html" title="interface in com.cockroachlabs.crdb.continuum.mcp"><code>HttpMcpClient.Transport</code></a> (default: the JDK
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.net.http/java/net/http/HttpClient.html" title="class or interface in java.net.http" class="external-link"><code>HttpClient</code></a>) so the client is testable without a live server. Responses
-are parsed with Jackson.</div>
+<p>
+HTTP I/O goes through a pluggable <a href="HttpMcpClient.Transport.html" title="interface in com.cockroachlabs.crdb.continuum.mcp"><code>HttpMcpClient.Transport</code></a> (default: the JDK
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.net.http/java/net/http/HttpClient.html" title="class or interface in java.net.http" class="external-link"><code>HttpClient</code></a>) so the client is testable without a live server. Responses are
+parsed with Jackson.</div>
 </div>
 </section>
 <section class="summary">

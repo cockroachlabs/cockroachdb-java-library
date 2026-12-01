@@ -90,12 +90,12 @@ loadScripts(document, 'script');</script>
 <div class="type-signature"><span class="modifiers">public final class </span><span class="element-name type-name-label">InMemoryMetricsRecorder</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>
 implements <a href="MetricsRecorder.html" title="interface in com.cockroachlabs.crdb.metrics">MetricsRecorder</a></span></div>
-<div class="block">A thread-safe <a href="MetricsRecorder.html" title="interface in com.cockroachlabs.crdb.metrics"><code>MetricsRecorder</code></a> backed by atomic counters. Suitable for
-tests, development, and lightweight production use where a full telemetry
-pipeline is unnecessary.
+<div class="block">A thread-safe <a href="MetricsRecorder.html" title="interface in com.cockroachlabs.crdb.metrics"><code>MetricsRecorder</code></a> backed by atomic counters. Suitable for tests,
+development, and lightweight production use where a full telemetry pipeline is
+unnecessary.
 
-<p>Read accumulated values with <a href="#snapshot()"><code>snapshot()</code></a> and zero them with
-<a href="#reset()"><code>reset()</code></a>.</div>
+<p>
+Read accumulated values with <a href="#snapshot()"><code>snapshot()</code></a> and zero them with <a href="#reset()"><code>reset()</code></a>.</div>
 </div>
 </section>
 <section class="summary">

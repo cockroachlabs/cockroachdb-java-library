@@ -98,8 +98,8 @@ loadScripts(document, 'script');</script>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/java/sql/SQLException.html" title="class or interface in java.sql" class="external-link">SQLException</a></span></div>
 <div class="block">A <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/java/sql/SQLException.html" title="class or interface in java.sql" class="external-link"><code>SQLException</code></a> carrying SQLSTATE <code>40001</code> (serialization failure),
 mimicking CockroachDB's retryable transaction-conflict error. Because the core
-library's anomaly classifier treats <code>40001</code> as retryable, throwing this
-from a unit of work exercises the real retry path without a live database.</div>
+library's anomaly classifier treats <code>40001</code> as retryable, throwing this from a
+unit of work exercises the real retry path without a live database.</div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>

@@ -36,11 +36,11 @@
         {
           "name": "cockroachdb-java-library-core-0.4.2.jar",
           "url": "cockroachdb-java-library-core-0.4.2.jar",
-          "size": 89659,
-          "sha512": "f6da25ab16fc0c70e72714c86ced2d40959d78a6dc64d9d3a34a6438800b7afdd7f46af8d0586ae6392c262cbd44da0222578435fa5d39790f76424abbd76c66",
-          "sha256": "254588484a19ab2a8b20341c507a50177160b0dc8def7f9624569b56fb75d511",
-          "sha1": "6b9cb9d949799164cfb4017d572d8f33558a3796",
-          "md5": "3033348be55f0f26dd43247fef0a822a"
+          "size": 89630,
+          "sha512": "adc3b105e07c87fcf1be50f22fddb2d05b3ff01fb1be8de0192ba8473d1a11fe846ea50ad8c7c5ec3532529aae2d0d2b3bfb8cfca61166d390f6862e0d8a071a",
+          "sha256": "ab59e5aa030799ead44fac282814e1d2d45b045328449ac14a1a2a5dbfb3fadc",
+          "sha1": "6ee1f2b80757e9304b143495e143f6dcd773d64e",
+          "md5": "10adb055a0a925592224ee8309df4a30"
         }
       ]
     },
@@ -80,11 +80,11 @@
         {
           "name": "cockroachdb-java-library-core-0.4.2.jar",
           "url": "cockroachdb-java-library-core-0.4.2.jar",
-          "size": 89659,
-          "sha512": "f6da25ab16fc0c70e72714c86ced2d40959d78a6dc64d9d3a34a6438800b7afdd7f46af8d0586ae6392c262cbd44da0222578435fa5d39790f76424abbd76c66",
-          "sha256": "254588484a19ab2a8b20341c507a50177160b0dc8def7f9624569b56fb75d511",
-          "sha1": "6b9cb9d949799164cfb4017d572d8f33558a3796",
-          "md5": "3033348be55f0f26dd43247fef0a822a"
+          "size": 89630,
+          "sha512": "adc3b105e07c87fcf1be50f22fddb2d05b3ff01fb1be8de0192ba8473d1a11fe846ea50ad8c7c5ec3532529aae2d0d2b3bfb8cfca61166d390f6862e0d8a071a",
+          "sha256": "ab59e5aa030799ead44fac282814e1d2d45b045328449ac14a1a2a5dbfb3fadc",
+          "sha1": "6ee1f2b80757e9304b143495e143f6dcd773d64e",
+          "md5": "10adb055a0a925592224ee8309df4a30"
         }
       ]
     },
@@ -100,11 +100,11 @@
         {
           "name": "cockroachdb-java-library-core-0.4.2-javadoc.jar",
           "url": "cockroachdb-java-library-core-0.4.2-javadoc.jar",
-          "size": 4385948,
-          "sha512": "b634a899ffbf5fa4a3288bd8689ea5a62f848e999b2bf8a3f592003051d55d7bdc36594e3b862ba62c39541bbdbf76ec88314bc0cbef573e1e563d5b24d61b3f",
-          "sha256": "fe43831b00c42837f47c128c6a3d040bf5048e5b519609b3acfb9ce1154ba11d",
-          "sha1": "a5fbc12ea361f3db7d3ca9012d1af6e6c7f1706b",
-          "md5": "8dde43adcfb8217762ae5255ccfe3191"
+          "size": 4385929,
+          "sha512": "b61f78b681be836616bee708b34ab8ed1eb3e93d55f36f7f647c26838bfb5f3480dfa89ee1822bbbdb9521d5f808ceb1ae6cb6648bf493b4d4f95a59bb0924d1",
+          "sha256": "b0adc4102a6791ad19a10da4aeff0d4584e930e3b5250f8d57a2817beda12b37",
+          "sha1": "ef493faa178598478065b02f17ccd028ad532533",
+          "md5": "771c60406860ff2edaef6faa8359d13e"
         }
       ]
     },
@@ -120,11 +120,11 @@
         {
           "name": "cockroachdb-java-library-core-0.4.2-sources.jar",
           "url": "cockroachdb-java-library-core-0.4.2-sources.jar",
-          "size": 57394,
-          "sha512": "98cadfe730a483c4782500c2cea86ddf27f7fbfab732feffd45f3a440811a1efd3f0d9d38d74d2fd1cf9848cfcb2191cc513735440492e2fa8eb0325bfff9114",
-          "sha256": "7066e6a9461af5f0d851b6517e6ccaab33b079737abea559aea51fabb7730b13",
-          "sha1": "a90784f4c691121b4a905cda12abc819216d7651",
-          "md5": "e35643da91cda05bd5d3e286eba31311"
+          "size": 56800,
+          "sha512": "a36c15f12a699732f528ef1a86302c6a215f3550e86617e75c815691093dc1cc358c8f8ca21d9b406c0b8b5611a8c4abb616daf9407a26a5f38ddfb8914a15ae",
+          "sha256": "43e6b793245fd780cfaa4e8a90d2122b62702d4366b1d178b733d5398e8f02e6",
+          "sha1": "cfa5d29b6004bde655c8afa71ce404d23937ff61",
+          "md5": "4cac25c92773516c65ebc66de09a7d7a"
         }
       ]
     }

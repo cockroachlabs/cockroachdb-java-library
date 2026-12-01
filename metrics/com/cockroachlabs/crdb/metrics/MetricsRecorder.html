@@ -80,14 +80,16 @@ loadScripts(document, 'script');</script>
 <div class="type-signature"><span class="modifiers">public interface </span><span class="element-name type-name-label">MetricsRecorder</span></div>
 <div class="block">Sink for CockroachDB operational metrics.
 
-<p>The transaction methods are called by application code (directly or through
+<p>
+The transaction methods are called by application code (directly or through
 <a href="CrdbMetrics.html#timeTransaction(java.util.concurrent.Callable)"><code>CrdbMetrics.timeTransaction(Callable)</code></a>); the retry and circuit methods are driven
-automatically by <a href="CrdbMetricsListener.html" title="class in com.cockroachlabs.crdb.metrics"><code>CrdbMetricsListener</code></a>, which forwards the core
-<code>observe</code> event bus into this recorder.
+automatically by <a href="CrdbMetricsListener.html" title="class in com.cockroachlabs.crdb.metrics"><code>CrdbMetricsListener</code></a>, which forwards the core <code>observe</code>
+event bus into this recorder.
 
-<p>All methods have empty defaults so an implementation overrides only the
-signals it cares about. Implementations must be thread-safe: events fire from
-arbitrary application threads.</div>
+<p>
+All methods have empty defaults so an implementation overrides only the signals it
+cares about. Implementations must be thread-safe: events fire from arbitrary
+application threads.</div>
 </div>
 </section>
 <section class="summary">

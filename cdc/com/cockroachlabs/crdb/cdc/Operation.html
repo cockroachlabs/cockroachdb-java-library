@@ -254,11 +254,11 @@ not permitted.)</div>
  <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html" title="class or interface in java.util" class="external-link">Map</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>,<wbr><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a>&gt;&nbsp;after)</span></div>
 <div class="block">Infer the operation from a changefeed payload's before/after images.
 
-<p>CockroachDB always sends <code>after</code> for inserts/updates and a null
-<code>after</code> for deletes. <code>before</code> is only present when the
-changefeed was created <code>WITH diff</code>, so an update is only
-distinguishable from an insert when diff is enabled; without diff, a row
-that still exists is reported as <a href="#INSERT"><code>INSERT</code></a>.</div>
+<p>
+CockroachDB always sends <code>after</code> for inserts/updates and a null <code>after</code>
+for deletes. <code>before</code> is only present when the changefeed was created
+<code>WITH diff</code>, so an update is only distinguishable from an insert when diff is
+enabled; without diff, a row that still exists is reported as <a href="#INSERT"><code>INSERT</code></a>.</div>
 </div>
 </section>
 </li>

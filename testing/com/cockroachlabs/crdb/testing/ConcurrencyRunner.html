@@ -81,8 +81,8 @@ loadScripts(document, 'script');</script>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="modifiers">public final class </span><span class="element-name type-name-label">ConcurrencyRunner</span>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
-<div class="block">Spawns multiple threads that execute a task concurrently, releasing them from a
-common barrier to maximize contention. Ideal for exercising CockroachDB's
+<div class="block">Spawns multiple threads that execute a task concurrently, releasing them from a common
+barrier to maximize contention. Ideal for exercising CockroachDB's
 serialization-conflict handling and the library's retry machinery under load.
 
 <pre><code>var runner = new ConcurrencyRunner(8, 50);

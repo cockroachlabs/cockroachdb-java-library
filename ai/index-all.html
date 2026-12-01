@@ -168,8 +168,8 @@ loadScripts(document, 'script');</script>
 <dl class="index">
 <dt><a href="com/cockroachlabs/crdb/ai/EchoChatModel.html" class="type-name-link" title="class in com.cockroachlabs.crdb.ai">EchoChatModel</a> - Class in <a href="com/cockroachlabs/crdb/ai/package-summary.html">com.cockroachlabs.crdb.ai</a></dt>
 <dd>
-<div class="block">A trivial, deterministic <a href="com/cockroachlabs/crdb/ai/ChatModel.html" title="interface in com.cockroachlabs.crdb.ai"><code>ChatModel</code></a> that echoes the question and the
-retrieved context instead of calling a real LLM.</div>
+<div class="block">A trivial, deterministic <a href="com/cockroachlabs/crdb/ai/ChatModel.html" title="interface in com.cockroachlabs.crdb.ai"><code>ChatModel</code></a> that echoes the question and the retrieved
+context instead of calling a real LLM.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/ai/EchoChatModel.html#%3Cinit%3E()" class="member-name-link">EchoChatModel()</a> - Constructor for class com.cockroachlabs.crdb.ai.<a href="com/cockroachlabs/crdb/ai/EchoChatModel.html" title="class in com.cockroachlabs.crdb.ai">EchoChatModel</a></dt>
 <dd>&nbsp;</dd>
@@ -189,8 +189,8 @@ retrieved context instead of calling a real LLM.</div>
 <dd>&nbsp;</dd>
 <dt><a href="com/cockroachlabs/crdb/ai/EmbeddingProvider.html" class="type-name-link" title="interface in com.cockroachlabs.crdb.ai">EmbeddingProvider</a> - Interface in <a href="com/cockroachlabs/crdb/ai/package-summary.html">com.cockroachlabs.crdb.ai</a></dt>
 <dd>
-<div class="block">Converts text into a vector embedding for storage in a CockroachDB
-<code>VECTOR</code> column.</div>
+<div class="block">Converts text into a vector embedding for storage in a CockroachDB <code>VECTOR</code>
+column.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/ai/VectorDocument.html#equals(java.lang.Object)" class="member-name-link">equals(Object)</a> - Method in record class com.cockroachlabs.crdb.ai.<a href="com/cockroachlabs/crdb/ai/VectorDocument.html" title="class in com.cockroachlabs.crdb.ai">VectorDocument</a></dt>
 <dd>
@@ -326,9 +326,9 @@ L2-normalizes the result.</div>
 <dl class="index">
 <dt><a href="com/cockroachlabs/crdb/ai/RagTemplate.html" class="type-name-link" title="class in com.cockroachlabs.crdb.ai">RagTemplate</a> - Class in <a href="com/cockroachlabs/crdb/ai/package-summary.html">com.cockroachlabs.crdb.ai</a></dt>
 <dd>
-<div class="block">A minimal Retrieval-Augmented Generation helper: retrieve the most similar
-documents from a <a href="com/cockroachlabs/crdb/ai/VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorStore</code></a>, then hand their content to a
-<a href="com/cockroachlabs/crdb/ai/ChatModel.html" title="interface in com.cockroachlabs.crdb.ai"><code>ChatModel</code></a> to generate a grounded answer.</div>
+<div class="block">A minimal Retrieval-Augmented Generation helper: retrieve the most similar documents
+from a <a href="com/cockroachlabs/crdb/ai/VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorStore</code></a>, then hand their content to a <a href="com/cockroachlabs/crdb/ai/ChatModel.html" title="interface in com.cockroachlabs.crdb.ai"><code>ChatModel</code></a> to generate
+a grounded answer.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/ai/RagTemplate.html#%3Cinit%3E(com.cockroachlabs.crdb.ai.VectorStore,com.cockroachlabs.crdb.ai.ChatModel)" class="member-name-link">RagTemplate(VectorStore, ChatModel)</a> - Constructor for class com.cockroachlabs.crdb.ai.<a href="com/cockroachlabs/crdb/ai/RagTemplate.html" title="class in com.cockroachlabs.crdb.ai">RagTemplate</a></dt>
 <dd>&nbsp;</dd>
@@ -378,8 +378,8 @@ documents from a <a href="com/cockroachlabs/crdb/ai/VectorStore.html" title="cla
 </dd>
 <dt><a href="com/cockroachlabs/crdb/ai/DistanceMetric.html#toSimilarity(double)" class="member-name-link">toSimilarity(double)</a> - Method in enum class com.cockroachlabs.crdb.ai.<a href="com/cockroachlabs/crdb/ai/DistanceMetric.html" title="enum class in com.cockroachlabs.crdb.ai">DistanceMetric</a></dt>
 <dd>
-<div class="block">Convert a raw distance into a monotonic similarity score where higher is
-more similar: cosine → <code>1 - d</code>, inner product → <code>-d</code>, L2 →
+<div class="block">Convert a raw distance into a monotonic similarity score where higher is more
+similar: cosine → <code>1 - d</code>, inner product → <code>-d</code>, L2 →
 <code>1 / (1 + d)</code>.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/ai/VectorDocument.html#toString()" class="member-name-link">toString()</a> - Method in record class com.cockroachlabs.crdb.ai.<a href="com/cockroachlabs/crdb/ai/VectorDocument.html" title="class in com.cockroachlabs.crdb.ai">VectorDocument</a></dt>
@@ -426,8 +426,8 @@ the order they are declared.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/ai/VectorSearchTemplate.html" class="type-name-link" title="class in com.cockroachlabs.crdb.ai">VectorSearchTemplate</a> - Class in <a href="com/cockroachlabs/crdb/ai/package-summary.html">com.cockroachlabs.crdb.ai</a></dt>
 <dd>
-<div class="block">Low-level vector similarity search over an arbitrary CockroachDB table using
-the native <code>VECTOR</code> operators.</div>
+<div class="block">Low-level vector similarity search over an arbitrary CockroachDB table using the native
+<code>VECTOR</code> operators.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/ai/VectorSearchTemplate.html#%3Cinit%3E(javax.sql.DataSource)" class="member-name-link">VectorSearchTemplate(DataSource)</a> - Constructor for class com.cockroachlabs.crdb.ai.<a href="com/cockroachlabs/crdb/ai/VectorSearchTemplate.html" title="class in com.cockroachlabs.crdb.ai">VectorSearchTemplate</a></dt>
 <dd>&nbsp;</dd>
@@ -447,9 +447,8 @@ the native <code>VECTOR</code> operators.</div>
 <dd>&nbsp;</dd>
 <dt><a href="com/cockroachlabs/crdb/ai/VectorStoreConfig.html" class="type-name-link" title="class in com.cockroachlabs.crdb.ai">VectorStoreConfig</a> - Class in <a href="com/cockroachlabs/crdb/ai/package-summary.html">com.cockroachlabs.crdb.ai</a></dt>
 <dd>
-<div class="block">Immutable configuration for a <a href="com/cockroachlabs/crdb/ai/VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorStore</code></a>: table and column names,
-distance metric, vector dimensionality, and vector-index options for
-CockroachDB v26.2+.</div>
+<div class="block">Immutable configuration for a <a href="com/cockroachlabs/crdb/ai/VectorStore.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorStore</code></a>: table and column names, distance
+metric, vector dimensionality, and vector-index options for CockroachDB v26.2+.</div>
 </dd>
 <dt><a href="com/cockroachlabs/crdb/ai/VectorStoreConfig.Builder.html" class="type-name-link" title="class in com.cockroachlabs.crdb.ai">VectorStoreConfig.Builder</a> - Class in <a href="com/cockroachlabs/crdb/ai/package-summary.html">com.cockroachlabs.crdb.ai</a></dt>
 <dd>

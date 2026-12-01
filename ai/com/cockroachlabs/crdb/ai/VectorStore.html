@@ -89,13 +89,14 @@ loadScripts(document, 'script');</script>
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html" title="class or interface in java.lang" class="external-link">Object</a></span></div>
 <div class="block">High-level document store backed by CockroachDB's native <code>VECTOR</code> type.
 
-<p>Handles schema creation, embedding generation (via an <a href="EmbeddingProvider.html" title="interface in com.cockroachlabs.crdb.ai"><code>EmbeddingProvider</code></a>),
-upserts, deletes, and similarity search. For low-level control over arbitrary
-tables use <a href="VectorSearchTemplate.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorSearchTemplate</code></a> instead.
+<p>
+Handles schema creation, embedding generation (via an <a href="EmbeddingProvider.html" title="interface in com.cockroachlabs.crdb.ai"><code>EmbeddingProvider</code></a>),
+upserts, deletes, and similarity search. For low-level control over arbitrary tables
+use <a href="VectorSearchTemplate.html" title="class in com.cockroachlabs.crdb.ai"><code>VectorSearchTemplate</code></a> instead.
 
-<p>Vector values are interpolated as numeric literals (safe: they contain only
-digits, signs, dots, and commas); ids, content, and metadata are bound as
-statement parameters.</div>
+<p>
+Vector values are interpolated as numeric literals (safe: they contain only digits,
+signs, dots, and commas); ids, content, and metadata are bound as statement parameters.</div>
 </div>
 </section>
 <section class="summary">
@@ -220,8 +221,8 @@ statement parameters.</div>
 <h3>initializeSchema</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name">initializeSchema</span>()</div>
-<div class="block">Create the backing table (and optionally a vector index) if absent. Safe to
-call repeatedly.</div>
+<div class="block">Create the backing table (and optionally a vector index) if absent. Safe to call
+repeatedly.</div>
 </div>
 </section>
 </li>
@@ -269,7 +270,8 @@ call repeatedly.</div>
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html" title="class or interface in java.util" class="external-link">List</a>&lt;<a href="VectorSearchResult.html" title="class in com.cockroachlabs.crdb.ai">VectorSearchResult</a>&gt;</span>&nbsp;<span class="element-name">similaritySearch</span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;queryText,
  int&nbsp;topK,
  @Nullable <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;filter)</span></div>
-<div class="block">Similarity search with an optional SQL metadata filter (e.g. <code>metadata-&gt;&gt;'lang' = 'en'</code>).</div>
+<div class="block">Similarity search with an optional SQL metadata filter (e.g.
+<code>metadata-&gt;&gt;'lang' = 'en'</code>).</div>
 </div>
 </section>
 </li>

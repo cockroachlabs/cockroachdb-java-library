@@ -43,11 +43,11 @@
         {
           "name": "cockroachdb-java-library-agent-0.4.2.jar",
           "url": "cockroachdb-java-library-agent-0.4.2.jar",
-          "size": 11456,
-          "sha512": "583ee4da39244eb43268723966e1a64d6fd410152f87c907bb026a75b6638c9de67e7142b6460351eb718528f82f0c11e433e5bb0a186552d4f17ec23db99741",
-          "sha256": "c7e5a13d3a46f272894c1bd327e3cbb78f7d967dbc34105d79ecb17f25e2a785",
-          "sha1": "d46b5a64492ec95c5ab65297ac85c85f802f665b",
-          "md5": "3b12c73fb99bbfb52b2f3baf5f3cc1ee"
+          "size": 11443,
+          "sha512": "b8bfbf9352f4fbe4558d750bbe0418174f4aa4946b31c0271dc3ad363cc51dc956d47ac1558986c72ed8feb66faab704ee13f79be6a4bcf661d4c7bf941d28bd",
+          "sha256": "bb782e321ffb5b90dcb60854be79297616e5bc720ea699dd4cd79c762005b7b6",
+          "sha1": "b044beaa686f17ce0ead7a76804b45f5fa9e869c",
+          "md5": "ced48f438636db0759430bb779b33d42"
         }
       ]
     },
@@ -87,11 +87,11 @@
         {
           "name": "cockroachdb-java-library-agent-0.4.2.jar",
           "url": "cockroachdb-java-library-agent-0.4.2.jar",
-          "size": 11456,
-          "sha512": "583ee4da39244eb43268723966e1a64d6fd410152f87c907bb026a75b6638c9de67e7142b6460351eb718528f82f0c11e433e5bb0a186552d4f17ec23db99741",
-          "sha256": "c7e5a13d3a46f272894c1bd327e3cbb78f7d967dbc34105d79ecb17f25e2a785",
-          "sha1": "d46b5a64492ec95c5ab65297ac85c85f802f665b",
-          "md5": "3b12c73fb99bbfb52b2f3baf5f3cc1ee"
+          "size": 11443,
+          "sha512": "b8bfbf9352f4fbe4558d750bbe0418174f4aa4946b31c0271dc3ad363cc51dc956d47ac1558986c72ed8feb66faab704ee13f79be6a4bcf661d4c7bf941d28bd",
+          "sha256": "bb782e321ffb5b90dcb60854be79297616e5bc720ea699dd4cd79c762005b7b6",
+          "sha1": "b044beaa686f17ce0ead7a76804b45f5fa9e869c",
+          "md5": "ced48f438636db0759430bb779b33d42"
         }
       ]
     },
@@ -107,11 +107,11 @@
         {
           "name": "cockroachdb-java-library-agent-0.4.2-javadoc.jar",
           "url": "cockroachdb-java-library-agent-0.4.2-javadoc.jar",
-          "size": 4160744,
-          "sha512": "bc26b2aa36557c434fc7915e596140dbc784c231ce4436824668dab9419f10934932366598fc6f4e9b0641a37ea4a8198dcd15017bc409ef7b95501585ec5afb",
-          "sha256": "3c7fa26f75600cfbb016865e30c9f808c9bf9eaff6dfece96451649779655e23",
-          "sha1": "89ee2677caf3130b9657775c25e7bfad7a8217c7",
-          "md5": "7dc881a46e9b9eb046d755b4fd6f481a"
+          "size": 4160736,
+          "sha512": "d93f076c81d0820aecaab348f637b35645cae509de97d28465e2b7b4a3ca34b8e47a719f8364993ad00a76558f5046f3f3e4b99e7f05852555827c82f643b010",
+          "sha256": "08b64589e4f463d37094a585b773918536857e2f1b03a3e41cdb8df133d33b2f",
+          "sha1": "325799714487d8fa544fe59acaae67861845458a",
+          "md5": "71dea53c5a5aeedc3be17efa384d09c4"
         }
       ]
     },
@@ -127,11 +127,11 @@
         {
           "name": "cockroachdb-java-library-agent-0.4.2-sources.jar",
           "url": "cockroachdb-java-library-agent-0.4.2-sources.jar",
-          "size": 6705,
-          "sha512": "e170db05e0a39fd468c98c0534859a0bc167344765a1fbb781b25e2109d019a9e30963c1301ec616a8beefa72b15463c23d95077e6dffd46994c618f86362ca1",
-          "sha256": "729bca2f63f2396baa635f358e8f502dcc3b6902671157d954bbe12b4ebe3cab",
-          "sha1": "147097f97b9b0e6a900067d9cb190eb9a2f13770",
-          "md5": "182d55e5a29338a38957ee43e1b11a0f"
+          "size": 6595,
+          "sha512": "93dbc3bc6a3c76d965494507826a57db8bfa38e674e00dba3a4cb6babcb5a1d764c4ac737b2359a1c7207fecf19526c1d5f76585f540f47d5f7b9a56e7fc2e27",
+          "sha256": "15b41df10923eaf3345a839cf79b1c8233c27b5319c4b23de7ad8ab172108b05",
+          "sha1": "2ccc9815cdf84a70d20dff3bb18211b624d3ddba",
+          "md5": "22dd027e11eaea8b1d4e6a0d86d3c8cb"
         }
       ]
     }

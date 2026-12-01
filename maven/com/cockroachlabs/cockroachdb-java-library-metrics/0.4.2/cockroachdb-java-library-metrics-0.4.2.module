@@ -50,11 +50,11 @@
         {
           "name": "cockroachdb-java-library-metrics-0.4.2.jar",
           "url": "cockroachdb-java-library-metrics-0.4.2.jar",
-          "size": 8854,
-          "sha512": "9d3dfabc501953e84ae360adca1cbe1c7fcd61c6a5df48127571129188f814754241baa57e58b79e3190ed46c31890c8ab86e46854a6be49cf0a34f8baa14acc",
-          "sha256": "e50446db91983a03fd9e46d867af17e676b8ced6cc50b4cf6e80d4213ac8e450",
-          "sha1": "a48b0f4a9d14efaaef0854739789e0a93244cb8b",
-          "md5": "10457bd4c9b50d839be520c1fe6ea909"
+          "size": 8837,
+          "sha512": "2e74a3dbc5e39ce0df35e9d17fc523f6194e8fae9fea28f13717bba60315aa2a9bb4b0aa2f691d651eb3578966dea6580c76f90b3380d4f523ee6426a15e5e2f",
+          "sha256": "891488ed1fd0b433b9f26d41ada5601179da252b0fbc956be94cb445be5a450d",
+          "sha1": "7308bc84b04001a24286e2f6fe890c96bbe60188",
+          "md5": "47ff75d7d4c0f7107c97b931c547b933"
         }
       ]
     },
@@ -94,11 +94,11 @@
         {
           "name": "cockroachdb-java-library-metrics-0.4.2.jar",
           "url": "cockroachdb-java-library-metrics-0.4.2.jar",
-          "size": 8854,
-          "sha512": "9d3dfabc501953e84ae360adca1cbe1c7fcd61c6a5df48127571129188f814754241baa57e58b79e3190ed46c31890c8ab86e46854a6be49cf0a34f8baa14acc",
-          "sha256": "e50446db91983a03fd9e46d867af17e676b8ced6cc50b4cf6e80d4213ac8e450",
-          "sha1": "a48b0f4a9d14efaaef0854739789e0a93244cb8b",
-          "md5": "10457bd4c9b50d839be520c1fe6ea909"
+          "size": 8837,
+          "sha512": "2e74a3dbc5e39ce0df35e9d17fc523f6194e8fae9fea28f13717bba60315aa2a9bb4b0aa2f691d651eb3578966dea6580c76f90b3380d4f523ee6426a15e5e2f",
+          "sha256": "891488ed1fd0b433b9f26d41ada5601179da252b0fbc956be94cb445be5a450d",
+          "sha1": "7308bc84b04001a24286e2f6fe890c96bbe60188",
+          "md5": "47ff75d7d4c0f7107c97b931c547b933"
         }
       ]
     },
@@ -114,11 +114,11 @@
         {
           "name": "cockroachdb-java-library-metrics-0.4.2-javadoc.jar",
           "url": "cockroachdb-java-library-metrics-0.4.2-javadoc.jar",
-          "size": 4169199,
-          "sha512": "092bdeef092b22d95031eeeb97bc7da9aabd1082a23a686b924c9f12ac7a240e33065138445b71e9aba9e1c2596ce336d2fe5d1d341e36302a0d2c82201afd2d",
-          "sha256": "21771619c7e4d66446c5ffff32514cc915021b7b6b65cfacbc6ade0f42b7f06c",
-          "sha1": "d1752a95e55f23ac47b226eb87db136ae6b95107",
-          "md5": "e00718102532018efc5cc398d8fa2e1c"
+          "size": 4169204,
+          "sha512": "fa988646b92c8652a20344693ec7856eeee934cb300798fa5db038f9053dde9bba21bb2569d8a6e901d9fbea1664348a4bb7f62093fa04cf192edcc44a566072",
+          "sha256": "c89a9ecb8bfdae4a8e5ce5bcc84a95c881d0f6ed596782bec12ccda1c5152177",
+          "sha1": "b49cfc8cdbaac0cd8a165e1ff501b1ff3b71bf2d",
+          "md5": "4cebf0081254fb3417d7877c7697664a"
         }
       ]
     },
@@ -134,11 +134,11 @@
         {
           "name": "cockroachdb-java-library-metrics-0.4.2-sources.jar",
           "url": "cockroachdb-java-library-metrics-0.4.2-sources.jar",
-          "size": 7012,
-          "sha512": "b7a9c35678a695e36ea91f829f1c380c2514874aca5933b72a735674d742d295db598acf4a728eb7033d9ae4ae9597e48896d577dc34b9f264e8efae06ab947c",
-          "sha256": "2821ef9912cf0ff907ae3d13110cba3490ba3b8801f3ad525e307e1c732420dc",
-          "sha1": "a81f91d52416061d0fd2cd4ffa1ca52d90c1dd3e",
-          "md5": "85d442470df1a22393b75a7117aed68c"
+          "size": 6948,
+          "sha512": "9a373a37548acde9204964272ce36c2270221b60e380887a056e6c4ddb978208017027dd9a2d02a20935bf106a86c8ca3dc63fa04ec12b16509d4a0b9df9958f",
+          "sha256": "9531ced9853d612c913e216ea3d3067a45450091647b91a33626fb05c943eab0",
+          "sha1": "f243c04b4dbb3f9666dcb86c858554181c31c789",
+          "md5": "41845f4afdd827a017f208edddf40573"
         }
       ]
     }

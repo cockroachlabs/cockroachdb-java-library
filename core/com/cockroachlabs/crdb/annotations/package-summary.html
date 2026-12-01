@@ -68,10 +68,11 @@ loadScripts(document, 'script');</script>
 <div class="block">Runtime annotations that drive CockroachDB-aware behavior through the
 <a href="../proxy/CrdbProxyFactory.html" title="class in com.cockroachlabs.crdb.proxy"><code>dynamic-proxy engine</code></a>.
 
-<p>The headline idea of this library: annotate a method, wrap the target with
+<p>
+The headline idea of this library: annotate a method, wrap the target with
 <a href="../Crdb.html#enhance(T)"><code>Crdb.enhance(Object)</code></a>, and the boilerplate
-<code>try/catch</code> around serialization conflicts, retries, and circuit
-breaking simply disappears.</div>
+<code>try/catch</code> around serialization conflicts, retries, and circuit breaking simply
+disappears.</div>
 </section>
 </div>
 <section class="summary">
@@ -84,9 +85,9 @@ breaking simply disappears.</div>
 <div class="table-header col-last">Description</div>
 <div class="col-first even-row-color"><a href="../package-summary.html">com.cockroachlabs.crdb</a></div>
 <div class="col-last even-row-color">
-<div class="block">CockroachDB pure-Java library — a framework-free, annotation-driven toolkit
-that makes CockroachDB anomaly handling (serialization-conflict retries,
-circuit breaking) disappear behind runtime dynamic proxies.</div>
+<div class="block">CockroachDB pure-Java library — a framework-free, annotation-driven toolkit that makes
+CockroachDB anomaly handling (serialization-conflict retries, circuit breaking)
+disappear behind runtime dynamic proxies.</div>
 </div>
 </div>
 </div>
@@ -108,13 +109,13 @@ circuit breaking) disappear behind runtime dynamic proxies.</div>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab6"><a href="CrdbRegion.html" title="annotation interface in com.cockroachlabs.crdb.annotations">CrdbRegion</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab6">
-<div class="block">Marks the field that maps to the <code>crdb_region</code> column of a
-<a href="RegionalByRow.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>RegionalByRow</code></a> entity — the column that homes each row in a region.</div>
+<div class="block">Marks the field that maps to the <code>crdb_region</code> column of a <a href="RegionalByRow.html" title="annotation interface in com.cockroachlabs.crdb.annotations"><code>RegionalByRow</code></a>
+entity — the column that homes each row in a region.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab6"><a href="CrdbRetry.html" title="annotation interface in com.cockroachlabs.crdb.annotations">CrdbRetry</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab6">
-<div class="block">Retries the annotated method on CockroachDB serialization anomalies
-(SQLSTATE <code>40001</code> / <code>40P01</code>) using adaptive exponential backoff.</div>
+<div class="block">Retries the annotated method on CockroachDB serialization anomalies (SQLSTATE
+<code>40001</code> / <code>40P01</code>) using adaptive exponential backoff.</div>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab6"><a href="FollowerRead.html" title="annotation interface in com.cockroachlabs.crdb.annotations">FollowerRead</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab6">
@@ -122,9 +123,9 @@ circuit breaking) disappear behind runtime dynamic proxies.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab6"><a href="GlobalTable.html" title="annotation interface in com.cockroachlabs.crdb.annotations">GlobalTable</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab6">
-<div class="block">Declares that the annotated entity's table should have the CockroachDB
-<code>GLOBAL</code> locality — optimized for low-latency reads from every region,
-at the cost of slower writes.</div>
+<div class="block">Declares that the annotated entity's table should have the CockroachDB <code>GLOBAL</code>
+locality — optimized for low-latency reads from every region, at the cost of slower
+writes.</div>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab6"><a href="Region.html" title="annotation interface in com.cockroachlabs.crdb.annotations">Region</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab6">
@@ -134,8 +135,8 @@ at the cost of slower writes.</div>
 <div class="col-last odd-row-color class-summary class-summary-tab6">
 <div class="block">Declares that the annotated entity's table should have the CockroachDB
 <code>REGIONAL BY ROW</code> locality — each row is homed in a region (its
-<code>crdb_region</code> value) so that region's nodes own the leaseholder and
-reads/writes from there are fast.</div>
+<code>crdb_region</code> value) so that region's nodes own the leaseholder and reads/writes
+from there are fast.</div>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab6"><a href="Transactional.html" title="annotation interface in com.cockroachlabs.crdb.annotations">Transactional</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab6">
@@ -143,8 +144,8 @@ reads/writes from there are fast.</div>
 </div>
 <div class="col-first odd-row-color class-summary class-summary-tab6"><a href="VirtualCluster.html" title="annotation interface in com.cockroachlabs.crdb.annotations">VirtualCluster</a></div>
 <div class="col-last odd-row-color class-summary class-summary-tab6">
-<div class="block">Routes the annotated method to a Cockroach vCluster (virtual cluster) for
-workload isolation on shared capacity.</div>
+<div class="block">Routes the annotated method to a Cockroach vCluster (virtual cluster) for workload
+isolation on shared capacity.</div>
 </div>
 <div class="col-first even-row-color class-summary class-summary-tab6"><a href="Workload.html" title="annotation interface in com.cockroachlabs.crdb.annotations">Workload</a></div>
 <div class="col-last even-row-color class-summary class-summary-tab6">

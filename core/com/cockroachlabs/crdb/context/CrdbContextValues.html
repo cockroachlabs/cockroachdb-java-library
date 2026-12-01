@@ -101,8 +101,8 @@ loadScripts(document, 'script');</script>
 <div class="horizontal-scroll">
 <div class="type-signature"><span class="modifiers">public record </span><span class="element-name type-name-label">CrdbContextValues</span>(@Nullable <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;region, @Nullable <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;virtualCluster, @Nullable <a href="../annotations/Workload.Priority.html" title="enum class in com.cockroachlabs.crdb.annotations">Workload.Priority</a>&nbsp;workload, @Nullable <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a>&nbsp;followerReadStaleness)
 <span class="extends-implements">extends <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Record.html" title="class or interface in java.lang" class="external-link">Record</a></span></div>
-<div class="block">Immutable bundle of CockroachDB call context. Any field may be <code>null</code>
-meaning "unset".</div>
+<div class="block">Immutable bundle of CockroachDB call context. Any field may be <code>null</code> meaning
+"unset".</div>
 </div>
 </section>
 <section class="summary">
@@ -159,8 +159,8 @@ meaning "unset".</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="CrdbContextValues.html" title="class in com.cockroachlabs.crdb.context">CrdbContextValues</a></code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#merge(com.cockroachlabs.crdb.context.CrdbContextValues)" class="member-name-link">merge</a><wbr>(@Nullable <a href="CrdbContextValues.html" title="class in com.cockroachlabs.crdb.context">CrdbContextValues</a>&nbsp;other)</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Overlay <code>other</code> onto this one: any non-null field of <code>other</code>
-wins, otherwise this value is retained.</div>
+<div class="block">Overlay <code>other</code> onto this one: any non-null field of <code>other</code> wins,
+otherwise this value is retained.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>@Nullable <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#region()" class="member-name-link">region</a>()</code></div>
@@ -284,9 +284,9 @@ wins, otherwise this value is retained.</div>
 <h3>merge</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="modifiers">public</span>&nbsp;<span class="return-type"><a href="CrdbContextValues.html" title="class in com.cockroachlabs.crdb.context">CrdbContextValues</a></span>&nbsp;<span class="element-name">merge</span><wbr><span class="parameters">(@Nullable <a href="CrdbContextValues.html" title="class in com.cockroachlabs.crdb.context">CrdbContextValues</a>&nbsp;other)</span></div>
-<div class="block">Overlay <code>other</code> onto this one: any non-null field of <code>other</code>
-wins, otherwise this value is retained. Lets nested scopes refine parent
-context without wiping it.</div>
+<div class="block">Overlay <code>other</code> onto this one: any non-null field of <code>other</code> wins,
+otherwise this value is retained. Lets nested scopes refine parent context without
+wiping it.</div>
 </div>
 </section>
 </li>
