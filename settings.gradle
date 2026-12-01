@@ -1,3 +1,11 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        // Spring Java Format publishes its Gradle plugin to Maven Central.
+        mavenCentral()
+    }
+}
+
 rootProject.name = 'cockroachdb-java-library'
 
 include 'core'
